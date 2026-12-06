@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "project": "hyperframes-v11-template",
+  "entry": "index.html",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "cliVersion": "0.10.15"
+}

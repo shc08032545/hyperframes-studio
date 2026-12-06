@@ -1,0 +1,21 @@
+{
+  "sfx": {
+    "camera_shutter": "mixkit_real",
+    "paper_tear": "mixkit_real",
+    "stamp_hit": "mixkit_real",
+    "type_tick": "mixkit_real",
+    "tape_rip": "studio_foley",
+    "marker_swipe": "studio_foley",
+    "sub_boom": "studio_foley",
+    "riser": "studio_foley",
+    "whoosh_soft": "studio_foley",
+    "brand_intro": "channel_signature"
+  },
+  "bgm": [
+    "bgm_mystery.wav",
+    "bgm_bartalk.wav",
+    "bgm_tension.wav",
+    "bgm_reveal.wav"
+  ],
+  "sample_rate": 48000
+}

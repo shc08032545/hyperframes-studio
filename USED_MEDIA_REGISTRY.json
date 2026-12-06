@@ -1,0 +1,3042 @@
+{
+  "version": "2.0",
+  "total_indexed_files": 589,
+  "unique_sha256": 464,
+  "unique_phash": 463,
+  "hashes": {
+    "b8b077338d5b322e8d0dbaf5d7277a76d77036899d6eab867a8b6a45a6b04ad9": [
+      "e_waste_china_thailand_9x16/assets/cutouts/battery_sticker.png",
+      "e_waste_final_pro_9x16/assets/cutouts/battery_sticker.png",
+      "e_waste_youtuber_v4_9x16/assets/cutouts/battery_sticker.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/battery_sticker.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/battery_sticker.png"
+    ],
+    "ea5827e1246f2b6eb9f9c0f22254b80b9ec0e0b2b451d5b0b10129b27d8516a5": [
+      "e_waste_china_thailand_9x16/assets/cutouts/earth_cutout.png",
+      "e_waste_final_pro_9x16/assets/cutouts/earth_cutout.png",
+      "e_waste_youtuber_v4_9x16/assets/cutouts/earth_cutout.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/earth_cutout.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/earth_cutout.png"
+    ],
+    "ff87047e063276999a956bb1f8a71ed5672cb24727df0a9af60c3f162dd6bae4": [
+      "e_waste_china_thailand_9x16/assets/cutouts/factory_sticker.png",
+      "e_waste_final_pro_9x16/assets/cutouts/factory_sticker.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/factory_sticker.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/factory_sticker.png"
+    ],
+    "6ddd7682ece2d1fe3d39920af1ea6e4b704705417adccbf385ccdc4131b56936": [
+      "e_waste_china_thailand_9x16/assets/cutouts/owl_investigate.png",
+      "e_waste_final_pro_9x16/assets/cutouts/owl_investigate.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/owl_investigate.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/owl_investigate.png",
+      "ep4_7eleven_cambodia_exit_9x16/assets/cutouts/owl_investigate.png"
+    ],
+    "752739350584cbb6fe1a049b22ff439bde1cd3b62115bf40f265c763df144549": [
+      "e_waste_china_thailand_9x16/assets/cutouts/shredded_sticker.png",
+      "e_waste_final_pro_9x16/assets/cutouts/shredded_sticker.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/shredded_sticker.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/shredded_sticker.png"
+    ],
+    "e9862c114b55430c1bbe5f207ea6817921621f0b03917501718ce86bd99a3b1c": [
+      "e_waste_china_thailand_9x16/assets/cutouts/container_sticker.png",
+      "e_waste_final_pro_9x16/assets/cutouts/container_sticker.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/container_sticker.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/container_sticker.png"
+    ],
+    "13734c72825a49b5382f6b603cef3d6772ca0e1d62321975b34dc26bb9a5eb74": [
+      "e_waste_china_thailand_9x16/assets/cutouts/earth_sticker.png",
+      "e_waste_final_pro_9x16/assets/cutouts/earth_sticker.png",
+      "e_waste_youtuber_v4_9x16/assets/cutouts/earth_sticker.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/earth_sticker.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/earth_sticker.png"
+    ],
+    "be0dc27addaea470f6583531b209e6f0585b452b6784d36babb34b274707f7e4": [
+      "e_waste_china_thailand_9x16/assets/cutouts/owl_shocked.png",
+      "e_waste_final_pro_9x16/assets/cutouts/owl_shocked.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/owl_shocked.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/owl_shocked.png",
+      "ep4_7eleven_cambodia_exit_9x16/assets/cutouts/owl_shocked.png"
+    ],
+    "8e7423dd08504bd06c32089c2591e69a6e838381e47a57652e4c7ad7217f6df2": [
+      "e_waste_china_thailand_9x16/assets/cutouts/water_sticker.png",
+      "e_waste_final_pro_9x16/assets/cutouts/water_sticker.png",
+      "e_waste_youtuber_v4_9x16/assets/cutouts/water_sticker.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/water_sticker.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/water_sticker.png"
+    ],
+    "cb93560c4f09de3030d3b3b19bfea15b04531dcaa8e04017c458e78bc02ac3ca": [
+      "e_waste_china_thailand_9x16/assets/cutouts/phone_cutout.png",
+      "e_waste_final_pro_9x16/assets/cutouts/phone_cutout.png",
+      "e_waste_youtuber_v4_9x16/assets/cutouts/phone_cutout.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/phone_cutout.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/phone_cutout.png"
+    ],
+    "56141fbe42dccbd52d75293540d10fb0fbd066ba6c0fa83b74d9bae6b7dfa297": [
+      "e_waste_china_thailand_9x16/assets/cutouts/fish_cutout.png",
+      "e_waste_final_pro_9x16/assets/cutouts/fish_cutout.png",
+      "e_waste_youtuber_v4_9x16/assets/cutouts/fish_cutout.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/fish_cutout.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/fish_cutout.png"
+    ],
+    "25ef1b03e52739062577aa1d65b1fa2eaa5e9f4c384ee34c11f2d8822e79b1fd": [
+      "e_waste_china_thailand_9x16/assets/cutouts/phone_sticker.png",
+      "e_waste_final_pro_9x16/assets/cutouts/phone_sticker.png",
+      "e_waste_youtuber_v4_9x16/assets/cutouts/phone_sticker.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/phone_sticker.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/phone_sticker.png"
+    ],
+    "9220d5520e75b1641fd0d15ddb61a362bcd2bdac3e062678e6b142a433845d02": [
+      "e_waste_china_thailand_9x16/assets/img/pcb_macro.jpg",
+      "e_waste_collage_v3_9x16/assets/img/pcb_macro.jpg",
+      "e_waste_final_pro_9x16/assets/img/pcb_macro.jpg",
+      "e_waste_youtuber_v4_9x16/assets/img/pcb_macro.jpg",
+      "ep2_kok_river_arsenic_9x16/assets/img/pcb_macro.jpg",
+      "ep3_sakaeo_toxic_pit_9x16/assets/img/pcb_macro.jpg"
+    ],
+    "af20c22b26aa92e63225b7d96849ca7d7fc9dfc28d66275707399302aed6a0b9": [
+      "e_waste_china_thailand_9x16/assets/img/dinner_plate.jpg",
+      "e_waste_collage_v3_9x16/assets/img/dinner_plate.jpg",
+      "e_waste_final_pro_9x16/assets/img/dinner_plate.jpg",
+      "e_waste_youtuber_v4_9x16/assets/img/dinner_plate.jpg",
+      "ep2_kok_river_arsenic_9x16/assets/img/dinner_plate.jpg",
+      "ep3_sakaeo_toxic_pit_9x16/assets/img/dinner_plate.jpg"
+    ],
+    "93be227b46b27b307befdc07492718fc18ffeae01c4d2205762de0dff2190cbd": [
+      "e_waste_china_thailand_9x16/assets/img/polluted_water.jpg",
+      "e_waste_collage_v3_9x16/assets/img/polluted_water.jpg",
+      "e_waste_final_pro_9x16/assets/img/polluted_water.jpg",
+      "e_waste_youtuber_v4_9x16/assets/img/polluted_water.jpg",
+      "ep2_kok_river_arsenic_9x16/assets/img/polluted_water.jpg",
+      "ep3_sakaeo_toxic_pit_9x16/assets/img/polluted_water.jpg"
+    ],
+    "33197b96ca2ce679a362d494da3515b93c1f4eaaab22f6e57ac0fc68189c1a9e": [
+      "e_waste_china_thailand_9x16/assets/img/farm_food.jpg",
+      "e_waste_collage_v3_9x16/assets/img/farm_food.jpg",
+      "e_waste_final_pro_9x16/assets/img/farm_food.jpg",
+      "e_waste_youtuber_v4_9x16/assets/img/farm_food.jpg",
+      "ep2_kok_river_arsenic_9x16/assets/img/farm_food.jpg",
+      "ep3_sakaeo_toxic_pit_9x16/assets/img/farm_food.jpg"
+    ],
+    "0d231c34464e2c11de7e0eacf204f7d58d0a52cd2df0fc0e846aaa576f4cae86": [
+      "e_waste_china_thailand_9x16/assets/img/brain_xray.jpg",
+      "e_waste_collage_v3_9x16/assets/img/brain_xray.jpg",
+      "e_waste_final_pro_9x16/assets/img/brain_xray.jpg",
+      "e_waste_youtuber_v4_9x16/assets/img/brain_xray.jpg",
+      "ep2_kok_river_arsenic_9x16/assets/img/brain_xray.jpg",
+      "ep3_sakaeo_toxic_pit_9x16/assets/img/brain_xray.jpg"
+    ],
+    "4779a729fdb6b5c879dd71c263b477a709d86126da10c142c2c8f6c22ec113a3": [
+      "e_waste_china_thailand_9x16/assets/img/pcb_dark.jpg",
+      "e_waste_collage_v3_9x16/assets/img/pcb_dark.jpg",
+      "e_waste_final_pro_9x16/assets/img/pcb_dark.jpg",
+      "e_waste_youtuber_v4_9x16/assets/img/pcb_dark.jpg",
+      "ep2_kok_river_arsenic_9x16/assets/img/pcb_dark.jpg",
+      "ep3_sakaeo_toxic_pit_9x16/assets/img/pcb_dark.jpg"
+    ],
+    "caaf309e61f0a21f271ba8bd7e652ef27a32ef10aad0042749ed4cd378147506": [
+      "e_waste_china_thailand_9x16/assets/img/ewaste_pile.jpg",
+      "e_waste_collage_v3_9x16/assets/img/ewaste_pile.jpg",
+      "e_waste_final_pro_9x16/assets/img/ewaste_pile.jpg",
+      "e_waste_youtuber_v4_9x16/assets/img/ewaste_pile.jpg",
+      "ep2_kok_river_arsenic_9x16/assets/img/ewaste_pile.jpg",
+      "ep3_sakaeo_toxic_pit_9x16/assets/img/ewaste_pile.jpg"
+    ],
+    "012fba4b35ab7b3508442f67198428c56e4161f57891feb04b172bd7f60f0ece": [
+      "e_waste_china_thailand_9x16/assets/img/paper_texture.jpg",
+      "e_waste_final_pro_9x16/assets/img/paper_texture.jpg",
+      "e_waste_youtuber_v4_9x16/assets/img/paper_texture.jpg",
+      "ep2_kok_river_arsenic_9x16/assets/img/paper_texture.jpg",
+      "ep3_sakaeo_toxic_pit_9x16/assets/img/paper_texture.jpg",
+      "ep4_7eleven_cambodia_exit_9x16/assets/img/paper_texture.jpg"
+    ],
+    "db82ac17ae41d475514b96bd8665a4bfce5f48b225ad7efd4dcd2663bacdce5b": [
+      "e_waste_china_thailand_9x16/assets/img/green_sprout.jpg",
+      "e_waste_collage_v3_9x16/assets/img/green_sprout.jpg",
+      "e_waste_final_pro_9x16/assets/img/green_sprout.jpg",
+      "e_waste_youtuber_v4_9x16/assets/img/green_sprout.jpg",
+      "ep2_kok_river_arsenic_9x16/assets/img/green_sprout.jpg",
+      "ep3_sakaeo_toxic_pit_9x16/assets/img/green_sprout.jpg"
+    ],
+    "cbfb990351f8f617d287384fb5abd8135296819127c95cf5ad621eb63785d204": [
+      "e_waste_china_thailand_9x16/assets/img/brain_clean.jpg",
+      "e_waste_collage_v3_9x16/assets/img/brain_clean.jpg",
+      "e_waste_final_pro_9x16/assets/img/brain_clean.jpg",
+      "e_waste_youtuber_v4_9x16/assets/img/brain_clean.jpg",
+      "ep2_kok_river_arsenic_9x16/assets/img/brain_clean.jpg",
+      "ep3_sakaeo_toxic_pit_9x16/assets/img/brain_clean.jpg"
+    ],
+    "64ceabcfd98e073f3336a8c751aef7ded3a9e35d554fe61bef16ad12cd55d99b": [
+      "e_waste_china_thailand_9x16/assets/img/broken_phone.jpg",
+      "e_waste_collage_v3_9x16/assets/img/broken_phone.jpg",
+      "e_waste_final_pro_9x16/assets/img/broken_phone.jpg",
+      "e_waste_youtuber_v4_9x16/assets/img/broken_phone.jpg",
+      "ep2_kok_river_arsenic_9x16/assets/img/broken_phone.jpg",
+      "ep3_sakaeo_toxic_pit_9x16/assets/img/broken_phone.jpg"
+    ],
+    "a90b1d133cc0c30660eafc9f724aa7efad1591898890ee6a0fa4451953e3b09b": [
+      "e_waste_collage_v3_9x16/assets/img/brain_mri.png"
+    ],
+    "dc46d222d89000aa0040b3967078a0f1459bf064f101968f96d2e366e4581bdc": [
+      "ep10_super_elnino_pm25_9x16/assets/media/real_s07_wildfire.mp4"
+    ],
+    "6dd8eb5219a76be53e98d4b39206dc9a2bd26e68a7dc8db23d214e78c5c4ca4e": [
+      "ep10_super_elnino_pm25_9x16/assets/media/real_s15_leaves.mp4"
+    ],
+    "1749f4a486f0618d1f3004f2e15e6b0b3c23a30fe29c458e83c50030c729410f": [
+      "ep10_super_elnino_pm25_9x16/assets/media/real_s10_farmland.mp4"
+    ],
+    "1f4b13a0a4c3d848fdb34e41a576f993ff3302e748d38578a2130c423b94fd57": [
+      "ep10_super_elnino_pm25_9x16/assets/media/real_s04_drought.mp4"
+    ],
+    "22ef818d7cfdd188e963c1ed917aaa22f6ae3cc69f7ed7248143aa9299c39fda": [
+      "ep10_super_elnino_pm25_9x16/assets/media/real_s13_green_forest.mp4"
+    ],
+    "d5fa68b1d8eb3c558a4d1456dd8fb2cbf9b867ad62dd0ad0dbd9b268a2d78303": [
+      "ep10_super_elnino_pm25_9x16/assets/media/real_s01_smog.mp4"
+    ],
+    "7c4c1468a8b8e2a36d8957173f467d3bf96c6ad852153d3ce87e5e513c516747": [
+      "ep10_super_elnino_pm25_9x16/assets/cutouts/s16_split_proof.png"
+    ],
+    "5fcdc38149744b66773fddb15ce3b49fd7757f1720f3e6e702739c5962343fc7": [
+      "ep10_super_elnino_pm25_9x16/assets/cutouts/s05_thermo_fire.png"
+    ],
+    "596d35ebb6fd6a06c6c74b2ca044d76ad539ec211e449ebd548d91f5e44efab4": [
+      "ep10_super_elnino_pm25_9x16/assets/cutouts/s02_ban_sign.png"
+    ],
+    "1fb06a255523197b955498935464888d98e7121004f036aa6624660c358f151c": [
+      "ep10_super_elnino_pm25_9x16/assets/cutouts/s08_dry_fuel.png"
+    ],
+    "8ddd79582a0733d393a5548dc077aac543608fb87a8a1438900023f13595851f": [
+      "ep10_super_elnino_pm25_9x16/assets/cutouts/s12_carbon_forest.png"
+    ],
+    "217d56d8ba9426087561bdec7b6949702ad42ef4cad44fa2612c9e68630f203e": [
+      "ep11_underground_pipeline_9x16/assets/media/real_s10_cargo_road.mp4"
+    ],
+    "ec900f14cdc56a02485f190f5cf7be2b927527f1cbbabae83d28431ac0c0cc3a": [
+      "ep11_underground_pipeline_9x16/assets/media/real_s04_farmland.mp4"
+    ],
+    "5868f835dd1b007a1d9e7513aaf948d3e82676ab774f372e2875e9a9a2e4a423": [
+      "ep11_underground_pipeline_9x16/assets/media/real_s13_green_trees.mp4"
+    ],
+    "4f79927c51837a9c516f91dbc2914656a3cbb1110ae9d607d0be96fb452b9712": [
+      "ep11_underground_pipeline_9x16/assets/media/real_s01_highway.mp4"
+    ],
+    "b1f1471b1419cd9d07c89911e3442012073d99315770ed99a025808f112928c6": [
+      "ep11_underground_pipeline_9x16/assets/media/real_s07_refinery.mp4"
+    ],
+    "fe0c51854d641c1af91ada59d42d73e9bf23a053f142f10194d1b19f85e1437a": [
+      "ep11_underground_pipeline_9x16/assets/cutouts/s11_oil_vs_trucks.png"
+    ],
+    "0b2fd9a8f3baa06d5568aeca1b2db86e6e099908690725e71fefa974e3d07742": [
+      "ep11_underground_pipeline_9x16/assets/cutouts/s02_underground_road.png"
+    ],
+    "cf7b5e9a0e5eaa6015e124e0c38753d80ccfbd9b6b316b8a7de33d8fc9349d82": [
+      "ep11_underground_pipeline_9x16/assets/cutouts/s05_steel_pipe.png"
+    ],
+    "0ae0fc711f92bb6a3ac3e389c7158016b429406a53e5a1b698e20e39c505ffd5": [
+      "ep11_underground_pipeline_9x16/assets/cutouts/s08_map_measure.png"
+    ],
+    "5e0debb256b25d105081929143e6621b90599fa3e5b80236c6caecefce6f6d62": [
+      "ep11_underground_pipeline_9x16/assets/cutouts/s15_thailand_grid.png"
+    ],
+    "fdda291d34aab597ea6e193519e4dc5939997f2ab638c03ef73abd3db42a5a83": [
+      "ep12_submarine_cables_9x16/assets/photos/submarine_cable.jpg"
+    ],
+    "bf9401b722ffd3c7ab1299443b3e4a551463ebe519eaac744fc111956237faa1": [
+      "ep12_submarine_cables_9x16/assets/photos/cable_ship.jpg"
+    ],
+    "994e86de42ea902239005234694ca563351918e7995e20d28a6ccdd7d9303e61": [
+      "ep12_submarine_cables_9x16/assets/photos/ship_anchor.jpg"
+    ],
+    "d7e6ff6688a135754d033e4c89d6fb29e49c406ead1d5f1b6848ddd01041b710": [
+      "ep12_submarine_cables_9x16/assets/photos/underwater_rov.jpg"
+    ],
+    "cd6811a4ba5c2c6fe13deef8c188b6741e35776a1b9efb4b5bbff84d9f758320": [
+      "ep12_submarine_cables_9x16/assets/photos/still_v4_cargo_ship.jpg"
+    ],
+    "26d3e951170a29e082dfe2af6b663b0ce5f3399fcfb6cd5e4a9b10436b4ce8b2": [
+      "ep12_submarine_cables_9x16/assets/photos/ocean_hero.jpg"
+    ],
+    "8040446f0dbc87d0b11c1b2e8b28447ff1ad0bc70ec1cb61e23668765d4dfe3d": [
+      "ep12_submarine_cables_9x16/assets/photos/still_v2_deep_ocean.jpg"
+    ],
+    "5b1ccf294aa0c8658c23dd733fbe2199b20660d63ceaece60ba5a8d1de67e92c": [
+      "ep12_submarine_cables_9x16/assets/photos/still_v1_phone_scroll.jpg"
+    ],
+    "d2f95e35129a1107256872e0bd4c197c45500632f6a49f859637d4ff7a3f8cb0": [
+      "ep12_submarine_cables_9x16/assets/photos/garden_hose.jpg"
+    ],
+    "b109ef6f4ed231b04f437fd2267b2075de1d155a82693cc2a152a4821b5ad252": [
+      "ep12_submarine_cables_9x16/assets/photos/still_v3_thai_coast.jpg"
+    ],
+    "9d562ce129a31a917a8a028c75ee7430b523635682f6b2e3468eef5d68f88dbb": [
+      "ep12_submarine_cables_9x16/assets/photos/still_v5_server_data.jpg"
+    ],
+    "f2975e86e3bf86c138490204a80e657b257fae255412edebe3cee0b627b2cae7": [
+      "ep12_submarine_cables_9x16/assets/photos/smartphone.jpg"
+    ],
+    "7b6f64637fffe255942de011b6df7bb00b2f073abd729e105dd1da0d4888576c": [
+      "ep12_submarine_cables_9x16/assets/maps/andaman_gulf_sat.png"
+    ],
+    "970c0875cb9d068bdf107b0c2b85d010c251e200cc4e3c858a19e6037eac9074": [
+      "ep12_submarine_cables_9x16/assets/maps/andaman_gulf_sat.jpg"
+    ],
+    "af32a7832eca3d9636b6f9e54b775d8d2aaf19e84b1569ea17dfb282f283bf39": [
+      "ep12_submarine_cables_9x16/assets/maps/thailand_4chalee_dark.png"
+    ],
+    "fc6cb3fe815b5d14c3a963a63f52da92b17f55e22c47ed65f07784721bd25fbe": [
+      "ep12_submarine_cables_9x16/assets/cutouts/cut_cable_ship.png"
+    ],
+    "7a1aa46b98eb68996922f446bb0b430c35546e950a41eaed1d36835a82db8cf8": [
+      "ep12_submarine_cables_9x16/assets/cutouts/cut_smartphone.png"
+    ],
+    "2289fc44f435c7a93ee53a63ef05b4ccc5761e42624f6cde2660f5ff76b6a9ce": [
+      "ep12_submarine_cables_9x16/assets/cutouts/cut_submarine_cable.png"
+    ],
+    "2f8406b7feb74e6a27bf4fca7d5caa27412ad615f5b1673bb31369e2e037d3c9": [
+      "ep12_submarine_cables_9x16/assets/cutouts/cut_garden_hose.png"
+    ],
+    "ec892a042e0c25471b9a0a521afc8a9735d1d4bb178c0e5f307c4b9029f79b21": [
+      "ep12_submarine_cables_9x16/assets/cutouts/cut_ship_anchor.png"
+    ],
+    "8409e4807b8a08a0e7d5ff30d06d7f7fe0403d2868de26046d98338bc199404c": [
+      "ep12_submarine_cables_9x16/assets/cutouts/cut_underwater_rov.png"
+    ],
+    "81292b51e6788be01dbf81178b34907bc0be249d4cc81a150f2eaa88a006ea3e": [
+      "ep12_submarine_cables_9x16/assets/videos/v4_cargo_ship.mp4"
+    ],
+    "57624d0c23b9b870693aaf06217acc66c35e948af128a13da594767101a4721e": [
+      "ep12_submarine_cables_9x16/assets/videos/v5_server_data.mp4"
+    ],
+    "ff72b76a80084c7b30f694a89405c2b75460d91b4dd5e51f61f61f0bd27d47e9": [
+      "ep12_submarine_cables_9x16/assets/videos/v3_thai_coast.mp4"
+    ],
+    "6c8bc224a09b2058a40aaa0ece12925e25917e63b7e0f4753c9e45a26862f8a3": [
+      "ep12_submarine_cables_9x16/assets/videos/v2_deep_ocean.mp4"
+    ],
+    "7a4819c79c8c0dfa256fc762983fb70e18c1bfe29e13c2796d526fa88bddbf9d": [
+      "ep12_submarine_cables_9x16/assets/videos/v1_phone_scroll.mp4"
+    ],
+    "71d0dfebfd202384c904f62a59f4ca1359a8999d48f8fcc45a36d9126b697320": [
+      "ep13_saladaeng_wireless_v10/assets/media/07_rama6_portrait.jpg"
+    ],
+    "9f931ce8e5d39f17ae8d13d91b0b0e8ce6ad0d9fd273687eb6a2e988024ed35b": [
+      "ep13_saladaeng_wireless_v10/assets/media/05_telefunken_tower.jpg"
+    ],
+    "59481ca5ab0fb2dad269b186b00f7309ecaeb27d05f855450082c5e0bf08028e": [
+      "ep13_saladaeng_wireless_v10/assets/media/06_morse_key.jpg"
+    ],
+    "e75cf1440d60ada290f1d2792c15eab9263f49077ba56d8093aa13c449e83096": [
+      "ep13_saladaeng_wireless_v10/assets/media/08_one_bangkok_skyline.jpg"
+    ],
+    "c8b3d9423a8d1ab6eae97aba8f88dfd35a9f0ba907b44763d75e3180e3866e88": [
+      "ep13_saladaeng_wireless_v10/assets/media/04_wireless_house_now.jpg"
+    ],
+    "3003c3cf9ef0ad7479156e2b7e63de44fb5d2e5ab57937524d4eadf8c8e6ff31": [
+      "ep13_saladaeng_wireless_v10/assets/media/03_wireless_excavation.jpg"
+    ],
+    "8b900dc36072256a0b4fb04e63bae455b49f3a93d9f21a80ce10bf74ffd6255e": [
+      "ep13_saladaeng_wireless_v10/assets/media/01_saladaeng_1947.jpg"
+    ],
+    "0d4bce6ad23f10758ea792928010046aa66d8fb6cb832111627c858e634f6061": [
+      "ep13_saladaeng_wireless_v10/assets/media/02_wireless_road_now.jpg"
+    ],
+    "88b4b6c5f7e12f82ddeb93d7087f49e7485fd2a52e26a74022864ebc032e4505": [
+      "ep14_prachinburi_rainbow_river/assets/media/01_rainbow_river_hero.jpg"
+    ],
+    "ec910f499489e9e8022e77b3666eb06c630f645b0c5899391a2fe43e47920087": [
+      "ep14_prachinburi_rainbow_river/assets/media/06_ratchaburi_protest.jpg"
+    ],
+    "b14339096f28066fc961124e3bb4d65ed3c9213c75fe8ecdbcad1f92a6beb978": [
+      "ep14_prachinburi_rainbow_river/assets/media/03_villager_water_jugs.jpg"
+    ],
+    "47babefbfe427b3f010c4729aa283ce19c3879ec0c03420df973faa68f6810f1": [
+      "ep14_prachinburi_rainbow_river/assets/media/05_toxic_bigbags_usa.jpg"
+    ],
+    "1bd614d2994da3484921a088515304159fd1c37fcfca701abd18be350628af82": [
+      "ep14_prachinburi_rainbow_river/assets/media/04_dsi_raid_factory.jpg"
+    ],
+    "f6c43daec455792dcb4172198dff284ae6587f78895483f2689af996a065ce10": [
+      "ep14_prachinburi_rainbow_river/assets/media/02_dead_fish_cage.jpg"
+    ],
+    "facdedb02c1d94b8954550e5645d13e71535b5556b5eb6d70c7721ed2f950aa2": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v04_factory.mp4",
+      "ep15_nakhonpathom_pigfarm_dross/assets/videos/v06_factory.mp4",
+      "ep8_ewaste_538_factories_9x16/assets/media/real_s04_factory.mp4"
+    ],
+    "c0577ae0a6dec48324a93d97190b242be543f621170f279429d839ed9c67f03d": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v07_trucks.mp4",
+      "ep15_nakhonpathom_pigfarm_dross/assets/videos/v07_trucks.mp4",
+      "ep8_ewaste_538_factories_9x16/assets/media/real_s17_trucks.mp4"
+    ],
+    "3ed7817e7986c3b0b44214a9083f8ff3292272562cdc07ad2022c015f92769b1": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v03_lab_test.mp4",
+      "ep15_nakhonpathom_pigfarm_dross/assets/videos/v04_lab_test.mp4",
+      "ep2_kok_river_arsenic_9x16/assets/broll/lab_test.mp4"
+    ],
+    "a75a11210a2dd49b822d79884a89189fc5573011fb320cfdc78c8f7976fe7b18": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v01_drone_river.mp4",
+      "ep15_nakhonpathom_pigfarm_dross/assets/videos/v05_drone_river.mp4",
+      "ep2_kok_river_arsenic_9x16/assets/broll/drone_river.mp4"
+    ],
+    "e5e53bde6f71855198bdd38d2c813058193508ea89b8811171b378da73423feb": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v06_excavator.mp4",
+      "ep8_ewaste_538_factories_9x16/assets/media/real_s10_excavator.mp4"
+    ],
+    "8115f1a5738319c78f425625ca41d06bb1a35d2d460c14a7b0028e3687810818": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v08_river_sunrise.mp4",
+      "ep15_nakhonpathom_pigfarm_dross/assets/videos/v11_river_sunrise.mp4",
+      "ep6_krathong_cleanup_9x16/assets/videos/v08_river_sunrise.mp4"
+    ],
+    "9ecb53ed053ef3521f3379967d666013830b6caf88925ac62a1abae267d86ff4": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v11_water_bottle.mp4",
+      "ep7_microplastics_thailand_9x16/assets/videos/v07_plastic_bottle.mp4"
+    ],
+    "eb95086c050168e16a0a7564af4dd96ebe42d52cd7e2a431a8e6a60e211fd386": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v09_inspect.mp4",
+      "ep15_nakhonpathom_pigfarm_dross/assets/videos/v08_inspect.mp4",
+      "ep8_ewaste_538_factories_9x16/assets/media/real_s19_inspect.mp4"
+    ],
+    "7fe4a36c288beadee093752561bdaaee69a1c7bac844c2f90e4dad931adc4096": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v05_port.mp4",
+      "ep8_ewaste_538_factories_9x16/assets/media/real_s01_port.mp4"
+    ],
+    "6670760c6268e489b837708263e8432d0b02a4f979b40fe78a368fc57f08cb38": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v02_river_flow.mp4",
+      "ep2_kok_river_arsenic_9x16/assets/broll/river_flow.mp4"
+    ],
+    "40590a283d269645a3e53109cf462ab76e3f1dcffae42a5283161dde3e4628b2": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v10_ship.mp4",
+      "ep8_ewaste_538_factories_9x16/assets/media/real_s07_ship.mp4"
+    ],
+    "d3fd43161b46776c0fd874f4d680bb8987936d771ab8c8fffbff5fca44ba9552": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v12_toxic_smoke.mp4",
+      "ep15_nakhonpathom_pigfarm_dross/assets/videos/v02_toxic_smoke.mp4",
+      "ep3_sakaeo_toxic_pit_9x16/assets/v2_broll/toxic_smoke.mp4"
+    ],
+    "3d51943bc0e69505eddba7419cb9e610bc4a921da1dff07f9ba5f50bd2399d35": [
+      "ep15_nakhonpathom_pigfarm_dross/assets/media/02_dross_fire_smoke.jpg"
+    ],
+    "93440b5152a37ee190559e4139673d4922261989c231771c69c9ba2393bd121e": [
+      "ep15_nakhonpathom_pigfarm_dross/assets/media/01_pigfarm_bigbags_hero.jpg"
+    ],
+    "8949a3788deb6e68495d34e36ef19b3fbadd989c77a44fa9e750bc2a6d684292": [
+      "ep15_nakhonpathom_pigfarm_dross/assets/media/04_suphanburi_black_ash.jpg"
+    ],
+    "49debe1b3a52ece3d4c0c2d3d214f959c247c04092f574a27bfe50507d25a320": [
+      "ep15_nakhonpathom_pigfarm_dross/assets/media/06_night_dump_truck.jpg"
+    ],
+    "d05ed9c9e8fdb889d6e010d72692a45b240f68709ea3202be88185adb3f5171d": [
+      "ep15_nakhonpathom_pigfarm_dross/assets/media/03_bag_flashlight_tag.jpg"
+    ],
+    "47685d924faf700ec08a1d1d38f5993e8a50893b1660a8d231e35486b2978238": [
+      "ep15_nakhonpathom_pigfarm_dross/assets/media/05_sealed_quarantine_gate.jpg"
+    ],
+    "3f27904626fe6e5f04ef862a3c73186afd84d368c39b8e6f94f4c895c853137a": [
+      "ep15_nakhonpathom_pigfarm_dross/assets/videos/v03_excavator_dump.mp4",
+      "ep3_sakaeo_toxic_pit_9x16/assets/v2_broll/excavator_dump.mp4"
+    ],
+    "8e3ee4ca6269d2429d16b7dc9b3e2897d57e9db9d9fd06730df03af1eb0e7b11": [
+      "ep15_nakhonpathom_pigfarm_dross/assets/videos/v01_fire_flames.mp4",
+      "ep3_sakaeo_toxic_pit_9x16/assets/v2_broll/fire_flames.mp4"
+    ],
+    "375bbb34c0d573843b8e24ea2abe239a5e86b07fb38f781f399b0c978b2d4b24": [
+      "ep15_nakhonpathom_pigfarm_dross/assets/videos/v10_garbage_dump.mp4",
+      "ep7_microplastics_thailand_9x16/assets/videos/v15_garbage_dump.mp4"
+    ],
+    "94c316f2f2af0f0c7acf2eb35e6b53b04ac0846997b803cb4547bb236e286c8c": [
+      "ep15_nakhonpathom_pigfarm_dross/assets/videos/v09_highway_rain.mp4",
+      "ep4_7eleven_cambodia_exit_9x16/assets/broll/v3_highway_rain.mp4"
+    ],
+    "17c562b423cec73e173b420187507b06bd21b9ea14b17af9b2b7f8c0cd8ecdf5": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_10_evidence_vials.mp4"
+    ],
+    "d267ca572f63b13fcd59bd73fad24563c7088f929b8e24cc42f6ad318ad5c3a5": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_05_osaka_stage.mp4"
+    ],
+    "2ffb53dfa42c7715135c7fb69fdbbaaad389d3cce2f040d7043bfef5cbbcabca": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_09_dna_lab.mp4"
+    ],
+    "4a4044d272f21e46f342ce19767a84ecaa427ddcfad857be4d773139b456eb6d": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_11_ystr_reveal.mp4"
+    ],
+    "1ae332d395fc54d1e1071a4327b0c87f340e8ae6ec10bf2a3b392cec66aa3fb2": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_07_cold_case_vault.mp4"
+    ],
+    "9a7f0d9d58729c79e3bd2b6378a914aec13bbd47f7fe387dd59eab171a77471b": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_02_parents_airport.mp4"
+    ],
+    "d435d59df0bfdd025cbc72c006551f1f1dcbc440f81ac8c490b4a44331b07773": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_06_sukhothai_trail.mp4"
+    ],
+    "7c6c584f2b0b7e57a79e70614de9b0f3f81cd43f921ec936cc1ed805f929bd55": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_03_countdown_watch.mp4"
+    ],
+    "4e256825fb190dfe58e3bc415ca28784f92a376615bbe4dda76e4a0a349ebf00": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_08_dsi_desk.mp4"
+    ],
+    "78394589747cb4f32b00cc7d88d1fb61c3a11687d151cab44f1e66fe18667b40": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_01_saphanhin_hero.mp4"
+    ],
+    "767c342fec0ca5fa118ac3810c3bb43c4792cdd6811a20e0e2e69ed80d8c8d32": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_12_departure_shadow.mp4"
+    ],
+    "225a5964efa0d6c978dc03d08bfffc36bc3a80d06569ce6260e0a461ea7744cc": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_13_justice_gavel.mp4"
+    ],
+    "8d163bfd55e61397c5246098d91fd052f42dab39fa67f8319b88b639732c8a37": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_04_loy_krathong.mp4"
+    ],
+    "3d9085378c9d2491bd35e09ff2ed1da37732b6e8a78ad7a69044840e57355132": [
+      "ep16_tomoko_1year_countdown/assets/maps/map_sukhothai_zoom_3d.jpg"
+    ],
+    "be5e0c5e23fb73fa2f4621a0fe95c45e2c6ce757b331d820580c55e7eebe513c": [
+      "ep16_tomoko_1year_countdown/assets/maps/map_osaka_sukhothai_3d.jpg"
+    ],
+    "a3795edbd68b679e71a8a94d0067622eb759035892fc6ab836c94791351bf3bc": [
+      "ep16_tomoko_1year_countdown/assets/maps/map_ystr_east_asia_3d.jpg"
+    ],
+    "ec65bfd3a0df788b214876547a13bab6b0dc03e366767f538cf76367d123a4aa": [
+      "ep16_tomoko_1year_countdown/assets/stills/06_sukhothai_trail_dusk.jpg"
+    ],
+    "0c423461a3af465ba261e6922eb62c94113dff9314a7d1973b05ad942eb8a813": [
+      "ep16_tomoko_1year_countdown/assets/stills/13_justice_gavel_hourglass.jpg"
+    ],
+    "fb7080297ca8682b6008632c3bcdf2cce9d7fe77bdda46dc83aeb88ee5c9494c": [
+      "ep16_tomoko_1year_countdown/assets/stills/04_loy_krathong_ruins.jpg"
+    ],
+    "090d25fcfdcf41ff8c1581361d209fabcc7b6b351dbe8f82c2d75da066ae0566": [
+      "ep16_tomoko_1year_countdown/assets/stills/12_departure_gate_shadow.jpg"
+    ],
+    "d93cdbd4d4a4e8dfb4cb843fdf7cecca32c186a731c3d4f8d68be3f1ed2085e5": [
+      "ep16_tomoko_1year_countdown/assets/stills/08_dsi_investigation_desk.jpg"
+    ],
+    "5327ea28614344ff2defbdc6b2da77d5e7ce7eb8d072d116107bc5feb468e368": [
+      "ep16_tomoko_1year_countdown/assets/stills/01_saphanhin_dusk_hero.jpg"
+    ],
+    "dcd108c3acdba801cbb743f5ce488872bb2ba7013222e4af56151b422462a44d": [
+      "ep16_tomoko_1year_countdown/assets/stills/05_osaka_stage_suitcase.jpg"
+    ],
+    "ef955167693211f47baa260a9c4be8330c5a334f2bb07efbaca90f78b0e35c5c": [
+      "ep16_tomoko_1year_countdown/assets/stills/09_dna_lab_forensic.jpg"
+    ],
+    "88162b4ee0d261f74693f5f92155e30b891c9e5f6fcd255c3a01af87a938fb92": [
+      "ep16_tomoko_1year_countdown/assets/stills/02_parents_airport_rain.jpg"
+    ],
+    "981cbb91a7b71b2e4f06fc40973c71a301479ae7d45798ae0c98184b3256cb2d": [
+      "ep16_tomoko_1year_countdown/assets/stills/11_ystr_chromosome_reveal.jpg"
+    ],
+    "33128bf608b578f63972987370ff8779bea54d48be304db31a30426edc28b868": [
+      "ep16_tomoko_1year_countdown/assets/stills/10_evidence_swabs_rows.jpg"
+    ],
+    "59638dba05f07562926729eb00e3e4c94a652cfa57b587832d2f3738538fc9ae": [
+      "ep16_tomoko_1year_countdown/assets/stills/03_countdown_clock_dossier.jpg"
+    ],
+    "3bea280773a0aeb360329960926cb89d4cee5b13db7beca247f9126b8828007f": [
+      "ep16_tomoko_1year_countdown/assets/stills/07_cold_case_archive_boxes.jpg"
+    ],
+    "32c90f02cdba00c3692460d6bd919c3f166632cfdbc8b295f0aeac68302264ad": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/sukhothai_park/wm_Sukhothai_Historical_Park_Wat_Mahathat_02_jpg.jpg"
+    ],
+    "9d5accf707b406900a717d7177865229adfe29b6dd5b03f55a82b4dd62692d81": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/sukhothai_park/wm_13th_Century_Thai_City_of_Sukhothai-_Wat_Mahathat__B.jpg"
+    ],
+    "2e346dfd2d7cd5c8933c2ebee0dfaf6cb07688feef6d7aaa510dc8faccebe9e9": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/sukhothai_park/wm_Sukhothai_Historical_Park_Wat_Mahathat_01_jpg.jpg"
+    ],
+    "98ccf76d5ac8ed375293334791b1ce36699ae5fdd31268ee359fc6a6bf6d7618": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/sukhothai_park/wm_13th_Century_Thai_City_of_Sukhothai-_Wat_Mahathat__S.jpg"
+    ],
+    "2dc0d5554587edfee521c14b686c121ef2bb4d140707bcbc9e05f9262ffb7474": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/thai_court/wm_Bangkok_Court_of_Justice_Building_1968_jpg.jpg"
+    ],
+    "5ca94076c86c4d41761a6fa3dd8ce053b7c5e9973a36e4846b25910f7098a1da": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/japan_diet/wm_National_Diet_Building_jpg.jpg"
+    ],
+    "5462e1a228d242175b61522b3eef83e4d8828a8a26f7af16531f88a2710769e6": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/japan_diet/wm_Kokkaigijido_jpg.jpg"
+    ],
+    "eac546f54761db391fae26e9351e3f6720addcc9295bf4c00a1e5e932092ea02": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/japan_diet/wm_Diet_of_Japan_Kokkai_2009_jpg.jpg"
+    ],
+    "07bbfe062007190e9db6971741be99658a24f3e92b64c3a8d3369155a7b8b865": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/saphanhin/wm_Wat_Saphan_Hin_5_jpg.jpg"
+    ],
+    "e889dac0072f3d889a388869376e95155f41ceefeffebb8d43440bc05125a945": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/saphanhin/wm_Wat_Saphan_Hin__I__jpg.jpg"
+    ],
+    "01b7bef9b8b187977a2991da0e2189a0b3b80a0aff16068f674347586d0b0324": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/saphanhin/wm_Sukhothai_-_Wat_Saphan_Hin__February_2025__-_image_1.jpg"
+    ],
+    "dee6acb699e95ec2eaa0b95628c1d4ee9d0d4112c4bec474da253265ff9776f9": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/saphanhin/wm_Sukhothai_-_Wat_Saphan_Hin__February_2025__-_image_2.jpg"
+    ],
+    "a7730536842c1ef718894bbd2065451b55b0f8e2cecbe543909c2f927c8be750": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/japan_police/wm_Metropolitan_Police_Department_and_Tokyo_High_Court_.jpg"
+    ],
+    "f4ccb2bf2f77f954ceb0e7342de798a75305b9fe27b6031fb2d25637675d3639": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/japan_police/wm_Metropolitan_Police_Department_20150915_jpg.jpg"
+    ],
+    "36d30e3f3fe907c6419ea5e2aa71e2b08a63cd04577de02e61cd2854a8fa1ff6": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/japan_police/wm_Metropolitan_Police_Department_and_Police_General_Bu.jpg"
+    ],
+    "94f462a23a80948d3a3ddc199c364aff369a76dd01331afaa99a46a74a938acb": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/thai_parliament/wm_Sappaya-Sapasathan__I__jpg.jpg"
+    ],
+    "531f9f633f4290bfaa83062fbc0790ed73b9c1ec0c775e1a13494e0729e9cab4": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/thai_parliament/wm_Sappaya-Sapasathan__cropped__jpg.jpg"
+    ],
+    "ea0c631c5e5b473632c6bbfecefc6a7a0cd2392db96fdbb40f0f25bf5100279b": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/osaka/wm_City_view_from_Osaka_Castle__6453226205__jpg.jpg"
+    ],
+    "450d0361b39fa15e08a30526abe7b53778f14fc41044e988d218e911ad22a176": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/airport/wm_Concourse_G__Suvarnabhumi_Airport_Terminal__Bangkok_.jpg"
+    ],
+    "f5ee819cdeb34c17c4b56ec186db3ce79aa6d28af1937145954aae847e6704dc": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/airport/wm_Suvarnabhumi_Airport_Terminal_C_interior__I__jpg.jpg"
+    ],
+    "c26a32c13bc38bc01307aa7006aaeb547c5408f0d990b307a82eeae1e34400cb": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/airport/wm_Buses_in_Suvarnabhumi_Airport_Bus_Terminal__7__jpg.jpg"
+    ],
+    "c7b823d517d2a867d573c44415cadcef0e53333d65455cb72d98ce81d6e9cdf0": [
+      "ep17_chiangrai_school_arsenic/assets/parallax3d/p3d_02.mp4"
+    ],
+    "8c4d11077a3bc33528f468c977f70c587f6d61e56283913cc6b310e4c156a5cf": [
+      "ep17_chiangrai_school_arsenic/assets/parallax3d/p3d_01.mp4"
+    ],
+    "e9de7c40865e31eedc93ad765ff475bf0419069ec991bff834a26841095da267": [
+      "ep17_chiangrai_school_arsenic/assets/parallax3d/p3d_10.mp4"
+    ],
+    "47f0de375892bd659cf3ab659e61219fb0ca7fa8402ef3b25fe83c187e5bd0cd": [
+      "ep17_chiangrai_school_arsenic/assets/parallax3d/p3d_04.mp4"
+    ],
+    "7c3fda4e9f5e96badda34803f23c4c524f2080ff1c1e65d3b18f7ffde9bd20ce": [
+      "ep17_chiangrai_school_arsenic/assets/parallax3d/p3d_09.mp4"
+    ],
+    "40c23840c3d038f39e61c96096ec6c65a417c97df70ccf8d53760564eb652803": [
+      "ep17_chiangrai_school_arsenic/assets/parallax3d/p3d_11.mp4"
+    ],
+    "b7d1d3704b058388807cd926107c4bccfe5bdce1ee443d964d71e9153ba041e9": [
+      "ep17_chiangrai_school_arsenic/assets/parallax3d/p3d_07.mp4"
+    ],
+    "f2726df8fdd60a051161abee05c0af27bf63dfc2a037272d33afaf45d6593a2e": [
+      "ep17_chiangrai_school_arsenic/assets/parallax3d/p3d_05.mp4"
+    ],
+    "abdd893a96ae3237a65ea194ccb2079c493d2758437be2b1cae440ac4ea26110": [
+      "ep17_chiangrai_school_arsenic/assets/parallax3d/p3d_03.mp4"
+    ],
+    "7c71c63f43c2a3c3a15ae5690a140a6047c2500abf36ad7eba6d9c8b394789cd": [
+      "ep17_chiangrai_school_arsenic/assets/parallax3d/p3d_06.mp4"
+    ],
+    "0396d3079ebbb1866995b5e6e90318a937581f6f4ad974f70b7a249c033d4a15": [
+      "ep17_chiangrai_school_arsenic/assets/parallax3d/p3d_08.mp4"
+    ],
+    "dc84192cc74dffca1befb3ae9c27a065f1c838e7c74243c84acab239bb48502c": [
+      "ep17_chiangrai_school_arsenic/assets/maps/map_02_kok_seepage.jpg"
+    ],
+    "cac94105ef928b09d8777580c22f075447a79cf74c3649dbdbc234d0e32dc034": [
+      "ep17_chiangrai_school_arsenic/assets/maps/map_03_north_watch.jpg"
+    ],
+    "ff86963d504ddcea5030bb32f5ae4f3f585033400c12507bfd0dc1edb680d998": [
+      "ep17_chiangrai_school_arsenic/assets/maps/map_01_maeyao_school.jpg"
+    ],
+    "149b44ba76eec6f545eb1e7192bd945bbda2158b1bdb4fb5d1adaba48da8de78": [
+      "ep17_chiangrai_school_arsenic/assets/stills/still_01_school_well_hero.jpg"
+    ],
+    "a01cf80448287860139d2b720c9c1ae0c19ec97d8818c67c5d6c449fbc323d15": [
+      "ep17_chiangrai_school_arsenic/assets/stills/still_10_upstream_mine.jpg"
+    ],
+    "7ef2a747165c245b8ce39fd9d6588304d787b06e663e7971ac375c01cf658149": [
+      "ep17_chiangrai_school_arsenic/assets/stills/still_09_water_truck_ro.jpg"
+    ],
+    "8efab64d6f449b5d33f234ea2ec6bb1c777fad7d1e4a6277fae9c6017fc25595": [
+      "ep17_chiangrai_school_arsenic/assets/stills/still_08_clinic_urine_tubes.jpg"
+    ],
+    "26785e52ec419d941effe41da8762acc5dab512a17fbdd0e35edabca2840200e": [
+      "ep17_chiangrai_school_arsenic/assets/stills/still_02_lab_beaker.jpg"
+    ],
+    "afa0c9e4f5feb670db1b80212213aacd086164a905164e6e564649053343f872": [
+      "ep17_chiangrai_school_arsenic/assets/stills/still_04_borehole_cutaway.jpg"
+    ],
+    "ecaf05443eb32bfa4399493197f32beb9791f0ddf40272bd6146c3632a78cafb": [
+      "ep17_chiangrai_school_arsenic/assets/stills/still_03_boarding_dorm.jpg"
+    ],
+    "26c7f21d370e5b8b13fd218ce7d9341b8c1453f2d6eee1bec97ca748bdd139bf": [
+      "ep17_chiangrai_school_arsenic/assets/stills/still_11_filter_vs_mine.jpg"
+    ],
+    "45f830c9ed5fcc50bf8e104286b25a34353542084a771d3f1e23aa7db1051dc0": [
+      "ep17_chiangrai_school_arsenic/assets/stills/still_07_flood_riverbank.jpg"
+    ],
+    "73f66200cd603ce478cfecbf4e662b7f60aa6bdb1bb5077182ae68ab69f7650d": [
+      "ep17_chiangrai_school_arsenic/assets/stills/still_06_drill_flushing.jpg"
+    ],
+    "1c98410ede16ef5eaa05661a9f2122c9cd57c1fe657663599472bf7fb72d3188": [
+      "ep17_chiangrai_school_arsenic/assets/stills/still_05_microscope_arsenic.jpg"
+    ],
+    "65fd14b3948c24eaf2982df662618d97065af22c8d5e4e2ee706b85f7dccaaa5": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Former_water_testing_laboratory__Metropolitan_Water_.jpg"
+    ],
+    "e9f19e0636bbabe04d570961bc63fff85c556f6dbbfad02f3b7e6be7be0dece0": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Las_Médulas__51219630022__jpg.jpg"
+    ],
+    "152e5cd8a2b48bfde9a3ecc02f26a92defd5239007bcc2e6b8dba776408068f3": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Sunrise_Dam_Gold_Mine_open_pit_04_jpg.jpg"
+    ],
+    "17e44b3ccf7c6a63285584e80335f5f6bcd0591541b9d4a3a4b2a1f61d8a5cf8": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Former_water_laboratory__New_River_Head_-_geograph_o.jpg"
+    ],
+    "d671a12ca9db1b2d59a032d8153350ceab24fd0e84aea710aca3265c95bf21f7": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Doi_Pui_mountains__Chiang_Mai__Thailand_jpg.jpg"
+    ],
+    "69dc9857d7215021c11ebd95e18253d7f88612c2877521c51b68f478ca7b476c": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Boat_on_Mekong_River_-_Laos_on_the_Other_Side_-_Chia.jpg"
+    ],
+    "a40b97076fd19746c14379b67bca2e47f67340142ad679e544bd42905f91a15f": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Ministry_of_Education_Thailand_building_jpg.jpg"
+    ],
+    "14891d7934356b622c23bc8f20b812254aa32c1e75fe9e94ea92a687f4536f86": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Mae_Sai_hills__Northern_Thailand_jpg.jpg"
+    ],
+    "565f638a9c9bacb1ef1463668eed7f567e0b45074c7ed57b333cb5ca0ebebcf7": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_East_Meets_West_in_Thailand_1952__10__jpg.jpg"
+    ],
+    "159bc80a6e39b9b57be4a16999e6e9eaa452b15e4e8fe5cb60739353dad89435": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Chiang-Rai_Thailand_Clock-Tower-00_jpg.jpg"
+    ],
+    "01184631dc6b0aeb5eb9db35556f089af401ae4dc6a7333518efb24818ac72fe": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Floods_in_Thailand__seen_from_Japan-Bangkok_flight_j.jpg"
+    ],
+    "2b58753c03cdd37c5ee19688ff8eb5ab6f8d980f903c86ab6a097d6ed8ab172f": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Elephant__Kok_River__Chiang_Rai__Thailand_jpg.jpg"
+    ],
+    "7b98051f79f6ca564f6b751a7d7d292f410496389c61fbdbc9f4193337e04369": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Doi_Pui_forest__Chiang_Mai__Thailand_jpg.jpg"
+    ],
+    "37431b80267192c98076451ee39aedacef5347095a895ef7621a7c574a00e088": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Open_pit_mine_jpg.jpg"
+    ],
+    "c707d867c52141f340d9da243aadac8c1b9bd18602d52fd26c53367f0ded88ab": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Reverse_Osmosis_Plant_JPG.jpg"
+    ],
+    "1cf4c4d5ff4404623a47db39ee91e5aae5f9b4361454fb778807d4ec3d3b290b": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Boron_mine_pit_jpg.jpg"
+    ],
+    "1c401bfcb1e772bc750c78e76c8fa1fc77642afdefceb9451a63d371b2909a21": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Chiang_Saen__Golden_Triangle__Mekong_River__Thailand.jpg"
+    ],
+    "a484e904991d630a80d33bf9ce5a9c845b5451b81ae02e7a115936502475678e": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Chiang_Mai_viewed_from_Suthep_mountain_jpg.jpg"
+    ],
+    "ffbf920dd9df3fe226f3100c8ae9f20a192f0c75c3e4e7cc123de57562771982": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Reverse_osmosis_desalination_plant_JPG.jpg"
+    ],
+    "4a131c880d4f4804d2919c4d9227bdd0aa8f544b413d450216f8bdbc2f553f67": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Myanmar-Thailand_Boundary_Reference_Pillar_Mae_Sai_1.jpg"
+    ],
+    "c0a9f5c6585bc103e007eb648fcc2fa87432ac0b17ad9f2730a5071c28c08a36": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Elephants__Kok_River__Chiang_Rai__Thailand_jpg.jpg"
+    ],
+    "f913d64d8d220ecb53c1da40bb53bf76827e6d31033896c2b0a686634b28879b": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Chiang_Rai_-_Chiang_Rai_Beach_-_0001_jpg.jpg"
+    ],
+    "86abe83736eda15986ceef6438156ec5b3e9438088aad8f1964a82ae6d74e163": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Main_Gate_of_Ministry_of_Education__Thailand_jpg.jpg"
+    ],
+    "f043277758d3d8031a7b0330813a4db788c2983c0d2f7a132f9416822e393ba1": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Chiang_Rai_-_Wat_Chetuphon_-_0003_jpg.jpg"
+    ],
+    "c03edfd0e592c4c94fbb1ddfb2820389bb5f0e4eeccb4382227a9209e2a6254d": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Chiang_rai_on_mae_kok_river__18638066398__jpg.jpg"
+    ],
+    "78b1ed9e580b9d0e0785c697c476c50e54828c44cda718510f962eeabee2a702": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Ambulyx_clavata_MHNT_CUT_2010_0_78_Wiang_Pa_Pao_Chia.jpg"
+    ],
+    "afe6b2abdb23e87ef56cfeaa2008b591b1de73878c47aeb4d68f438cbb168adb": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Reverse_Osmosis_System_jpg.jpg"
+    ],
+    "c44f64bf6eeee8c8ff5eeca9c69cfc0eb714456877b6d5c4454dc4cf5b0d100a": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Mae_Sai__Northern_Thailand_jpg.jpg"
+    ],
+    "383e56109a6c5c06dfb7f9ebd7a0cc3e9564a683e28b7d14fbcbee0f0e82542e": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Digital_laboratory_water_bath_jpg.jpg"
+    ],
+    "d41033eca7640553c5b0b5ab364535aabb7125dd9932d3d1b8af6cd5b269353a": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Laboratory_Test_Tubes__from_a_medical_laboratory_in_.jpg"
+    ],
+    "f13271da70ea310fab2f6dba69931db944470394255aff28619cf311a584bf59": [
+      "ep18_prachinburi_incinerator_600t/assets/parallax3d/p3d_02.mp4"
+    ],
+    "8180c8b7ea5006319a0d23115dbc058c56559b41152ef69838f656fd4068c727": [
+      "ep18_prachinburi_incinerator_600t/assets/parallax3d/p3d_01.mp4"
+    ],
+    "bd42781820b19a8a237a95df0c7d79d8017a4c2b0ad2008dbdcc8141ff658db9": [
+      "ep18_prachinburi_incinerator_600t/assets/parallax3d/p3d_10.mp4"
+    ],
+    "e7511da933c995b6099138b67166eaf3fca5d0e419e480b7f876023546217897": [
+      "ep18_prachinburi_incinerator_600t/assets/parallax3d/p3d_04.mp4"
+    ],
+    "57ea66c0ca850367ecff92372f489f6957e60826b6a380e875dec969c91d098f": [
+      "ep18_prachinburi_incinerator_600t/assets/parallax3d/p3d_09.mp4"
+    ],
+    "b49c3079d72b38980cfe35f6f11ba679e89675a175445b45205f1bea1df4c9c6": [
+      "ep18_prachinburi_incinerator_600t/assets/parallax3d/p3d_07.mp4"
+    ],
+    "3874f5aa0992f7a6f45f02ccad13167227fdec2363b9b081b5699966e36b66c0": [
+      "ep18_prachinburi_incinerator_600t/assets/parallax3d/p3d_05.mp4"
+    ],
+    "f52893690827e0d2d411027d6addc109af716d2c3b73a81cb0d19a0ab6a1dd35": [
+      "ep18_prachinburi_incinerator_600t/assets/parallax3d/p3d_03.mp4"
+    ],
+    "10ce652a488069976f2a96a908d3e55488d1ade0b4a457cb4dd6dfe4dac7474b": [
+      "ep18_prachinburi_incinerator_600t/assets/parallax3d/p3d_06.mp4"
+    ],
+    "099f3d98a5ceec9078d95ac6bf6ecaa430d8f1e4fc41a83910793a55a8747795": [
+      "ep18_prachinburi_incinerator_600t/assets/parallax3d/p3d_08.mp4"
+    ],
+    "87b6d5c3789255cd61021d73ce9a8576263aa4482248d356d5e10ac80e69ae71": [
+      "ep18_prachinburi_incinerator_600t/assets/maps/map_02_prachin_bangpu.jpg"
+    ],
+    "3b4f830e20961c0a853a77ae04d033756a7142025d959b9376e16d079273c9a6": [
+      "ep18_prachinburi_incinerator_600t/assets/maps/map_01_prachin_saraburi.jpg"
+    ],
+    "6a22c07c3e509cd0149c1b7c7122291b8d7867e9d1ca027a93659b371f6d06f2": [
+      "ep18_prachinburi_incinerator_600t/assets/maps/map_03_east_160_scan.jpg"
+    ],
+    "1870df6b96b6023543cc6391ad69bdf46ef3bcc9228bc1b8e77a334a33441192": [
+      "ep18_prachinburi_incinerator_600t/assets/stills/still_05.jpg"
+    ],
+    "dcec0a2f3bbecb6803fde0851411886977c1b850e7764a2298283117de4b4fd6": [
+      "ep18_prachinburi_incinerator_600t/assets/stills/still_01.jpg"
+    ],
+    "8b4a9006a2caaf4a2ff9ba144c400145a9785a560111f248c93fe8d13fd21706": [
+      "ep18_prachinburi_incinerator_600t/assets/stills/still_04.jpg"
+    ],
+    "5328f6c5387c8e3416de3313630014275d2f4f0b35e6f29dc296f0659c8fe2ec": [
+      "ep18_prachinburi_incinerator_600t/assets/stills/still_08.jpg"
+    ],
+    "23e9c46a40c7caa40ce4e503477a1b6a3a595386f40a1fef7cb4e63d2734e789": [
+      "ep18_prachinburi_incinerator_600t/assets/stills/still_10.jpg"
+    ],
+    "7f7856f29a8ebeaaf5af12c253e410af7288c9401d76ae839a8da08e5d84bc3d": [
+      "ep18_prachinburi_incinerator_600t/assets/stills/still_06.jpg"
+    ],
+    "da09e98ad3b1081b4ed629f6803f2decb477da0fbf3687c847bd341c299964a5": [
+      "ep18_prachinburi_incinerator_600t/assets/stills/still_02.jpg"
+    ],
+    "9c9cb6e2b2b481ef779d570b9a8883154518174eba27e502abdf432e5154c320": [
+      "ep18_prachinburi_incinerator_600t/assets/stills/still_07.jpg"
+    ],
+    "12f594dde3952e0c8850e29ab201c41c707cb8f41be69d240cad83fa1734652f": [
+      "ep18_prachinburi_incinerator_600t/assets/stills/still_09.jpg"
+    ],
+    "2a4e5f27635e4c5d0d96d62200fdb10c7560655c05f4d97bb26c423bfa28e7f3": [
+      "ep18_prachinburi_incinerator_600t/assets/stills/still_03.jpg"
+    ],
+    "5eeb2cc17a64cf395052c106573ed704f59b42e3c2a7c3eb29401e189770b1b8": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Double_A_Integrated_Pulp_and_Paper_Mill_in_Prachinbu.jpg"
+    ],
+    "8e19aa1325af2b123110796d662c0e4b99d97bb319ab0553c6f1c211cd38dd9d": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_EPA_AUTHORITIES_WERE_CALLED_UPON_TO_SUPERVISE_CLEANU.jpg"
+    ],
+    "651e1a8fe440024c26f5cbd012aebb55af4c268cff03208efb1b22c23af198b9": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Scrap_Metal__Eugene__Oregon__jpg.jpg"
+    ],
+    "f8396e9e2b92320b95e5079909c3f7a30503098e2f311e440ec6a4ce9801cf85": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Agbogbloshie_Ghana_jpg.jpg"
+    ],
+    "4cc3b7f70a3d2f75ba55cfb7d04927242d2caf51bbf193174bf397f55a79ac38": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Emergency_traffic_control_on_Bang_Na_Trat_Highway_ne.jpg"
+    ],
+    "ff166c9b9ff16c6e023b5a8d59e2bafe1c60052dace76e942bc981baf2503b9c": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Moscow__Kamaz_dump_truck_with_oversized_hold__June_2.jpg"
+    ],
+    "b909c7eebcbcb11d5629e87793a8bbe9671d327251a581699f1ed8813ef9e20e": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Mitsubishi_Fuso_Canter_FE83_Dump_Truck_2024_jpg.jpg"
+    ],
+    "0832b2594a9f86c6dee8338c0a1e654cc81f0e7ccb3e9f6d69c20bec41ae0d25": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_A_dump_truck__excavator_and_a_bulldozer_work_in_a_li.jpg"
+    ],
+    "f8615f61884aa70fbab290b2d558f366d0f3e9967bf8ba4149ab9f3452487213": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Smoke_from_a_small_chimney_in_fog_jpg.jpg"
+    ],
+    "c9e3a5c208a23020d89f10c03d45e03faa53f6dbb64833e3be89b8b4cb6ca5a8": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_U_S__EPA_commemoration_of_the_first_demolition_withi.jpg"
+    ],
+    "0d68caca105c45e15f3fae319b1e9d58c46d9debe5dac3a9b57ff92533f11c12": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Incinerateur_de_dechets_JPG.jpg"
+    ],
+    "f1b807eee0d9bf63f83f70a368d56df13e3df59e91c3e166b655653801490df5": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_A_DYING_CARP_STRUGGLES_FOR_OXYGEN_IN_THE_OLENTANGY_R.jpg"
+    ],
+    "790159952fd9c121be97931041dfa3f21c39d6d3504cc236324fbd47c1f4c5ff": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Prachin_Buri_Station_JPG.jpg"
+    ],
+    "fdcc8ca6fda810e99af3cb30581a6d72eab928a450fbda0c1398952bb4844530": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Brand_Brewery_Smokestack__7808293518__jpg.jpg"
+    ],
+    "6905a1e47900e594a1d43e5d9a62d12d9f11f88695815e6aa8e91ad546203d09": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Agbogbloshie__Ghana_-_September_2019_jpg.jpg"
+    ],
+    "2d2df3315e4282de4547690e052b1a7caaf52e7e8d0374172e8b05a28d307c09": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_December_6__2012_Fresh_Kills_Landfill_Flyover__State.jpg"
+    ],
+    "94051f9578905d811463ee3eed7aace14c078204baff5d0a04daf27b2ac0bbef": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Panorama_of_Traditional_Thai_wooden_houses_and_footb.jpg"
+    ],
+    "7176115377ed11ed8cd9b9713c65467f2416a705f9c5e2ebdb36aa1f4e50c9cb": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Songthaew_in_Samut_Prakan__45__jpg.jpg"
+    ],
+    "720a115f1fc347b18f0b428708fb53e49592b341cfe401bd576fc2690abad95b": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Hazardous_waste_investigation_-_Seltsams_-_Foxboroug.jpg"
+    ],
+    "a329881ecab2a8605230acdf2fc7c26c08f98a8c9b17de38092bf01d34e25709": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Riverside_Industrial_Historic_District_Smokestack_Du.jpg"
+    ],
+    "91c064fb3a4cf0867ddab909f79ef900c3e8cd773dd849a57f9b8e4bc84dabaf": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Chevrolet_Dump_Truck__15856349052__jpg.jpg"
+    ],
+    "3657e65c12c6fc2b0450254e7312e9e0d4792a8032af05061b53e0720bc9474e": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_2011_Ayutthaya_floods_JPG.jpg"
+    ],
+    "c72b9949a7a65d16e05324c8aabeb5e7f03a8907eec0c73c3cc39d6639097f35": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Factory_Chimney_Smoke__Unsplash__jpg.jpg"
+    ],
+    "8cf15918573f42fae2d23d4e185f27aa759c3966a43a00fe9c8248523c1b9a01": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Dublin_Waste-to-Energy_Facility_jpg.jpg"
+    ],
+    "b604e2c200946c1347dc4c3a8c1f4ebaf9be7788d2be23644c1171b6a3cf24ce": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_NCDOT-Mack-dump-truck-20110706-5957557063_jpg.jpg"
+    ],
+    "9df60b14c5b768ec59ff21c8bf26740e0498f486b3a756b5f8bd2e2b05b5b1c0": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Sugarcane_field_during_raining_season__in_Nayagarh_O.jpg"
+    ],
+    "82941972fc036dc521f38a4b8965dba4e1ff606ac4da29531125f5a9328c30bc": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Sugarcane_Field_Srirangapatna_Karnataka_Jul22_R16_06.jpg"
+    ],
+    "ef93e5863f4cb35b4ad8873fceead8b99490f50c2bcd7287dbc6b8a32380c8a1": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Gateway_City_Industrial_Estate_-_panoramio_jpg.jpg"
+    ],
+    "bdbb0c89554f43e2f096ae53217b9a1652998c4f6a2844fdf63b752656b8bd13": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Knott_Landfill_-_Deschutes_County__Oregon_jpg.jpg"
+    ],
+    "25e14cad313e867bfcea898281033d472912e27ce3bc59ef2a5b611c69590d5a": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Drums_with_toxic_waste_2776_jpg.jpg"
+    ],
+    "5c53c32b1398be6ea46df823dd3b00c0ac4e67c8fbb7af196e4cfa8616794de5": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_DSC_7566-_a_city_street_filled_with_lots_of_traffic_.jpg"
+    ],
+    "3ef58a440ad379c17e24d41b0f2cdda6937e8abacbc418bfb6b4234be9678f06": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Chamber_kiln_buttresses__West_Kent_cement_plant_-_ge.jpg"
+    ],
+    "dced1b83c30419104e0c129089fb9e7fc9a78287bd02559b79de03dfc60acc5a": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Old_Ashland_Iron___Steel_Company_Industrial_Smokesta.jpg"
+    ],
+    "affd80417728ed1c9ad4f0c174807fec93aca34599c0cb4ddd642d4e092acff8": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_CroweIMG_0099_JPG.jpg"
+    ],
+    "f9ed674cccefb30775acacc329fc9f9890d4f403be6b56b065bd813c63e4e5eb": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Songthaew_in_Samut_Prakan__56__jpg.jpg"
+    ],
+    "a1beac6ff1cc64cde2e0ac9de9cea2ff8d4f6adfa6ff2669bcc2fabe51773f11": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_ABOUT_3_000_DRUMS_CONTAINING_HAZARDOUS_INDUSTRIAL_WA.jpg"
+    ],
+    "1801320c66331709dc77823e46be7ced5abf69da7ceb123f35f6bfff2bc675a5": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Royal_Thai_Police__Nissan_Sylphy_patrol_car__jpg.jpg"
+    ],
+    "d48056732e24327b02fc2b2ea04073e0c4b546828ef687a34ce8814847fc455d": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Scrap_metal_yard_jpg.jpg"
+    ],
+    "f1648fd1d8d4a6cc7acafcd0f6088ee204676bf542998e9d6d99c09b906ccd4f": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Reftinsky_reservoir_of_Sverdlovsk_region_jpg.jpg"
+    ],
+    "51150fa134c37d71c1f2ee32cf859bf577dfe34a613e5bb94ec4a4627fc0954d": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Gateway_City_Industrial_Estate_-_panoramio__1__jpg.jpg"
+    ],
+    "8846509f3eacbf1f9c1887256c14f04a785b10b34cdd3f4d410d5a16138a495b": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Songthaew_in_Samut_Prakan__62__jpg.jpg"
+    ],
+    "dd19646acaaa39ef36acbd4755a5bec94b0934a253689d6437c49a856fe91c33": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_AMATA_Factory_JPG.jpg"
+    ],
+    "88ecec9a0671a3b1b7a24118cca0b29cee3ab8d8dbca7ea8ff745125525b79fc": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Police_car_Thailand_01_JPG.jpg"
+    ],
+    "1ebcbc51b08e94946af2805db29187dcbdbfcd6f0a68c859119aca44c3901d9b": [
+      "ep2_kok_river_arsenic_9x16/assets/ep2_v3/border_cargo_real.jpg"
+    ],
+    "77cb29f371fbf41297c75386fe7372a41ab81830c7bedf4d0d862db74c73c3b8": [
+      "ep2_kok_river_arsenic_9x16/assets/ep2_v3/muddy_river_shack.jpg"
+    ],
+    "a32c0373944a0b3ccb1b1e03d6a60e2a7171b296a37fb26ee1438f97b6c4b541": [
+      "ep2_kok_river_arsenic_9x16/assets/ep2_v3/chiang_saen_sunset.jpg"
+    ],
+    "772e8a4d1da40667b9748168eec5b29f143ec51054ac43d403ce03d089dcbd34": [
+      "ep2_kok_river_arsenic_9x16/assets/ep2_v3/drone_orange_river.jpg"
+    ],
+    "22f3b95164ccc27f06bae9ec424a8b5681ac55ecced421af27620bec49886d55": [
+      "ep2_kok_river_arsenic_9x16/assets/ep2_v3/mekong_empty_market.jpg"
+    ],
+    "de2f07c51574a6fde4a6046d31e6d651a7b864b815d8971e8926653701d903a8": [
+      "ep2_kok_river_arsenic_9x16/assets/ep2_v3/chiangrai_farmer.jpg"
+    ],
+    "7ee5473dd569e5a09faca1105c017ad13b09f6e91f4967d9ba84cd7c7807fc80": [
+      "ep2_kok_river_arsenic_9x16/assets/ep2_v3/muddy_glass_cutout.png"
+    ],
+    "2439f67bf124f3d5c12e60dfcc4a0f7c2fad4b72ef5fae14c451fb7fcc751cd5": [
+      "ep2_kok_river_arsenic_9x16/assets/real/real_rare_earth_mine.jpg"
+    ],
+    "8078176c5aea97c3c0772f65b9124ea130d9637c716ff6f2939c9b7283b83157": [
+      "ep2_kok_river_arsenic_9x16/assets/real/kok_river_thaton.jpg"
+    ],
+    "42eb4a6838d74281fe8d170e89f63fab942d84482e36d0fcce2eea8e0e1be85e": [
+      "ep2_kok_river_arsenic_9x16/assets/real/sai_river_maesai.jpg"
+    ],
+    "7fb089f82d3b4c16591187d5a98879cafa01d521ef4d4b6e2c69276c2a196fbb": [
+      "ep2_kok_river_arsenic_9x16/assets/real/real_water_lab.jpg"
+    ],
+    "49ad44e165391a809df89d9da84a18bf19e661d88614d6b84a864c778806007a": [
+      "ep2_kok_river_arsenic_9x16/assets/real/golden_triangle_mekong.jpg"
+    ],
+    "8f6d6e8d7d1032d48f7847fc7279c18b713272fc801988ac0a087d24f94318c1": [
+      "ep2_kok_river_arsenic_9x16/assets/real/chiang_rai_rice.jpg"
+    ],
+    "fb9bf95fba811d4a4525874ef3eb254b1e9ba14ff42dcc5ef6780db55844efd7": [
+      "ep2_kok_river_arsenic_9x16/assets/real/nasa_iss_mekong.jpg"
+    ],
+    "8058f3112ad3f0381bc81e481cfdafa97e5fac620708f0521ffc3524d8df70fb": [
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/smart_weir.png"
+    ],
+    "a2e410acfd4a4a7e1d54bacbe489989f7e61ad7ecfcb2c55c9c47af7e07580b9": [
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/mine_shan.png"
+    ],
+    "c22bfee0108bc45daa54bbfcf5950b1adb4dc1d36f716309c2572bb617b9be7e": [
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/toxic_fish.png"
+    ],
+    "663f60a2d352ed89db8f796451214941d4df63d2769f6678f2a9060bafaf757f": [
+      "ep2_kok_river_arsenic_9x16/assets/broll/dam_weir.mp4"
+    ],
+    "ffae46099a63f25b5ecef4c3a468c412feb6dca66daed039f0f74b569e51eb0a": [
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/burning_pit.png"
+    ],
+    "b539feec2798bae9afe0355a9169beebb00f7a223083d62e8cd8e9835c108824": [
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/buried_drums.png"
+    ],
+    "b2a5e38362ebfd445bb28c704e0bd3eee7e4d26a13ebf5842aa6fc3ba5d60731": [
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/wire_dump.png"
+    ],
+    "a1504a4441abd1a31e67f606083d3820b91f0b25f9a61f2e91cab928a97b941e": [
+      "ep3_sakaeo_toxic_pit_9x16/assets/v2_real/waste_mound.jpg"
+    ],
+    "8d118a2cf8108d4e5bd695dc8069acf664ad3e7a0b4813292a32b05bf36c5731": [
+      "ep3_sakaeo_toxic_pit_9x16/assets/v2_real/sakaeo_horizon.jpg"
+    ],
+    "561c019c678984d12e9dbb4d9486affe843a584f8e47a84f1a9b3043b3010470": [
+      "ep3_sakaeo_toxic_pit_9x16/assets/v2_real/cable_scrap.jpg"
+    ],
+    "756b853906130714f0e122fe5c01d103d892f3a2ab70dd95d97e6741ed02a2aa": [
+      "ep3_sakaeo_toxic_pit_9x16/assets/v2_real/east_thailand_sat.jpg"
+    ],
+    "c0eb978b412d9fcd5d9081b435a12801061e4e3acf45e184c768eaea6d18cfba": [
+      "ep3_sakaeo_toxic_pit_9x16/assets/v2_real/quarry_pit.jpg"
+    ],
+    "c942a3e88db4d337663faeb084b2a39ffd170823276e5e66083e739c21fdde50": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p07_s13_oil_refinery.jpg"
+    ],
+    "c83bc025a4cd46039b00aa53ffade502a7018cfea4f651c5700dbbe458c8ff1f": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p15_s6b_pp_skyline.jpg"
+    ],
+    "84f9b7ba99789e7b661513b088639152b5b22bd7ea54347b909ec91aedd75e81": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p13_s23_iss_thailand.jpg"
+    ],
+    "71b7e18ed0a58dbf0c0c5e59668882a8ebb194a398e8f8386e5284f17332acb4": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p03_s5_pp_night.jpg"
+    ],
+    "45c295e3f6981cfbc335716a73effe07a9f82c1f9382ee4d5da92efd47933d36": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p06_s12_empty_clean.jpg"
+    ],
+    "692d526a312e34b6eeb88a88ad9f35ad6f33cde4874f63064282eee62ddc8b19": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p01_s2_pp_dusk.jpg"
+    ],
+    "12c6a7563c951c58edbeac8f4af557b2aa275825bfccf209654b84385aa8d93a": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p11_s20_bkk_asok.jpg"
+    ],
+    "1e984af9c9fdb5b44e02723ef43376890d1e00e9216b98592dd83f78cdca4ee2": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p09_s15_shutter_clean.jpg"
+    ],
+    "8241974d5e342485b6d63b8771694435fd0591bf20b6f32c7ec33ab2125809f0": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p10_s18_seoul_night.jpg"
+    ],
+    "dc49e47c68d05b215bc57f9d740d07b3e32b05b86e0b284dfe715a6436f0cbf1": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p05_s10_poipet_clean.jpg"
+    ],
+    "3be231df95a2fe8183f5c99c870c4964dee29e755d68b60da2edb784d3ef6620": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p12_s22_asean_hub.jpg"
+    ],
+    "6838381cd2a702ec8451dc0c66daf8c96a8381dd4806bc4f57ef70d2c426afab": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p04_s6_pp_monument.jpg"
+    ],
+    "bf7cf60acd879e88668b7187dba6d2bac42736958262f8a5952968df6837ea01": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p08_s14_warehouse.jpg"
+    ],
+    "42f50c2422fb583c7b30f158da264282f4af23b4ecb23d5d5abfb0003b42942b": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p02_s3_bkk_finance.jpg"
+    ],
+    "f1921ec6963ffac9b9084e00486a003dba7024cd2550b26b5e281480c8d4dfbd": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/broll/v5_seoul_timelapse.mp4"
+    ],
+    "d524f97f9c14c84527540daa86c19634929ffcaa2f5a9e369d33801f1ae58c61": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/broll/v2_phnompenh_mekong.mp4"
+    ],
+    "176393f338fdceb526d4286984324e5753f03801e0acda3ded3e08c4ba937b57": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/broll/v1_bangkok_traffic.mp4"
+    ],
+    "6fdf06a740c9883a08e6710dce8b034bd8c7c4a37b725a6306fb638abc1f076f": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/broll/v4_container_port.mp4"
+    ],
+    "921220ddf4d07d54d3107f8dbe2a26c280c724efa0520b35d5adeb98517ca3ed": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/ai/s19_korean_mart.jpg"
+    ],
+    "baf11bf09dc784c142fde04b972634f3e3a711d694ba193142894e4c54da8f06": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/ai/s4_signing_deal.jpg"
+    ],
+    "2709134c338524746ca730f6999d071bdc2712d04a16e55bd4e08a0b802b7a55": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/ai/s13_empty_aisle.jpg"
+    ],
+    "5216efe0ea0a8d6c9ac9b0f0132d48d86a0742b9d48ee2567b233f7183573eb5": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/ai/s11_boycott_cart.jpg"
+    ],
+    "c727ab45dc76d8a5f9ebbdc078d8229a8ba214ef350b53b6fd485cfcb262a711": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/ai/s1_dark_store.jpg"
+    ],
+    "b3ae749ac9f2fc2c5a569409b33bdb2a2528dd90982749b97e3feb5fbea9ead9": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/ai/s12_stuck_trucks.jpg"
+    ],
+    "ae4daa684a104e41018ce9fce36dea03cf8081f9c0bcc4dcc2bb496b445b2dc0": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/ai/s15_empty_petrol.jpg"
+    ],
+    "930353a9f149512abd24c4bb26f93d632227893c33221c88f22d3dc6a8a22b41": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/ai/s10_border_barricade.jpg"
+    ],
+    "f45e5e4ae9815399534c3da702dfa540909bab796466a8142cb7afa3d72353db": [
+      "ep5_blackchin_tilapia_9x16/assets/media/hero_blackchin_cover.jpg"
+    ],
+    "c85a1e570ccfd1c6bacadf28e9ba36c4192fea47bdfa5fdb5d9002ca08f57232": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_nasa_thailand.jpg"
+    ],
+    "10189ddeb7b4425fd5c31bb16ee63048b1287b200ca72ff549f2b24d58997927": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_fish_harvest.jpg"
+    ],
+    "11c45b76dd7e109010d5dd44cb9e195b3c8b51a01035f98e1a09294ff8655c08": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p02_blackchin_pile.jpg"
+    ],
+    "e35827821afbb2bf1c3e34a9fadb5d0035665bb468ea5ccf42569d966dde7faa": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_tilapia_real.jpg"
+    ],
+    "b328c5a480c9c3862504509c0e8d507c41e770784dc960032d8c5bffe0a7bf86": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p03_amphawa_canal.jpg"
+    ],
+    "5147d392f05bec6b843e551af0986f35c9a0bdc020feb96280a78cd6b6e684ac": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p05_lampao_dam1.jpg"
+    ],
+    "31cbe4213e109fe3003af5df497895a4d61fa9444435c8dd1010e1eb8003e59b": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_catfish.jpg"
+    ],
+    "94fabe45a71d0ba8ccc7d75f6db127dd0f56af86dc5c7593153b9babd0832b31": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_gulf_sat.jpg"
+    ],
+    "ad650443e45272a2714bb53704bb2d6ae81168bc8dd91d4ed91cb24a9a85adfd": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p07_barramundi1.jpg"
+    ],
+    "fe194fcf8c01f24bf8949d1c4ba3bde2730be1753356aa9c010f7a97bf9966b4": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_court.jpg"
+    ],
+    "dff003b9d70e17b34545cae82bbff760be1790c8a02330f85191b0743d1e0b9e": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p09_snakehead.jpg"
+    ],
+    "d321e95837f393c60731e0b2131ee72304ef9bce19e0ddf26f32fa41c67db0d6": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_gulf_sat_clean.jpg"
+    ],
+    "ffc61603a1818f7ec6c9cd303893371d63a83bab09ca28b5d003f86af1ba9fc8": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_courthouse.jpg"
+    ],
+    "7a166bc1f1765db76e590fe67c20ad2655e4ea1631e8ea0b448aaa5331d7cd09": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_ghana.jpg"
+    ],
+    "126df9b9838b8953994ccee10b07c7427b5beb060766ca9d8daa25c44f065490": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_cages_real.jpg"
+    ],
+    "fc42035daf85f127a068754a0bed15885ddc70897f145d067a2a24d2bf3f1d64": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p10_castnet.jpg"
+    ],
+    "a4cd38be48b893a9d34389465e30a8a9561eac8909416eb9761041fe7702e869": [
+      "ep5_blackchin_tilapia_9x16/assets/media/hero_mouthbrood.jpg"
+    ],
+    "fc320bdfd925bf0e8fca6df9443849bb970e93e44a1e5656535b6c9728a6f5a6": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_market.jpg"
+    ],
+    "59244d4bc8bdc9e2a5ac0bef44eadc9d9619138f05d01ca7c19999f54b5b4762": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_shrimp_aerial.jpg",
+      "ep5_blackchin_tilapia_9x16/assets/media/p04_shrimp_pond.jpg"
+    ],
+    "562331ae5ff63cf658b5e2d80ba8e34d2cafb75a57d9627e242e85f6ac7535bd": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p01_blackchin_clean.jpg"
+    ],
+    "c53ac06002fcf5b29f3e4d24fdc5999d61796b9dce8f4dba902a864921e35d2b": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p08_barramundi2.jpg"
+    ],
+    "4af17b4b59c8d4a0234ce4cc9f57d04de9e8bdfbaca54008ee23f2e6fc55dbee": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_mangrove.jpg"
+    ],
+    "496d2789ce2f8e25f658d6a4c8f9753346fe61a0bf4a6f51b65a5ce26ebb4e6c": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_canal_boat.jpg",
+      "ep6_krathong_cleanup_9x16/assets/images/p13_canal_boat.jpg"
+    ],
+    "1dde58023e19137c2575ca5fb5bdc673b226d6833abd50139cd974d76e9a272c": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p01_blackchin_vert.jpg"
+    ],
+    "c2ef6df76e9c2db73eddb39b3453da8f2de4b792efba3984faece6bee8d16620": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p06_lampao_dam2.jpg"
+    ],
+    "734fe4b8f9bd3327d5e5f4c104aa1ba0404891c24b57fd6f10e678e8e3c8601a": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_songkhla.jpg"
+    ],
+    "6cdfb6c54d49195707287f1b2a16e7486b22c902caa2fcefef9751fe2a67bd3a": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v06_river1.jpg"
+    ],
+    "cadb476a9f09b5592bf8354338bf5910258225eed96fe826aae63a218a5485eb": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v05_fishing2.jpg"
+    ],
+    "09b01586bcb51555b27d8fce1953a9f065f184436c693d7f28711ced9b9fd5ba": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v01_fish_underwater1.jpg"
+    ],
+    "a9bd6dc3df68230f2e4f97763899ddeb8cd25431f7023d6faca8d9e097719503": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v11_lab2.jpg"
+    ],
+    "189b1e4e9c4106486832f5f8c0091571486d2e2aa3c3374048eaf34cde0d7ccc": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v04_fishing1.jpg"
+    ],
+    "c4d7b2a4bd18ab2d99fa0af43fe1d883009af24483eeda2f776841d880833dfc": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/qa_additions.jpg"
+    ],
+    "49487cf49f73a16e49b0103d2b1d54f28d78bc6c6b13b96ad801dc888b1425b3": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v14_water_2.jpg"
+    ],
+    "21bd2247721170a83e65541bdb2890c1d149d07604509516567a635204b8a047": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v02_fish_underwater2.jpg"
+    ],
+    "2752a501a39352a7b55abda5c659fb73b5810b153f116ae9c4f9f4b811603fef": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v14_water_1.jpg"
+    ],
+    "08002d6af71c35f9573c74cf09f50bcae8db28c3fad37cb2eb9af48a07026395": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v13_boat_1.jpg"
+    ],
+    "1b8a5f0fdba8a8048cdd5419cc1000d9b43524048551a87fe9634974e70414ec": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v13_boat_2.jpg"
+    ],
+    "7a63e504d17516ae434541a99d89fb3d3914c76c731950bfcd10282dba59bb18": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v03_fish_school.jpg"
+    ],
+    "7e1ca801baf106d4559946c2b7104a18e1c7e21cd665e1782a11b6f6d1fcb6a8": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v09_ocean_waves.jpg"
+    ],
+    "6a1cfae16a07502c2ac381cacd9a9a839a4ea1a73f2f1371269753e4abd06f03": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v10_lab1.jpg"
+    ],
+    "2ee0cc05cc7f74d6cf0a8c90bb62ceaab22c08301b0f3f167c721199e2e3ec36": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/qa_videos.jpg"
+    ],
+    "a3afc878809f5dead519919df4798e8acf545a7c0e18f5572d222e62657a1d14": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v07_river2.jpg"
+    ],
+    "63514d69f800c057889ec50d9c26a6955270760f7258393ab390662fcadd59da": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/qa_photos.jpg"
+    ],
+    "ef985d4f2cc1ceaffd9b72081d732396eb0088e2e5faed4c0c7891d45111a4aa": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v08_ocean_coast.jpg"
+    ],
+    "e3a8f35931887c7f50ecebfad02e852f119bbe78fbd44ee05e7bcf45577c46fa": [
+      "ep5_blackchin_tilapia_9x16/assets/videos/vid_08_open_sea_sunset.mp4"
+    ],
+    "7b26cce11f3314a8beca4d6ff552a709be64de0b210117f31489d0579387127a": [
+      "ep5_blackchin_tilapia_9x16/assets/videos/vid_02_sunset_boats.mp4"
+    ],
+    "5965fbb62c19342e74f91d078c21379553ccc7ddc4ccb6746f1a874f327da26f": [
+      "ep5_blackchin_tilapia_9x16/assets/videos/vid_03_underwater_rays.mp4"
+    ],
+    "928c177c9ccb1f3f8091a256dcd27227662e979ad4ee30d26fadc2e9bd913f76": [
+      "ep5_blackchin_tilapia_9x16/assets/videos/vid_05_fisherman_dusk.mp4"
+    ],
+    "77d6d51192633e5310108cba5b99c394b84dd13ea1e8ea027e6593b68bb64402": [
+      "ep5_blackchin_tilapia_9x16/assets/videos/vid_04_river_flow.mp4"
+    ],
+    "1625b8370f12edc1068b6085c2b5b34f220d5b7d4431497cebaa2c97d42d1314": [
+      "ep5_blackchin_tilapia_9x16/assets/videos/vid_07_lab_microscope.mp4"
+    ],
+    "20186630a5d89b15857b3e6aa9f0b5a1813a55ee07fa926ffd0b9b76c4febd37": [
+      "ep5_blackchin_tilapia_9x16/assets/videos/vid_01_flapping_fish.mp4"
+    ],
+    "aadb0664674b73f1521b855fe5ae7f6d36ec9eb5eaebc18529fc4b1e008de0ea": [
+      "ep5_blackchin_tilapia_9x16/assets/videos/vid_06_ocean_coast.mp4"
+    ],
+    "9aefd7b5f3cadb3aae228277350ec26c8cb3dad1d41c822d382aca1413e6b0e6": [
+      "ep6_krathong_cleanup_9x16/assets/images/ai01_cover_hero.jpg"
+    ],
+    "0363c83b42d9c9db1b723215beaac1a8776b2ca07f57ef4e56c79ad70d17345d": [
+      "ep6_krathong_cleanup_9x16/assets/images/p15_landfill.jpg"
+    ],
+    "69cba76c6e12520c389413dc51c127488e4d9ac59701dc56ee4fca4f33bdb60a": [
+      "ep6_krathong_cleanup_9x16/assets/images/p14_rama8_sunrise.jpg"
+    ],
+    "9f54a5cec36fc2ff003815e7b035bd3c3d7cacc98b024e5c1321a255ca7db5e7": [
+      "ep6_krathong_cleanup_9x16/assets/images/p06_rama9_night.jpg"
+    ],
+    "cc57d6e18cf8ce67a908e571df321dfadbdbf676dfda223012495f034ffc4e2c": [
+      "ep6_krathong_cleanup_9x16/assets/images/p11_lumpini_lake.jpg"
+    ],
+    "4791f385ca8b4ba6a89d2e9060b15e30bf407cb3cd4a7a7bea604037bebf93ca": [
+      "ep6_krathong_cleanup_9x16/assets/images/p12_bangkok_noi.jpg"
+    ],
+    "c6746ad1dbe707e27b329ff44ceb9fba6dee48a69fc3c43530cd08798a7aa1e0": [
+      "ep6_krathong_cleanup_9x16/assets/images/p05_rama8_night.jpg"
+    ],
+    "3a10a9a7f989b5379fe48c17309658a68946e5b47664b137063b2be3964b6e2c": [
+      "ep6_krathong_cleanup_9x16/assets/images/p16_chaophraya_2.jpg"
+    ],
+    "6bf006b7fb8cec0623afe7867d652efeca97c993439b111c474920921ad6073f": [
+      "ep6_krathong_cleanup_9x16/assets/images/p09_phrapokklao.jpg"
+    ],
+    "345269eba347d8b3e895f8411fbb528f749b03ea18f54ed042ffa4ea89089b7f": [
+      "ep6_krathong_cleanup_9x16/assets/images/p10_benjakitti.jpg"
+    ],
+    "0d56c3d675e2ce2ad28652f6a6aeee5ec76b2d4b804ee762a8f8afcde8c6bfd1": [
+      "ep6_krathong_cleanup_9x16/assets/images/p02_loy_lumpini_2.jpg"
+    ],
+    "4f3a56a1f3b45cf153dfb635115e67e0674eb096c13ccfe99e92f962cb94d516": [
+      "ep6_krathong_cleanup_9x16/assets/images/p03_loy_crowd.jpg"
+    ],
+    "9310deb0a9cbf20d9fb48a846763d46f152e29bee89e03c8ec3a27ca38974ae1": [
+      "ep6_krathong_cleanup_9x16/assets/images/p_phone.jpg"
+    ],
+    "d46ab567f650eec0c1677fc7d0f2b551b2bbac15919409fc966e3e1f8feabd5d": [
+      "ep6_krathong_cleanup_9x16/assets/images/ai02_workers_scoop.jpg"
+    ],
+    "950025901e562edee1f05582f2b3bd2d046a1279a7ca981db15a9584beafb60e": [
+      "ep6_krathong_cleanup_9x16/assets/images/ai03_bread_pond.jpg"
+    ],
+    "1b2a87cad404b7e0a3dafa105edb9d8b5e3fc1409502f4ac161d9e375cf79ef5": [
+      "ep6_krathong_cleanup_9x16/assets/images/p08_khlong_ongang.jpg"
+    ],
+    "ad6ae628fcef52d533a3eb5be485b96244b33ee91ecf4f6f024d838601826f92": [
+      "ep6_krathong_cleanup_9x16/assets/images/p04_krathong_leaf.jpg"
+    ],
+    "2467f58eff9da7abb550b9478bc92a76876f2c69248cb1c1d48aa0b3205645c0": [
+      "ep6_krathong_cleanup_9x16/assets/images/p07_chaophraya_night.jpg"
+    ],
+    "6823abe5c3d0dee5b273d085f5fb8a63a46a537278211b4ccbb600345d5549ff": [
+      "ep6_krathong_cleanup_9x16/assets/images/p01_loy_lumpini_1.jpg"
+    ],
+    "a95154008259e081bd92be3833f22b8d89d65615d6418c85cab8fbf3ffcfc464": [
+      "ep6_krathong_cleanup_9x16/assets/images/p_trees.jpg"
+    ],
+    "1dd8eae12c996ae10a38922f41d2f62871748df68443e4dc2e0a423a36aa272d": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v05_candles_water.jpg"
+    ],
+    "653d8781664bbd6e04cbff36e86133f6bbf2df74063da5b5ba73d88b8610cd9e": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v12_river_dark.jpg"
+    ],
+    "737a1fded8f2eb126b158872f04972bd7224f6ae2c55bd222b8bf18307e283e9": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v11_bangkok_skyline.jpg"
+    ],
+    "6d95a722ddc0a608d24e4af756210bb05cb616dd9fd708b01a8c0908afa17a5d": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v04_boat_night.jpg"
+    ],
+    "77cc98570159265a4a5d17196559230b3a93a15c8b3a3ee5796e358ca7ec0ac5": [
+      "ep6_krathong_cleanup_9x16/assets/qa/qa_replacements.jpg"
+    ],
+    "5a53c9d836465802a362c3f5429d15aa5030d367c03e04d2e5209ed695702050": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v06_lantern_water.jpg"
+    ],
+    "4f87a3609ab8069a43568351e6b18e0417a720dcb056a0bd97a3867a44255b47": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v09_river_sunrise.jpg"
+    ],
+    "c50b1ca973a4608ebe36c3ba0f09a4bc88534c2a8957f591bf916b36951ccc1e": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v01_bangkok_night.jpg"
+    ],
+    "861aee1cfad9597d06c926aed33e7aebe89e552066f9a9480fefd8e3b37f6817": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v10_bridge_night.jpg"
+    ],
+    "822165129dea6f99ff0689a0cdbd7ed13aff6374f58ede64964655c3f4c0f374": [
+      "ep6_krathong_cleanup_9x16/assets/qa/contact_sheet_ep6.jpg"
+    ],
+    "cd521b730c8011deb1565edfd170761c2df363490dce69d9c7a27caec965b12d": [
+      "ep6_krathong_cleanup_9x16/assets/qa/qa_videos.jpg"
+    ],
+    "fdc6f47946b61e5d6cf1123bdde14776f52ae1d79ea78994d99f9150528e47a2": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v02_bangkok_river.jpg"
+    ],
+    "39489fd035daebcf1199f04b11feae08be5b81649e7b764a33365203ce7ebd66": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v08_park_lake.jpg"
+    ],
+    "26d4b9c0d8fcabdca22bc2c499e293a39f4adc92db4569b598bcd22b3345c3de": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v03_river_night.jpg"
+    ],
+    "2246d35a6c5f3c3ca50bc5adf0666319f0c14f1996e6791a6a0f2eb615dbc967": [
+      "ep6_krathong_cleanup_9x16/assets/qa/qa_photos.jpg"
+    ],
+    "7715a79c2e36ba218f2bcd337fda60395094cf1251766e8b462c5afa4e20d446": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v07_garbage_truck.jpg"
+    ],
+    "605ad188b9fa4ebe495db00c6a6da1dbad3159e0a6475e5097e34027aa99122f": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v13_bridge_lights.jpg"
+    ],
+    "7c4283cea7e7dfc2480bb0b493946024392d5430bad6f7532c9acdbfbaf41595": [
+      "ep6_krathong_cleanup_9x16/assets/videos/v07_waste_truck.mp4"
+    ],
+    "c77ef5a715c55d3b7aed658933adf7fc5618c5bc8ad3adbb5fbbc5628d601a24": [
+      "ep6_krathong_cleanup_9x16/assets/videos/v01_candles_water.mp4"
+    ],
+    "b1932c4296c7ce150fb01c297126b402aa845cc2e03b056a8863c9b2c21b0fcf": [
+      "ep6_krathong_cleanup_9x16/assets/videos/v04_boat_night.mp4"
+    ],
+    "8f2c99f8ca6e25545e91aaa509afcb307d07f8e3f0c46637e2c3578e92d922a5": [
+      "ep6_krathong_cleanup_9x16/assets/videos/v03_river_dark.mp4"
+    ],
+    "184b3838687a7bb867b7709f4615590d446fb4311eda45c4a1505086454c4763": [
+      "ep6_krathong_cleanup_9x16/assets/videos/v06_bangkok_park.mp4"
+    ],
+    "9f1f16c6688bc6a6285bcefeffe6e93106ca8f582f2da0c8f662b4c6b15f2e76": [
+      "ep6_krathong_cleanup_9x16/assets/videos/v02_bangkok_night.mp4"
+    ],
+    "d0883e3055d7773b95c1cac59db36234f80bbbe5094f1fd9562a54c3697e305d": [
+      "ep6_krathong_cleanup_9x16/assets/videos/v05_city_bridges.mp4"
+    ],
+    "6a549e8076db4b56f6c964359e0a39744dd6e2dd19040221a789a7aed769a9f9": [
+      "ep6_krathong_cleanup_9x16/assets/videos_raw/v03_river_night_31063.mp4"
+    ],
+    "98b44698de16b0a0594348770e057b7d5a121eec3d7aaf0dbdf066187281777c": [
+      "ep6_krathong_cleanup_9x16/assets/videos_raw/v08_park_lake_30395.mp4"
+    ],
+    "9a68434c4e3c4a23128c9409abef773f621de313095bb69523b86b69e2497cc8": [
+      "ep6_krathong_cleanup_9x16/assets/videos_raw/v13_bridge_lights_42042.mp4"
+    ],
+    "b70e61edd75ed020f1a3a65bf784ecc4946de2f561a05e938ebbbf92fc1f5370": [
+      "ep6_krathong_cleanup_9x16/assets/videos_raw/v02_bangkok_river_21917.mp4"
+    ],
+    "b4aa8931585163e44760a2e5faaf478f61a0f77b2a6bb13a33973d35952d4cef": [
+      "ep6_krathong_cleanup_9x16/assets/videos_raw/v07_garbage_truck_49213.mp4"
+    ],
+    "267744d9f0e60dc10db1d99120753f01f5dbad829be0e92328e890741c95ec94": [
+      "ep6_krathong_cleanup_9x16/assets/videos_raw/v11_bangkok_skyline_27770.mp4"
+    ],
+    "46a151e80d21462603fd5cb2de769645016167204d9c4a57ad384d0b3d6c973f": [
+      "ep6_krathong_cleanup_9x16/assets/videos_raw/v04_boat_night_36300.mp4"
+    ],
+    "16620eabe185cbdeff884e881c6dd005e5c198ce9c7100bf62a79e018cdab99e": [
+      "ep6_krathong_cleanup_9x16/assets/videos_raw/v12_river_dark_31087.mp4"
+    ],
+    "50e7f2b1a4d603b5e00995d513394ed19a2911b0d9689ba8b32fbbdc71e094ba": [
+      "ep6_krathong_cleanup_9x16/assets/videos_raw/v05_candles_water_30241.mp4"
+    ],
+    "08b37f77cf52f54bca9d92493c069125518fbaab8d8f6e4085f51b5aa9e1f2c2": [
+      "ep6_krathong_cleanup_9x16/assets/videos_raw/v01_bangkok_night_21916.mp4"
+    ],
+    "d007ce508ab54ba29cf5c1e4944d5eddb445fb574eb673b3183790c1ccbff6fb": [
+      "ep6_krathong_cleanup_9x16/assets/videos_raw/v09_river_sunrise_34886.mp4"
+    ],
+    "ad8d2d744ed2498de57b2285e529e9bf992e4f88eed75bb61c1e5ddb86a69173": [
+      "ep7_microplastics_thailand_9x16/assets/images/i13_bangpakong_river1.jpg"
+    ],
+    "8971f432dfe3705d2b6e84d26e031aa53ef9e05a0fe20d37bd1123daa04ccba3": [
+      "ep7_microplastics_thailand_9x16/assets/images/i17_kettle_boil.jpg"
+    ],
+    "b7b0bdfa78991de5a468f520f6753692b2ab9ab550190928c5e73fbb926de7ac": [
+      "ep7_microplastics_thailand_9x16/assets/images/i02_plathu_thai.jpg"
+    ],
+    "a0a4c5cf088d99c021d3965a65a6c49d539af7ca56705a56aff082b34cf2159a": [
+      "ep7_microplastics_thailand_9x16/assets/videos/v05_microscope.mp4"
+    ],
+    "d8230b826c82476f5a369976d4e25b3dba4e51a7f926581add2fec15b4900e51": [
+      "ep7_microplastics_thailand_9x16/assets/videos/v18_pour_clean.mp4"
+    ],
+    "01a386f68a225da9fd666847b05707f1221d77853d7c08282309ae60ca70f749": [
+      "ep7_microplastics_thailand_9x16/assets/videos/v01_drink_water.mp4"
+    ],
+    "ceee232bb2be04f15cf7e8160903f3fabcf399711f87369a49a7340dff5178fe": [
+      "ep7_microplastics_thailand_9x16/assets/videos/v02_mackerel_grill.mp4"
+    ],
+    "832435876bb73d0c2eddc039332d4edafa535dc8b79a003dfabc5bfc71132f76": [
+      "ep7_microplastics_thailand_9x16/assets/videos/v09_plastic_waste.mp4"
+    ],
+    "b7257fc222b49aee9da36137adec9f5f7914bd67b660b8f07b282095375a8f6c": [
+      "ep8_ewaste_538_factories_9x16/assets/media/real_s14_water.mp4"
+    ],
+    "ff7e66a1b8b09088f4cfe328b5e8d7310bd98f78421086a900d3e22c90476e23": [
+      "ep8_ewaste_538_factories_9x16/assets/cutouts/s08_container.png"
+    ],
+    "faf16a8d9a5ce4657e9522665d56b3b1ecd8c7b509ebffc0b233e75370a09cb4": [
+      "ep8_ewaste_538_factories_9x16/assets/cutouts/s02_phone_battery.png"
+    ],
+    "e2fcbc7e90e2af980ea2757551561503da873c17177cabef0cabc838407f39d2": [
+      "ep8_ewaste_538_factories_9x16/assets/cutouts/s05_lithium_pile.png"
+    ],
+    "5133bb9b2ec645492be7bc038df898f338e2a53513ace31d8e4b30a6b3db5cac": [
+      "ep8_ewaste_538_factories_9x16/assets/cutouts/s18_megaphone_phone.png"
+    ],
+    "c3d4caa8534180df6305001d6688fe1718530abaed266ebe19daa316096f8c5a": [
+      "ep8_ewaste_538_factories_9x16/assets/cutouts/s13_gavel_files.png"
+    ],
+    "3e5f6d66c2335e2e0eea432c0bbb4e7946a2e5453a94a3f4cc5ad1df9c324421": [
+      "ep8_ewaste_538_factories_9x16/assets/cutouts/s16_ewaste_bin.png"
+    ],
+    "32bde3ce280db0cf53032cdf9995d9082b1607904d306a304286472ed3f262fd": [
+      "ep8_ewaste_538_factories_9x16/assets/cutouts/s11_wires_drums.png"
+    ],
+    "9dc225e0ea4ca6d82440cc11e170e50841633a67a961bcff3953ddd81e0c7100": [
+      "ep9_diesel_3934_9x16/assets/media/real_s10_pumping.mp4"
+    ],
+    "3ff39bde2a91058ed82216cf9e2aaa15fb7bc001463109372fe52da05823b963": [
+      "ep9_diesel_3934_9x16/assets/media/real_s01_gas_station.mp4"
+    ],
+    "3b82e3568a6b64dd5b949c4c68d6b7ceb56b87d5f0bc0ab39d757feb41041ee4": [
+      "ep9_diesel_3934_9x16/assets/media/real_s13_traffic.mp4"
+    ],
+    "169965a1855eac8ed70444509d739956a4d68fb8b399d4d2ab17f08d12de2a04": [
+      "ep9_diesel_3934_9x16/assets/media/real_s04_trucks.mp4"
+    ],
+    "d598c86c4c7d5c97aa43f737ac686d44628424fe23bd5cd8086d87f8083488e9": [
+      "ep9_diesel_3934_9x16/assets/media/real_s07_refinery.mp4"
+    ],
+    "cb764e5fc9ab1c035c19108014b7ea03be33ad809a5542a5ecdc299b47019f6a": [
+      "ep9_diesel_3934_9x16/assets/cutouts/s11_banknotes_coins.png"
+    ],
+    "8549f71d6c4be7c5f4e047e779680754bb4bc6b14b735857886c1b0b479a3dc9": [
+      "ep9_diesel_3934_9x16/assets/cutouts/s08_barrels.png"
+    ],
+    "66910b65fe4b3138189ae6b1884036875189e2b9b8061b7474839650a0311242": [
+      "ep9_diesel_3934_9x16/assets/cutouts/s05_cash_pump.png"
+    ],
+    "35c6222271c9cff3ee6a281cd48061b3b51f7a6b2c6cfb46591724109ba87826": [
+      "ep9_diesel_3934_9x16/assets/cutouts/s02_nozzles.png"
+    ],
+    "213cdfa79ac3a1197931e168bfa047b8d873967f9d87eef9a40a9c3b35c8349d": [
+      "ep9_diesel_3934_9x16/assets/cutouts/s14_fuel_gauge.png"
+    ]
+  },
+  "phashes": {
+    "fac6944e13387a55": [
+      "e_waste_china_thailand_9x16/assets/cutouts/battery_sticker.png",
+      "e_waste_final_pro_9x16/assets/cutouts/battery_sticker.png",
+      "e_waste_youtuber_v4_9x16/assets/cutouts/battery_sticker.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/battery_sticker.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/battery_sticker.png"
+    ],
+    "cb2c34c3c93cc3d3": [
+      "e_waste_china_thailand_9x16/assets/cutouts/earth_cutout.png",
+      "e_waste_final_pro_9x16/assets/cutouts/earth_cutout.png",
+      "e_waste_youtuber_v4_9x16/assets/cutouts/earth_cutout.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/earth_cutout.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/earth_cutout.png"
+    ],
+    "bec44a69d62bb416": [
+      "e_waste_china_thailand_9x16/assets/cutouts/factory_sticker.png",
+      "e_waste_final_pro_9x16/assets/cutouts/factory_sticker.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/factory_sticker.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/factory_sticker.png"
+    ],
+    "aaf4c00b9f5ada0e": [
+      "e_waste_china_thailand_9x16/assets/cutouts/owl_investigate.png",
+      "e_waste_final_pro_9x16/assets/cutouts/owl_investigate.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/owl_investigate.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/owl_investigate.png",
+      "ep4_7eleven_cambodia_exit_9x16/assets/cutouts/owl_investigate.png"
+    ],
+    "fa90a14b973cd664": [
+      "e_waste_china_thailand_9x16/assets/cutouts/shredded_sticker.png",
+      "e_waste_final_pro_9x16/assets/cutouts/shredded_sticker.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/shredded_sticker.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/shredded_sticker.png"
+    ],
+    "ad3dd03390f297c2": [
+      "e_waste_china_thailand_9x16/assets/cutouts/container_sticker.png",
+      "e_waste_final_pro_9x16/assets/cutouts/container_sticker.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/container_sticker.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/container_sticker.png"
+    ],
+    "eade95399e371220": [
+      "e_waste_china_thailand_9x16/assets/cutouts/earth_sticker.png",
+      "e_waste_final_pro_9x16/assets/cutouts/earth_sticker.png",
+      "e_waste_youtuber_v4_9x16/assets/cutouts/earth_sticker.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/earth_sticker.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/earth_sticker.png"
+    ],
+    "bfc4944bd807cb92": [
+      "e_waste_china_thailand_9x16/assets/cutouts/owl_shocked.png",
+      "e_waste_final_pro_9x16/assets/cutouts/owl_shocked.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/owl_shocked.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/owl_shocked.png",
+      "ep4_7eleven_cambodia_exit_9x16/assets/cutouts/owl_shocked.png"
+    ],
+    "fac5cd3098c2a43f": [
+      "e_waste_china_thailand_9x16/assets/cutouts/water_sticker.png",
+      "e_waste_final_pro_9x16/assets/cutouts/water_sticker.png",
+      "e_waste_youtuber_v4_9x16/assets/cutouts/water_sticker.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/water_sticker.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/water_sticker.png"
+    ],
+    "99d963179a0d2576": [
+      "e_waste_china_thailand_9x16/assets/cutouts/phone_cutout.png",
+      "e_waste_final_pro_9x16/assets/cutouts/phone_cutout.png",
+      "e_waste_youtuber_v4_9x16/assets/cutouts/phone_cutout.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/phone_cutout.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/phone_cutout.png"
+    ],
+    "d04b1f3e6b912cd2": [
+      "e_waste_china_thailand_9x16/assets/cutouts/fish_cutout.png",
+      "e_waste_final_pro_9x16/assets/cutouts/fish_cutout.png",
+      "e_waste_youtuber_v4_9x16/assets/cutouts/fish_cutout.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/fish_cutout.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/fish_cutout.png"
+    ],
+    "aec8d306ecb881b7": [
+      "e_waste_china_thailand_9x16/assets/cutouts/phone_sticker.png",
+      "e_waste_final_pro_9x16/assets/cutouts/phone_sticker.png",
+      "e_waste_youtuber_v4_9x16/assets/cutouts/phone_sticker.png",
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/phone_sticker.png",
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/phone_sticker.png"
+    ],
+    "be60d1a7cd18d4b1": [
+      "e_waste_china_thailand_9x16/assets/img/pcb_macro.jpg",
+      "e_waste_collage_v3_9x16/assets/img/pcb_macro.jpg",
+      "e_waste_final_pro_9x16/assets/img/pcb_macro.jpg",
+      "e_waste_youtuber_v4_9x16/assets/img/pcb_macro.jpg",
+      "ep2_kok_river_arsenic_9x16/assets/img/pcb_macro.jpg",
+      "ep3_sakaeo_toxic_pit_9x16/assets/img/pcb_macro.jpg"
+    ],
+    "eb14344b9c36c16f": [
+      "e_waste_china_thailand_9x16/assets/img/dinner_plate.jpg",
+      "e_waste_collage_v3_9x16/assets/img/dinner_plate.jpg",
+      "e_waste_final_pro_9x16/assets/img/dinner_plate.jpg",
+      "e_waste_youtuber_v4_9x16/assets/img/dinner_plate.jpg",
+      "ep2_kok_river_arsenic_9x16/assets/img/dinner_plate.jpg",
+      "ep3_sakaeo_toxic_pit_9x16/assets/img/dinner_plate.jpg"
+    ],
+    "ca83b1e4ecf9640b": [
+      "e_waste_china_thailand_9x16/assets/img/polluted_water.jpg",
+      "e_waste_collage_v3_9x16/assets/img/polluted_water.jpg",
+      "e_waste_final_pro_9x16/assets/img/polluted_water.jpg",
+      "e_waste_youtuber_v4_9x16/assets/img/polluted_water.jpg",
+      "ep2_kok_river_arsenic_9x16/assets/img/polluted_water.jpg",
+      "ep3_sakaeo_toxic_pit_9x16/assets/img/polluted_water.jpg"
+    ],
+    "8abe95823f71c94a": [
+      "e_waste_china_thailand_9x16/assets/img/farm_food.jpg",
+      "e_waste_collage_v3_9x16/assets/img/farm_food.jpg",
+      "e_waste_final_pro_9x16/assets/img/farm_food.jpg",
+      "e_waste_youtuber_v4_9x16/assets/img/farm_food.jpg",
+      "ep2_kok_river_arsenic_9x16/assets/img/farm_food.jpg",
+      "ep3_sakaeo_toxic_pit_9x16/assets/img/farm_food.jpg"
+    ],
+    "c3133d6d919892e7": [
+      "e_waste_china_thailand_9x16/assets/img/brain_xray.jpg",
+      "e_waste_collage_v3_9x16/assets/img/brain_xray.jpg",
+      "e_waste_final_pro_9x16/assets/img/brain_xray.jpg",
+      "e_waste_youtuber_v4_9x16/assets/img/brain_xray.jpg",
+      "ep2_kok_river_arsenic_9x16/assets/img/brain_xray.jpg",
+      "ep3_sakaeo_toxic_pit_9x16/assets/img/brain_xray.jpg"
+    ],
+    "ff20ff0780f83832": [
+      "e_waste_china_thailand_9x16/assets/img/pcb_dark.jpg",
+      "e_waste_collage_v3_9x16/assets/img/pcb_dark.jpg",
+      "e_waste_final_pro_9x16/assets/img/pcb_dark.jpg",
+      "e_waste_youtuber_v4_9x16/assets/img/pcb_dark.jpg",
+      "ep2_kok_river_arsenic_9x16/assets/img/pcb_dark.jpg",
+      "ep3_sakaeo_toxic_pit_9x16/assets/img/pcb_dark.jpg"
+    ],
+    "993488b19ea65bcd": [
+      "e_waste_china_thailand_9x16/assets/img/ewaste_pile.jpg",
+      "e_waste_collage_v3_9x16/assets/img/ewaste_pile.jpg",
+      "e_waste_final_pro_9x16/assets/img/ewaste_pile.jpg",
+      "e_waste_youtuber_v4_9x16/assets/img/ewaste_pile.jpg",
+      "ep2_kok_river_arsenic_9x16/assets/img/ewaste_pile.jpg",
+      "ep3_sakaeo_toxic_pit_9x16/assets/img/ewaste_pile.jpg"
+    ],
+    "c03878b5130fd7b9": [
+      "e_waste_china_thailand_9x16/assets/img/paper_texture.jpg",
+      "e_waste_final_pro_9x16/assets/img/paper_texture.jpg",
+      "e_waste_youtuber_v4_9x16/assets/img/paper_texture.jpg",
+      "ep2_kok_river_arsenic_9x16/assets/img/paper_texture.jpg",
+      "ep3_sakaeo_toxic_pit_9x16/assets/img/paper_texture.jpg",
+      "ep4_7eleven_cambodia_exit_9x16/assets/img/paper_texture.jpg"
+    ],
+    "c16161701e5f96dd": [
+      "e_waste_china_thailand_9x16/assets/img/green_sprout.jpg",
+      "e_waste_collage_v3_9x16/assets/img/green_sprout.jpg",
+      "e_waste_final_pro_9x16/assets/img/green_sprout.jpg",
+      "e_waste_youtuber_v4_9x16/assets/img/green_sprout.jpg",
+      "ep2_kok_river_arsenic_9x16/assets/img/green_sprout.jpg",
+      "ep3_sakaeo_toxic_pit_9x16/assets/img/green_sprout.jpg"
+    ],
+    "8ee6799933234c3c": [
+      "e_waste_china_thailand_9x16/assets/img/brain_clean.jpg",
+      "e_waste_collage_v3_9x16/assets/img/brain_clean.jpg",
+      "e_waste_final_pro_9x16/assets/img/brain_clean.jpg",
+      "e_waste_youtuber_v4_9x16/assets/img/brain_clean.jpg",
+      "ep2_kok_river_arsenic_9x16/assets/img/brain_clean.jpg",
+      "ep3_sakaeo_toxic_pit_9x16/assets/img/brain_clean.jpg"
+    ],
+    "e073992d4a9a64fa": [
+      "e_waste_china_thailand_9x16/assets/img/broken_phone.jpg",
+      "e_waste_collage_v3_9x16/assets/img/broken_phone.jpg",
+      "e_waste_final_pro_9x16/assets/img/broken_phone.jpg",
+      "e_waste_youtuber_v4_9x16/assets/img/broken_phone.jpg",
+      "ep2_kok_river_arsenic_9x16/assets/img/broken_phone.jpg",
+      "ep3_sakaeo_toxic_pit_9x16/assets/img/broken_phone.jpg"
+    ],
+    "d2f0a5343ba1b9c9": [
+      "e_waste_collage_v3_9x16/assets/img/brain_mri.png"
+    ],
+    "fcdb3dc9e640a2c0": [
+      "ep10_super_elnino_pm25_9x16/assets/media/real_s07_wildfire.mp4"
+    ],
+    "9bd6cd18323e703a": [
+      "ep10_super_elnino_pm25_9x16/assets/media/real_s15_leaves.mp4"
+    ],
+    "93ac532c12cde0fd": [
+      "ep10_super_elnino_pm25_9x16/assets/media/real_s10_farmland.mp4"
+    ],
+    "82ec5bad70ac53ac": [
+      "ep10_super_elnino_pm25_9x16/assets/media/real_s04_drought.mp4"
+    ],
+    "80a23e2e4edd750f": [
+      "ep10_super_elnino_pm25_9x16/assets/media/real_s13_green_forest.mp4"
+    ],
+    "d8867067abcc0bec": [
+      "ep10_super_elnino_pm25_9x16/assets/media/real_s01_smog.mp4"
+    ],
+    "eec4913f85399913": [
+      "ep10_super_elnino_pm25_9x16/assets/cutouts/s16_split_proof.png"
+    ],
+    "bf95e028d138a13f": [
+      "ep10_super_elnino_pm25_9x16/assets/cutouts/s05_thermo_fire.png"
+    ],
+    "af56d0a9ccc8d037": [
+      "ep10_super_elnino_pm25_9x16/assets/cutouts/s02_ban_sign.png"
+    ],
+    "eec46a25953f911a": [
+      "ep10_super_elnino_pm25_9x16/assets/cutouts/s08_dry_fuel.png"
+    ],
+    "af92f061c6cec4c9": [
+      "ep10_super_elnino_pm25_9x16/assets/cutouts/s12_carbon_forest.png"
+    ],
+    "aec9916e4931c6ea": [
+      "ep11_underground_pipeline_9x16/assets/media/real_s10_cargo_road.mp4"
+    ],
+    "d19b8e2973862c5b": [
+      "ep11_underground_pipeline_9x16/assets/media/real_s04_farmland.mp4"
+    ],
+    "c1cd3ae0fe84e03e": [
+      "ep11_underground_pipeline_9x16/assets/media/real_s13_green_trees.mp4"
+    ],
+    "86c9a4bea9c0c2f7": [
+      "ep11_underground_pipeline_9x16/assets/media/real_s01_highway.mp4"
+    ],
+    "e70d4a82fc7da641": [
+      "ep11_underground_pipeline_9x16/assets/media/real_s07_refinery.mp4"
+    ],
+    "aad5c56aa42dd5c2": [
+      "ep11_underground_pipeline_9x16/assets/cutouts/s11_oil_vs_trucks.png"
+    ],
+    "bfcb84e0d1b5c036": [
+      "ep11_underground_pipeline_9x16/assets/cutouts/s02_underground_road.png"
+    ],
+    "e2b1186c9d0fe49d": [
+      "ep11_underground_pipeline_9x16/assets/cutouts/s05_steel_pipe.png"
+    ],
+    "abe5c99dd0d29452": [
+      "ep11_underground_pipeline_9x16/assets/cutouts/s08_map_measure.png"
+    ],
+    "bb95a56cc452c972": [
+      "ep11_underground_pipeline_9x16/assets/cutouts/s15_thailand_grid.png"
+    ],
+    "fefd2862989c0b1a": [
+      "ep12_submarine_cables_9x16/assets/photos/submarine_cable.jpg"
+    ],
+    "e3936c0cae7f91c0": [
+      "ep12_submarine_cables_9x16/assets/photos/cable_ship.jpg"
+    ],
+    "ebc89131c53f9465": [
+      "ep12_submarine_cables_9x16/assets/photos/ship_anchor.jpg"
+    ],
+    "ceeaee7571745002": [
+      "ep12_submarine_cables_9x16/assets/photos/underwater_rov.jpg"
+    ],
+    "b4ba83e96a84a733": [
+      "ep12_submarine_cables_9x16/assets/photos/still_v4_cargo_ship.jpg"
+    ],
+    "c4316fd8b26499b3": [
+      "ep12_submarine_cables_9x16/assets/photos/ocean_hero.jpg"
+    ],
+    "fcc9f1dcec322412": [
+      "ep12_submarine_cables_9x16/assets/photos/still_v2_deep_ocean.jpg"
+    ],
+    "e0df6b102c5ff184": [
+      "ep12_submarine_cables_9x16/assets/photos/still_v1_phone_scroll.jpg"
+    ],
+    "e0bab74bc46c8ad1": [
+      "ep12_submarine_cables_9x16/assets/photos/garden_hose.jpg"
+    ],
+    "bdca6995e895330c": [
+      "ep12_submarine_cables_9x16/assets/photos/still_v3_thai_coast.jpg"
+    ],
+    "998967467ee0ef01": [
+      "ep12_submarine_cables_9x16/assets/photos/still_v5_server_data.jpg"
+    ],
+    "d6e328056d626e4f": [
+      "ep12_submarine_cables_9x16/assets/photos/smartphone.jpg"
+    ],
+    "97d36bbc4ab050aa": [
+      "ep12_submarine_cables_9x16/assets/maps/andaman_gulf_sat.png",
+      "ep12_submarine_cables_9x16/assets/maps/andaman_gulf_sat.jpg"
+    ],
+    "9ac5e3e974924d43": [
+      "ep12_submarine_cables_9x16/assets/maps/thailand_4chalee_dark.png"
+    ],
+    "c0953c6e16627f8b": [
+      "ep12_submarine_cables_9x16/assets/cutouts/cut_cable_ship.png"
+    ],
+    "d6e26d1d6748131d": [
+      "ep12_submarine_cables_9x16/assets/cutouts/cut_smartphone.png"
+    ],
+    "e8ca352a9d9cc50f": [
+      "ep12_submarine_cables_9x16/assets/cutouts/cut_submarine_cable.png"
+    ],
+    "c0bc156f4ea43f92": [
+      "ep12_submarine_cables_9x16/assets/cutouts/cut_garden_hose.png"
+    ],
+    "c0c891376e3e7ac3": [
+      "ep12_submarine_cables_9x16/assets/cutouts/cut_ship_anchor.png"
+    ],
+    "e8c09537331f1a8f": [
+      "ep12_submarine_cables_9x16/assets/cutouts/cut_underwater_rov.png"
+    ],
+    "b4ba93c9ee048973": [
+      "ep12_submarine_cables_9x16/assets/videos/v4_cargo_ship.mp4"
+    ],
+    "999b65425fe0ed60": [
+      "ep12_submarine_cables_9x16/assets/videos/v5_server_data.mp4"
+    ],
+    "b58a6d95e8943b4c": [
+      "ep12_submarine_cables_9x16/assets/videos/v3_thai_coast.mp4"
+    ],
+    "b0cde19cecc89b64": [
+      "ep12_submarine_cables_9x16/assets/videos/v2_deep_ocean.mp4"
+    ],
+    "ced172070c3973c7": [
+      "ep12_submarine_cables_9x16/assets/videos/v1_phone_scroll.mp4"
+    ],
+    "8e8c3471f7268b63": [
+      "ep13_saladaeng_wireless_v10/assets/media/07_rama6_portrait.jpg"
+    ],
+    "e8111f6b9195d6ac": [
+      "ep13_saladaeng_wireless_v10/assets/media/05_telefunken_tower.jpg"
+    ],
+    "ed9c9363703449cb": [
+      "ep13_saladaeng_wireless_v10/assets/media/06_morse_key.jpg"
+    ],
+    "ab953c635b0dc6b0": [
+      "ep13_saladaeng_wireless_v10/assets/media/08_one_bangkok_skyline.jpg"
+    ],
+    "9fb9a1878e6d3490": [
+      "ep13_saladaeng_wireless_v10/assets/media/04_wireless_house_now.jpg"
+    ],
+    "9b6b2c23b0b4a9b9": [
+      "ep13_saladaeng_wireless_v10/assets/media/03_wireless_excavation.jpg"
+    ],
+    "99f0947e4fc21d51": [
+      "ep13_saladaeng_wireless_v10/assets/media/01_saladaeng_1947.jpg"
+    ],
+    "8b8bc66451dd2ea6": [
+      "ep13_saladaeng_wireless_v10/assets/media/02_wireless_road_now.jpg"
+    ],
+    "c9f134c69a99a333": [
+      "ep14_prachinburi_rainbow_river/assets/media/01_rainbow_river_hero.jpg"
+    ],
+    "bec192a1ecf86364": [
+      "ep14_prachinburi_rainbow_river/assets/media/06_ratchaburi_protest.jpg"
+    ],
+    "b5648287e139ed6c": [
+      "ep14_prachinburi_rainbow_river/assets/media/03_villager_water_jugs.jpg"
+    ],
+    "8e233e9466b4781f": [
+      "ep14_prachinburi_rainbow_river/assets/media/05_toxic_bigbags_usa.jpg"
+    ],
+    "9b3b554ca4b08b73": [
+      "ep14_prachinburi_rainbow_river/assets/media/04_dsi_raid_factory.jpg"
+    ],
+    "c935169696eaf185": [
+      "ep14_prachinburi_rainbow_river/assets/media/02_dead_fish_cage.jpg"
+    ],
+    "db8e02f0b61ae3b1": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v04_factory.mp4",
+      "ep15_nakhonpathom_pigfarm_dross/assets/videos/v06_factory.mp4",
+      "ep8_ewaste_538_factories_9x16/assets/media/real_s04_factory.mp4"
+    ],
+    "b3cc44b34c33be45": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v07_trucks.mp4",
+      "ep15_nakhonpathom_pigfarm_dross/assets/videos/v07_trucks.mp4",
+      "ep8_ewaste_538_factories_9x16/assets/media/real_s17_trucks.mp4"
+    ],
+    "b861fb160911765f": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v03_lab_test.mp4",
+      "ep15_nakhonpathom_pigfarm_dross/assets/videos/v04_lab_test.mp4",
+      "ep2_kok_river_arsenic_9x16/assets/broll/lab_test.mp4"
+    ],
+    "c0ff012b5b46f651": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v01_drone_river.mp4",
+      "ep15_nakhonpathom_pigfarm_dross/assets/videos/v05_drone_river.mp4",
+      "ep2_kok_river_arsenic_9x16/assets/broll/drone_river.mp4"
+    ],
+    "90d28f1ef9c081df": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v06_excavator.mp4",
+      "ep8_ewaste_538_factories_9x16/assets/media/real_s10_excavator.mp4"
+    ],
+    "a8364d964d37962d": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v08_river_sunrise.mp4",
+      "ep15_nakhonpathom_pigfarm_dross/assets/videos/v11_river_sunrise.mp4",
+      "ep6_krathong_cleanup_9x16/assets/videos/v08_river_sunrise.mp4"
+    ],
+    "f560b7890934fa53": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v11_water_bottle.mp4",
+      "ep7_microplastics_thailand_9x16/assets/videos/v07_plastic_bottle.mp4"
+    ],
+    "9315e818533bedca": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v09_inspect.mp4",
+      "ep15_nakhonpathom_pigfarm_dross/assets/videos/v08_inspect.mp4",
+      "ep8_ewaste_538_factories_9x16/assets/media/real_s19_inspect.mp4"
+    ],
+    "8639045f619c7be5": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v05_port.mp4",
+      "ep8_ewaste_538_factories_9x16/assets/media/real_s01_port.mp4"
+    ],
+    "ac93236d1434fb9a": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v02_river_flow.mp4",
+      "ep2_kok_river_arsenic_9x16/assets/broll/river_flow.mp4"
+    ],
+    "96d44996d4e9b2b1": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v10_ship.mp4",
+      "ep8_ewaste_538_factories_9x16/assets/media/real_s07_ship.mp4"
+    ],
+    "e31f3860c735784e": [
+      "ep14_prachinburi_rainbow_river/assets/videos/v12_toxic_smoke.mp4",
+      "ep15_nakhonpathom_pigfarm_dross/assets/videos/v02_toxic_smoke.mp4",
+      "ep3_sakaeo_toxic_pit_9x16/assets/v2_broll/toxic_smoke.mp4"
+    ],
+    "91a6cef0879f3c60": [
+      "ep15_nakhonpathom_pigfarm_dross/assets/media/02_dross_fire_smoke.jpg"
+    ],
+    "94e82b99c4c2e7bc": [
+      "ep15_nakhonpathom_pigfarm_dross/assets/media/01_pigfarm_bigbags_hero.jpg"
+    ],
+    "cc81c3fcc171713e": [
+      "ep15_nakhonpathom_pigfarm_dross/assets/media/04_suphanburi_black_ash.jpg"
+    ],
+    "cccb0ab53702e6b5": [
+      "ep15_nakhonpathom_pigfarm_dross/assets/media/06_night_dump_truck.jpg"
+    ],
+    "c9343b4ec61a23f9": [
+      "ep15_nakhonpathom_pigfarm_dross/assets/media/03_bag_flashlight_tag.jpg"
+    ],
+    "8c80b3ade5e06a6f": [
+      "ep15_nakhonpathom_pigfarm_dross/assets/media/05_sealed_quarantine_gate.jpg"
+    ],
+    "c8c2aeb9bdb506c2": [
+      "ep15_nakhonpathom_pigfarm_dross/assets/videos/v03_excavator_dump.mp4",
+      "ep3_sakaeo_toxic_pit_9x16/assets/v2_broll/excavator_dump.mp4"
+    ],
+    "d1242fdbd4250dda": [
+      "ep15_nakhonpathom_pigfarm_dross/assets/videos/v01_fire_flames.mp4",
+      "ep3_sakaeo_toxic_pit_9x16/assets/v2_broll/fire_flames.mp4"
+    ],
+    "9f84f2bd427a454a": [
+      "ep15_nakhonpathom_pigfarm_dross/assets/videos/v10_garbage_dump.mp4",
+      "ep7_microplastics_thailand_9x16/assets/videos/v15_garbage_dump.mp4"
+    ],
+    "ac60a2a69cc7aeea": [
+      "ep15_nakhonpathom_pigfarm_dross/assets/videos/v09_highway_rain.mp4",
+      "ep4_7eleven_cambodia_exit_9x16/assets/broll/v3_highway_rain.mp4"
+    ],
+    "b4ce123464b2b6be": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_10_evidence_vials.mp4"
+    ],
+    "994ce4997ce619d1": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_05_osaka_stage.mp4"
+    ],
+    "d87031cf2fca60b3": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_09_dna_lab.mp4"
+    ],
+    "fdae4c721102afb8": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_11_ystr_reveal.mp4"
+    ],
+    "87a5c95879da2372": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_07_cold_case_vault.mp4"
+    ],
+    "f887426da6cd4e2c": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_02_parents_airport.mp4"
+    ],
+    "999399c9b3988d93": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_06_sukhothai_trail.mp4"
+    ],
+    "a1ad3ca5a1ba4e56": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_03_countdown_watch.mp4"
+    ],
+    "b52d6cd21b4ad2b4": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_08_dsi_desk.mp4"
+    ],
+    "929797686c48695f": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_01_saphanhin_hero.mp4"
+    ],
+    "f4fd580c35b288dc": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_12_departure_shadow.mp4"
+    ],
+    "aa682aaab52ab35d": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_13_justice_gavel.mp4"
+    ],
+    "849f607b1e616fc4": [
+      "ep16_tomoko_1year_countdown/assets/parallax3d/p3d_04_loy_krathong.mp4"
+    ],
+    "b84f47301d623f8d": [
+      "ep16_tomoko_1year_countdown/assets/maps/map_sukhothai_zoom_3d.jpg"
+    ],
+    "d5ea31166bd0d2c5": [
+      "ep16_tomoko_1year_countdown/assets/maps/map_osaka_sukhothai_3d.jpg"
+    ],
+    "d5cab81567b5520d": [
+      "ep16_tomoko_1year_countdown/assets/maps/map_ystr_east_asia_3d.jpg"
+    ],
+    "99939d99b194ac36": [
+      "ep16_tomoko_1year_countdown/assets/stills/06_sukhothai_trail_dusk.jpg"
+    ],
+    "ae68aaaa956ab1d4": [
+      "ep16_tomoko_1year_countdown/assets/stills/13_justice_gavel_hourglass.jpg"
+    ],
+    "849f627a3e616f84": [
+      "ep16_tomoko_1year_countdown/assets/stills/04_loy_krathong_ruins.jpg"
+    ],
+    "f4fc1b0837928dcc": [
+      "ep16_tomoko_1year_countdown/assets/stills/12_departure_gate_shadow.jpg"
+    ],
+    "b53d6cd21348e2b6": [
+      "ep16_tomoko_1year_countdown/assets/stills/08_dsi_investigation_desk.jpg"
+    ],
+    "929296696c6a6977": [
+      "ep16_tomoko_1year_countdown/assets/stills/01_saphanhin_dusk_hero.jpg"
+    ],
+    "994ce4997ae61993": [
+      "ep16_tomoko_1year_countdown/assets/stills/05_osaka_stage_suitcase.jpg"
+    ],
+    "d86235df2d8a6075": [
+      "ep16_tomoko_1year_countdown/assets/stills/09_dna_lab_forensic.jpg"
+    ],
+    "f00f426d37cd4e38": [
+      "ep16_tomoko_1year_countdown/assets/stills/02_parents_airport_rain.jpg"
+    ],
+    "f9ac65621307a4bd": [
+      "ep16_tomoko_1year_countdown/assets/stills/11_ystr_chromosome_reveal.jpg"
+    ],
+    "b6ce52367213139b": [
+      "ep16_tomoko_1year_countdown/assets/stills/10_evidence_swabs_rows.jpg"
+    ],
+    "85a53caf855b5a52": [
+      "ep16_tomoko_1year_countdown/assets/stills/03_countdown_clock_dossier.jpg"
+    ],
+    "87a5c95860da7772": [
+      "ep16_tomoko_1year_countdown/assets/stills/07_cold_case_archive_boxes.jpg"
+    ],
+    "8813c2fcc2799c7b": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/sukhothai_park/wm_Sukhothai_Historical_Park_Wat_Mahathat_02_jpg.jpg"
+    ],
+    "93e864175e7b49a4": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/sukhothai_park/wm_13th_Century_Thai_City_of_Sukhothai-_Wat_Mahathat__B.jpg"
+    ],
+    "ada0b552524f513f": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/sukhothai_park/wm_Sukhothai_Historical_Park_Wat_Mahathat_01_jpg.jpg"
+    ],
+    "a6e65919a1f3c52a": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/sukhothai_park/wm_13th_Century_Thai_City_of_Sukhothai-_Wat_Mahathat__S.jpg"
+    ],
+    "f3ec98a23d0cf2c4": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/thai_court/wm_Bangkok_Court_of_Justice_Building_1968_jpg.jpg"
+    ],
+    "89f0b867fb31c219": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/japan_diet/wm_National_Diet_Building_jpg.jpg"
+    ],
+    "82d23d4f57906da9": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/japan_diet/wm_Kokkaigijido_jpg.jpg"
+    ],
+    "81e17c87db34c719": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/japan_diet/wm_Diet_of_Japan_Kokkai_2009_jpg.jpg"
+    ],
+    "d6d6f498f5978201": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/saphanhin/wm_Wat_Saphan_Hin_5_jpg.jpg"
+    ],
+    "9afeb324cda20f81": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/saphanhin/wm_Wat_Saphan_Hin__I__jpg.jpg"
+    ],
+    "8fe39a54f168a466": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/saphanhin/wm_Sukhothai_-_Wat_Saphan_Hin__February_2025__-_image_1.jpg"
+    ],
+    "fbeb85069c3285e4": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/saphanhin/wm_Sukhothai_-_Wat_Saphan_Hin__February_2025__-_image_2.jpg"
+    ],
+    "ece81833c7f0b117": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/japan_police/wm_Metropolitan_Police_Department_and_Tokyo_High_Court_.jpg"
+    ],
+    "e6e69d1969c70c70": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/japan_police/wm_Metropolitan_Police_Department_20150915_jpg.jpg"
+    ],
+    "d69e9420732fbec0": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/japan_police/wm_Metropolitan_Police_Department_and_Police_General_Bu.jpg"
+    ],
+    "c9a2562df29476a9": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/thai_parliament/wm_Sappaya-Sapasathan__I__jpg.jpg"
+    ],
+    "b4835ca7f683cf20": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/thai_parliament/wm_Sappaya-Sapasathan__cropped__jpg.jpg"
+    ],
+    "d9a66718a12759ba": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/osaka/wm_City_view_from_Osaka_Castle__6453226205__jpg.jpg"
+    ],
+    "d9360f6194af131d": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/airport/wm_Concourse_G__Suvarnabhumi_Airport_Terminal__Bangkok_.jpg"
+    ],
+    "e88758f324d42bf4": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/airport/wm_Suvarnabhumi_Airport_Terminal_C_interior__I__jpg.jpg"
+    ],
+    "dffde0602424333b": [
+      "ep16_tomoko_1year_countdown/assets/wikimedia/airport/wm_Buses_in_Suvarnabhumi_Airport_Bus_Terminal__7__jpg.jpg"
+    ],
+    "934e96ca9ae8871e": [
+      "ep17_chiangrai_school_arsenic/assets/parallax3d/p3d_02.mp4"
+    ],
+    "d1c6bdb902215ed9": [
+      "ep17_chiangrai_school_arsenic/assets/parallax3d/p3d_01.mp4"
+    ],
+    "94e9e1898bc61c7b": [
+      "ep17_chiangrai_school_arsenic/assets/parallax3d/p3d_10.mp4"
+    ],
+    "9596a0e9e9cb9394": [
+      "ep17_chiangrai_school_arsenic/assets/parallax3d/p3d_04.mp4"
+    ],
+    "da81d5f5e0aa2794": [
+      "ep17_chiangrai_school_arsenic/assets/parallax3d/p3d_09.mp4"
+    ],
+    "e1031eff9c06e139": [
+      "ep17_chiangrai_school_arsenic/assets/parallax3d/p3d_11.mp4"
+    ],
+    "c4e1b76533786631": [
+      "ep17_chiangrai_school_arsenic/assets/parallax3d/p3d_07.mp4"
+    ],
+    "e78607e9cb202dcb": [
+      "ep17_chiangrai_school_arsenic/assets/parallax3d/p3d_05.mp4"
+    ],
+    "d7f7040381cee2c7": [
+      "ep17_chiangrai_school_arsenic/assets/parallax3d/p3d_03.mp4"
+    ],
+    "9acda5a2ccf18179": [
+      "ep17_chiangrai_school_arsenic/assets/parallax3d/p3d_06.mp4"
+    ],
+    "abcaa275746ada18": [
+      "ep17_chiangrai_school_arsenic/assets/parallax3d/p3d_08.mp4"
+    ],
+    "b940b9063ff922f4": [
+      "ep17_chiangrai_school_arsenic/assets/maps/map_02_kok_seepage.jpg"
+    ],
+    "b07e06a1744ef9e2": [
+      "ep17_chiangrai_school_arsenic/assets/maps/map_03_north_watch.jpg"
+    ],
+    "93786b5df56a2224": [
+      "ep17_chiangrai_school_arsenic/assets/maps/map_01_maeyao_school.jpg"
+    ],
+    "c1c6beb107277c4c": [
+      "ep17_chiangrai_school_arsenic/assets/stills/still_01_school_well_hero.jpg"
+    ],
+    "90ede1998fc61c39": [
+      "ep17_chiangrai_school_arsenic/assets/stills/still_10_upstream_mine.jpg"
+    ],
+    "fa80d5ffa0aa2790": [
+      "ep17_chiangrai_school_arsenic/assets/stills/still_09_water_truck_ro.jpg"
+    ],
+    "bfeba2707e28811a": [
+      "ep17_chiangrai_school_arsenic/assets/stills/still_08_clinic_urine_tubes.jpg"
+    ],
+    "934e16cb9be02735": [
+      "ep17_chiangrai_school_arsenic/assets/stills/still_02_lab_beaker.jpg"
+    ],
+    "9596e0e9e9c9d294": [
+      "ep17_chiangrai_school_arsenic/assets/stills/still_04_borehole_cutaway.jpg"
+    ],
+    "d7d5000fc1ccf2c7": [
+      "ep17_chiangrai_school_arsenic/assets/stills/still_03_boarding_dorm.jpg"
+    ],
+    "e1231efc980ae375": [
+      "ep17_chiangrai_school_arsenic/assets/stills/still_11_filter_vs_mine.jpg"
+    ],
+    "c4e1b76937386493": [
+      "ep17_chiangrai_school_arsenic/assets/stills/still_07_flood_riverbank.jpg"
+    ],
+    "9bc5a5aaccf10179": [
+      "ep17_chiangrai_school_arsenic/assets/stills/still_06_drill_flushing.jpg"
+    ],
+    "e70607e9cb4825cf": [
+      "ep17_chiangrai_school_arsenic/assets/stills/still_05_microscope_arsenic.jpg"
+    ],
+    "eaee94d5ca8b1582": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Former_water_testing_laboratory__Metropolitan_Water_.jpg"
+    ],
+    "84d1a469747e7b2c": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Las_Médulas__51219630022__jpg.jpg"
+    ],
+    "d9260e1387ce334f": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Sunrise_Dam_Gold_Mine_open_pit_04_jpg.jpg"
+    ],
+    "92ea2f6d958d6618": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Former_water_laboratory__New_River_Head_-_geograph_o.jpg"
+    ],
+    "c490e1a43bae6b8f": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Doi_Pui_mountains__Chiang_Mai__Thailand_jpg.jpg"
+    ],
+    "c983ac2c77fc5261": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Boat_on_Mekong_River_-_Laos_on_the_Other_Side_-_Chia.jpg"
+    ],
+    "8da0761c8ee34cbe": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Ministry_of_Education_Thailand_building_jpg.jpg"
+    ],
+    "8180ffbfb4e85245": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Mae_Sai_hills__Northern_Thailand_jpg.jpg"
+    ],
+    "ded8d86a57b4484c": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_East_Meets_West_in_Thailand_1952__10__jpg.jpg"
+    ],
+    "b3974cbde053b340": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Chiang-Rai_Thailand_Clock-Tower-00_jpg.jpg"
+    ],
+    "d08f7e883497a96a": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Floods_in_Thailand__seen_from_Japan-Bangkok_flight_j.jpg"
+    ],
+    "aab6c7f54c8b081d": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Elephant__Kok_River__Chiang_Rai__Thailand_jpg.jpg"
+    ],
+    "9b9b5bd44424a793": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Doi_Pui_forest__Chiang_Mai__Thailand_jpg.jpg"
+    ],
+    "9fd0e02da51fa14e": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Open_pit_mine_jpg.jpg"
+    ],
+    "a2921f456d4bce4b": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Reverse_Osmosis_Plant_JPG.jpg"
+    ],
+    "94c934ed928de35c": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Boron_mine_pit_jpg.jpg"
+    ],
+    "cda412d22ded5276": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Chiang_Saen__Golden_Triangle__Mekong_River__Thailand.jpg"
+    ],
+    "d4e4654a6dd2c91b": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Chiang_Mai_viewed_from_Suthep_mountain_jpg.jpg"
+    ],
+    "93c962fb80a33e93": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Reverse_osmosis_desalination_plant_JPG.jpg"
+    ],
+    "c284f9e87666b949": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Myanmar-Thailand_Boundary_Reference_Pillar_Mae_Sai_1.jpg"
+    ],
+    "c353d5cfd290b894": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Elephants__Kok_River__Chiang_Rai__Thailand_jpg.jpg"
+    ],
+    "ac83dc6329f31d68": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Chiang_Rai_-_Chiang_Rai_Beach_-_0001_jpg.jpg"
+    ],
+    "b8f0d58b6030fad6": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Main_Gate_of_Ministry_of_Education__Thailand_jpg.jpg"
+    ],
+    "c5a5a87e9708ea5a": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Chiang_Rai_-_Wat_Chetuphon_-_0003_jpg.jpg"
+    ],
+    "8eac6e63e560f24a": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Chiang_rai_on_mae_kok_river__18638066398__jpg.jpg"
+    ],
+    "c0f1787c5e5e1b06": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Ambulyx_clavata_MHNT_CUT_2010_0_78_Wiang_Pa_Pao_Chia.jpg"
+    ],
+    "cd3bc0d2d2cadac4": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Reverse_Osmosis_System_jpg.jpg"
+    ],
+    "93c7e76379985c40": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Mae_Sai__Northern_Thailand_jpg.jpg"
+    ],
+    "9ae5254a7d4a2d6a": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Digital_laboratory_water_bath_jpg.jpg"
+    ],
+    "c46f0a56f8fb9130": [
+      "ep17_chiangrai_school_arsenic/assets/wikimedia/wm_Laboratory_Test_Tubes__from_a_medical_laboratory_in_.jpg"
+    ],
+    "e7b08dc7700ff141": [
+      "ep18_prachinburi_incinerator_600t/assets/parallax3d/p3d_02.mp4"
+    ],
+    "b3866ccdb94396a4": [
+      "ep18_prachinburi_incinerator_600t/assets/parallax3d/p3d_01.mp4"
+    ],
+    "a1f986c7969e1a38": [
+      "ep18_prachinburi_incinerator_600t/assets/parallax3d/p3d_10.mp4"
+    ],
+    "d2d58f8b2d684ad2": [
+      "ep18_prachinburi_incinerator_600t/assets/parallax3d/p3d_04.mp4"
+    ],
+    "981b9b13f6611937": [
+      "ep18_prachinburi_incinerator_600t/assets/parallax3d/p3d_09.mp4"
+    ],
+    "bd80bacb9164c87b": [
+      "ep18_prachinburi_incinerator_600t/assets/parallax3d/p3d_07.mp4"
+    ],
+    "e6e6a697545828e9": [
+      "ep18_prachinburi_incinerator_600t/assets/parallax3d/p3d_05.mp4"
+    ],
+    "c6fdc8acb0a4b3c1": [
+      "ep18_prachinburi_incinerator_600t/assets/parallax3d/p3d_03.mp4"
+    ],
+    "e2a4a4da8597ca5d": [
+      "ep18_prachinburi_incinerator_600t/assets/parallax3d/p3d_06.mp4"
+    ],
+    "f24d26815ee93596": [
+      "ep18_prachinburi_incinerator_600t/assets/parallax3d/p3d_08.mp4"
+    ],
+    "a1817e7f7940721b": [
+      "ep18_prachinburi_incinerator_600t/assets/maps/map_02_prachin_bangpu.jpg"
+    ],
+    "a0807f7f7c4a5a0d": [
+      "ep18_prachinburi_incinerator_600t/assets/maps/map_01_prachin_saraburi.jpg"
+    ],
+    "83a5dc673b0e632c": [
+      "ep18_prachinburi_incinerator_600t/assets/maps/map_03_east_160_scan.jpg"
+    ],
+    "e6e6a09f5848a9ad": [
+      "ep18_prachinburi_incinerator_600t/assets/stills/still_05.jpg"
+    ],
+    "b2866ccdb94356b4": [
+      "ep18_prachinburi_incinerator_600t/assets/stills/still_01.jpg"
+    ],
+    "d2d68dab27605ad2": [
+      "ep18_prachinburi_incinerator_600t/assets/stills/still_04.jpg"
+    ],
+    "f24d26805deb3596": [
+      "ep18_prachinburi_incinerator_600t/assets/stills/still_08.jpg"
+    ],
+    "a1f90ec7969a1a69": [
+      "ep18_prachinburi_incinerator_600t/assets/stills/still_10.jpg"
+    ],
+    "e2a7a4cb85178b6c": [
+      "ep18_prachinburi_incinerator_600t/assets/stills/still_06.jpg"
+    ],
+    "eeb015c6780f9572": [
+      "ep18_prachinburi_incinerator_600t/assets/stills/still_02.jpg"
+    ],
+    "fd80baeb116449ba": [
+      "ep18_prachinburi_incinerator_600t/assets/stills/still_07.jpg"
+    ],
+    "99199333f66039b6": [
+      "ep18_prachinburi_incinerator_600t/assets/stills/still_09.jpg"
+    ],
+    "c6b58aae10a5f68b": [
+      "ep18_prachinburi_incinerator_600t/assets/stills/still_03.jpg"
+    ],
+    "80af7b170e69914f": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Double_A_Integrated_Pulp_and_Paper_Mill_in_Prachinbu.jpg"
+    ],
+    "ff1f00c0183ce37b": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_EPA_AUTHORITIES_WERE_CALLED_UPON_TO_SUPERVISE_CLEANU.jpg"
+    ],
+    "e1d45e29d526a3cc": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Scrap_Metal__Eugene__Oregon__jpg.jpg"
+    ],
+    "99e62d532498f369": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Agbogbloshie_Ghana_jpg.jpg"
+    ],
+    "c1c677130ac8375f": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Emergency_traffic_control_on_Bang_Na_Trat_Highway_ne.jpg"
+    ],
+    "ad82923cc1ab6f93": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Moscow__Kamaz_dump_truck_with_oversized_hold__June_2.jpg"
+    ],
+    "bebaa12433969e0b": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Mitsubishi_Fuso_Canter_FE83_Dump_Truck_2024_jpg.jpg"
+    ],
+    "888887d757f261e9": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_A_dump_truck__excavator_and_a_bulldozer_work_in_a_li.jpg"
+    ],
+    "8686c8f1f07b4b0f": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Smoke_from_a_small_chimney_in_fog_jpg.jpg"
+    ],
+    "b1f38d0c6d9a32f0": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_U_S__EPA_commemoration_of_the_first_demolition_withi.jpg"
+    ],
+    "da9a256d38c29b39": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Incinerateur_de_dechets_JPG.jpg"
+    ],
+    "c0c34b6b2f7866cc": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_A_DYING_CARP_STRUGGLES_FOR_OXYGEN_IN_THE_OLENTANGY_R.jpg"
+    ],
+    "80fc839b3374c5d9": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Prachin_Buri_Station_JPG.jpg"
+    ],
+    "b3a24c29e2166ff1": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Brand_Brewery_Smokestack__7808293518__jpg.jpg"
+    ],
+    "cc9ceae0b881b79a": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Agbogbloshie__Ghana_-_September_2019_jpg.jpg"
+    ],
+    "a995caaaadd526a4": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_December_6__2012_Fresh_Kills_Landfill_Flyover__State.jpg"
+    ],
+    "ac98d72b71ccb145": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Panorama_of_Traditional_Thai_wooden_houses_and_footb.jpg"
+    ],
+    "b9d1b6949352d8d8": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Songthaew_in_Samut_Prakan__45__jpg.jpg"
+    ],
+    "a2729f07bdec3031": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Hazardous_waste_investigation_-_Seltsams_-_Foxboroug.jpg"
+    ],
+    "9ed8ba986365514e": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Riverside_Industrial_Historic_District_Smokestack_Du.jpg"
+    ],
+    "d587953a983c6a71": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Chevrolet_Dump_Truck__15856349052__jpg.jpg"
+    ],
+    "d6d699ed140265d9": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_2011_Ayutthaya_floods_JPG.jpg"
+    ],
+    "b413646589bb6b4e": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Factory_Chimney_Smoke__Unsplash__jpg.jpg"
+    ],
+    "a8d828d66fb6a2a9": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Dublin_Waste-to-Energy_Facility_jpg.jpg"
+    ],
+    "cbc13702c5e3e2f4": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_NCDOT-Mack-dump-truck-20110706-5957557063_jpg.jpg"
+    ],
+    "9c9cdcc86e117595": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Sugarcane_field_during_raining_season__in_Nayagarh_O.jpg"
+    ],
+    "90fad5a94d1c2d96": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Sugarcane_Field_Srirangapatna_Karnataka_Jul22_R16_06.jpg"
+    ],
+    "c1d0b03ca58f3bad": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Gateway_City_Industrial_Estate_-_panoramio_jpg.jpg"
+    ],
+    "b8e7e9c8d2306a47": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Knott_Landfill_-_Deschutes_County__Oregon_jpg.jpg"
+    ],
+    "ade4d58ada980a3d": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Drums_with_toxic_waste_2776_jpg.jpg"
+    ],
+    "d6cdf3631d5e8084": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_DSC_7566-_a_city_street_filled_with_lots_of_traffic_.jpg"
+    ],
+    "c6ce4c1d9cb11397": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Chamber_kiln_buttresses__West_Kent_cement_plant_-_ge.jpg"
+    ],
+    "ab9508ef45fa1568": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Old_Ashland_Iron___Steel_Company_Industrial_Smokesta.jpg"
+    ],
+    "ccad33c2973cc8d1": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_CroweIMG_0099_JPG.jpg"
+    ],
+    "a8d2168cf3e368da": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Songthaew_in_Samut_Prakan__56__jpg.jpg"
+    ],
+    "c896d1733cc12ebc": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_ABOUT_3_000_DRUMS_CONTAINING_HAZARDOUS_INDUSTRIAL_WA.jpg"
+    ],
+    "d7143a63c53cd296": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Royal_Thai_Police__Nissan_Sylphy_patrol_car__jpg.jpg"
+    ],
+    "9cb2e2c9a3e619b1": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Scrap_metal_yard_jpg.jpg"
+    ],
+    "b0dc15875a5e65e1": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Reftinsky_reservoir_of_Sverdlovsk_region_jpg.jpg"
+    ],
+    "84b1da3a250dface": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Gateway_City_Industrial_Estate_-_panoramio__1__jpg.jpg"
+    ],
+    "edaa3224e133c9ba": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Songthaew_in_Samut_Prakan__62__jpg.jpg"
+    ],
+    "b1c4bb658aa54a3d": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_AMATA_Factory_JPG.jpg"
+    ],
+    "f248c93e9675c992": [
+      "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Police_car_Thailand_01_JPG.jpg"
+    ],
+    "99996265cccc65ab": [
+      "ep2_kok_river_arsenic_9x16/assets/ep2_v3/border_cargo_real.jpg"
+    ],
+    "84c0bbdb5a3535a6": [
+      "ep2_kok_river_arsenic_9x16/assets/ep2_v3/muddy_river_shack.jpg"
+    ],
+    "9dd2620dd7628c97": [
+      "ep2_kok_river_arsenic_9x16/assets/ep2_v3/chiang_saen_sunset.jpg"
+    ],
+    "92a5d1d2ef92ac8c": [
+      "ep2_kok_river_arsenic_9x16/assets/ep2_v3/drone_orange_river.jpg"
+    ],
+    "f999706064f55726": [
+      "ep2_kok_river_arsenic_9x16/assets/ep2_v3/mekong_empty_market.jpg"
+    ],
+    "b18ccef4d95d4c30": [
+      "ep2_kok_river_arsenic_9x16/assets/ep2_v3/chiangrai_farmer.jpg"
+    ],
+    "84bb93e4873a1e69": [
+      "ep2_kok_river_arsenic_9x16/assets/ep2_v3/muddy_glass_cutout.png"
+    ],
+    "c6b792acf41f480b": [
+      "ep2_kok_river_arsenic_9x16/assets/real/real_rare_earth_mine.jpg"
+    ],
+    "c99fb6a0a45a4937": [
+      "ep2_kok_river_arsenic_9x16/assets/real/kok_river_thaton.jpg"
+    ],
+    "99a9c49ab5e4e668": [
+      "ep2_kok_river_arsenic_9x16/assets/real/sai_river_maesai.jpg"
+    ],
+    "e0f54264bf33c938": [
+      "ep2_kok_river_arsenic_9x16/assets/real/real_water_lab.jpg"
+    ],
+    "90b3e5952ad4972b": [
+      "ep2_kok_river_arsenic_9x16/assets/real/golden_triangle_mekong.jpg"
+    ],
+    "d184d6f72879d42c": [
+      "ep2_kok_river_arsenic_9x16/assets/real/chiang_rai_rice.jpg"
+    ],
+    "997ff1c9d8952842": [
+      "ep2_kok_river_arsenic_9x16/assets/real/nasa_iss_mekong.jpg"
+    ],
+    "879e7074634a57e8": [
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/smart_weir.png"
+    ],
+    "90244b57ef9a15ea": [
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/mine_shan.png"
+    ],
+    "d2954135ccc735ce": [
+      "ep2_kok_river_arsenic_9x16/assets/cutouts/toxic_fish.png"
+    ],
+    "832966c8153bf6cd": [
+      "ep2_kok_river_arsenic_9x16/assets/broll/dam_weir.mp4"
+    ],
+    "abd8e568d51f902a": [
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/burning_pit.png"
+    ],
+    "d3b314d25a382e37": [
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/buried_drums.png"
+    ],
+    "d554c30a1f2b1b79": [
+      "ep3_sakaeo_toxic_pit_9x16/assets/cutouts/wire_dump.png"
+    ],
+    "f1371b99c4c865e8": [
+      "ep3_sakaeo_toxic_pit_9x16/assets/v2_real/waste_mound.jpg"
+    ],
+    "f0e30798f87e06b4": [
+      "ep3_sakaeo_toxic_pit_9x16/assets/v2_real/sakaeo_horizon.jpg"
+    ],
+    "cf8b9e3ea4861c85": [
+      "ep3_sakaeo_toxic_pit_9x16/assets/v2_real/cable_scrap.jpg"
+    ],
+    "a9d28a5cac8e8eae": [
+      "ep3_sakaeo_toxic_pit_9x16/assets/v2_real/east_thailand_sat.jpg"
+    ],
+    "80a1ff6f08b09dc7": [
+      "ep3_sakaeo_toxic_pit_9x16/assets/v2_real/quarry_pit.jpg"
+    ],
+    "d2f2cd923a4ce0d3": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p07_s13_oil_refinery.jpg"
+    ],
+    "cda28817739de295": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p15_s6b_pp_skyline.jpg"
+    ],
+    "d9d3266649879cd8": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p13_s23_iss_thailand.jpg"
+    ],
+    "8b0b6ce422535bf5": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p03_s5_pp_night.jpg"
+    ],
+    "d4f268838f4edc51": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p06_s12_empty_clean.jpg"
+    ],
+    "dec5d75530ea8509": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p01_s2_pp_dusk.jpg"
+    ],
+    "91c63d4e95699768": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p11_s20_bkk_asok.jpg"
+    ],
+    "d5e7e2921e9a9298": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p09_s15_shutter_clean.jpg"
+    ],
+    "924cabcc52b3ec33": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p10_s18_seoul_night.jpg"
+    ],
+    "968ec7e361b99252": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p05_s10_poipet_clean.jpg"
+    ],
+    "916e512a49ec35db": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p12_s22_asean_hub.jpg"
+    ],
+    "b3eb191886d649d6": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p04_s6_pp_monument.jpg"
+    ],
+    "98ba60a56fbe2a1a": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p08_s14_warehouse.jpg"
+    ],
+    "d3dfc1055fda0215": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/real/p02_s3_bkk_finance.jpg"
+    ],
+    "f8c9ea5268fe3205": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/broll/v5_seoul_timelapse.mp4"
+    ],
+    "83bdfcc3033d984a": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/broll/v2_phnompenh_mekong.mp4"
+    ],
+    "9a66cf5c861c6aa6": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/broll/v1_bangkok_traffic.mp4"
+    ],
+    "a6d6993946d69e09": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/broll/v4_container_port.mp4"
+    ],
+    "f69986e4323f51c1": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/ai/s19_korean_mart.jpg"
+    ],
+    "c63a3dcd2912b4e5": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/ai/s4_signing_deal.jpg"
+    ],
+    "dbae8c8866939933": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/ai/s13_empty_aisle.jpg"
+    ],
+    "e0cbc8ab6565643e": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/ai/s11_boycott_cart.jpg"
+    ],
+    "ff00217f8c1233ed": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/ai/s1_dark_store.jpg"
+    ],
+    "94d9b2c76e126966": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/ai/s12_stuck_trucks.jpg"
+    ],
+    "92676cb06dce92b1": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/ai/s15_empty_petrol.jpg"
+    ],
+    "86c6679f51c2c69c": [
+      "ep4_7eleven_cambodia_exit_9x16/assets/ai/s10_border_barricade.jpg"
+    ],
+    "c0e534f21ecd60b7": [
+      "ep5_blackchin_tilapia_9x16/assets/media/hero_blackchin_cover.jpg"
+    ],
+    "c55aa57ac51cce31": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_nasa_thailand.jpg"
+    ],
+    "c4a1b3503ec6e6bc": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_fish_harvest.jpg"
+    ],
+    "d54a26fdf262d070": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p02_blackchin_pile.jpg"
+    ],
+    "f8f0827ce850af56": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_tilapia_real.jpg"
+    ],
+    "9c988acfc0f4b8b3": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p03_amphawa_canal.jpg"
+    ],
+    "c1b13f3774f49830": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p05_lampao_dam1.jpg"
+    ],
+    "d728c037cab44eb9": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_catfish.jpg"
+    ],
+    "ff02807cc07fcc1b": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_gulf_sat.jpg"
+    ],
+    "fe89223dc856b319": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p07_barramundi1.jpg"
+    ],
+    "e994946b3ec1c936": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_court.jpg"
+    ],
+    "e63b81c6f72984d4": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p09_snakehead.jpg"
+    ],
+    "ff0201f40afdd907": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_gulf_sat_clean.jpg"
+    ],
+    "d28dadd6580d3792": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_courthouse.jpg"
+    ],
+    "fcd58b689487691c": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_ghana.jpg"
+    ],
+    "a684c1205dcfb76e": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_cages_real.jpg"
+    ],
+    "b3aeb291dd184339": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p10_castnet.jpg"
+    ],
+    "d2da2967869c9963": [
+      "ep5_blackchin_tilapia_9x16/assets/media/hero_mouthbrood.jpg"
+    ],
+    "97a13b332ae46d8a": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_market.jpg"
+    ],
+    "c6c761925c4d9c9b": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_shrimp_aerial.jpg",
+      "ep5_blackchin_tilapia_9x16/assets/media/p04_shrimp_pond.jpg"
+    ],
+    "9bdbe425f270ea02": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p01_blackchin_clean.jpg"
+    ],
+    "dcbbe08c3398d12d": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p08_barramundi2.jpg"
+    ],
+    "965ee1e1a03b1c2f": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_mangrove.jpg"
+    ],
+    "963dfc96963c5882": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_canal_boat.jpg",
+      "ep6_krathong_cleanup_9x16/assets/images/p13_canal_boat.jpg"
+    ],
+    "9b59e425c26e8d0f": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p01_blackchin_vert.jpg"
+    ],
+    "e1893f369dc1e170": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p06_lampao_dam2.jpg"
+    ],
+    "c4b5b35b4e443593": [
+      "ep5_blackchin_tilapia_9x16/assets/media/p_songkhla.jpg"
+    ],
+    "c62bf1c236f1362c": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v06_river1.jpg"
+    ],
+    "bf84691b16ca9347": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v05_fishing2.jpg"
+    ],
+    "fac58c7c43b1b489": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v01_fish_underwater1.jpg"
+    ],
+    "d0664b7b27cd1896": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v11_lab2.jpg"
+    ],
+    "849967c6396a96e9": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v04_fishing1.jpg"
+    ],
+    "d2a55f136cf06c1a": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/qa_additions.jpg"
+    ],
+    "8881639fb4759ae6": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v14_water_2.jpg"
+    ],
+    "dd8cd8c685ba58b1": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v02_fish_underwater2.jpg"
+    ],
+    "cbc0c7fc443d301f": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v14_water_1.jpg"
+    ],
+    "9099f68364cd33ec": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v13_boat_1.jpg"
+    ],
+    "c7b8e38ee037a08e": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v13_boat_2.jpg"
+    ],
+    "9926669999667699": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v03_fish_school.jpg"
+    ],
+    "d9c6666966e64923": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v09_ocean_waves.jpg"
+    ],
+    "a7c9e52d6ae4950c": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v10_lab1.jpg"
+    ],
+    "ee252cad92581fd2": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/qa_videos.jpg"
+    ],
+    "8e27f48d4e59924d": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v07_river2.jpg"
+    ],
+    "bd8652ae04317f53": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/qa_photos.jpg"
+    ],
+    "a44fd2ef047b007d": [
+      "ep5_blackchin_tilapia_9x16/assets/qa/raw_v08_ocean_coast.jpg"
+    ],
+    "99e6665966615c33": [
+      "ep5_blackchin_tilapia_9x16/assets/videos/vid_08_open_sea_sunset.mp4"
+    ],
+    "9196e8ad68db30cb": [
+      "ep5_blackchin_tilapia_9x16/assets/videos/vid_02_sunset_boats.mp4"
+    ],
+    "80b773a0c32f9cec": [
+      "ep5_blackchin_tilapia_9x16/assets/videos/vid_03_underwater_rays.mp4"
+    ],
+    "eb9476cb3046c996": [
+      "ep5_blackchin_tilapia_9x16/assets/videos/vid_05_fisherman_dusk.mp4"
+    ],
+    "e07037e81abe2d4b": [
+      "ep5_blackchin_tilapia_9x16/assets/videos/vid_04_river_flow.mp4"
+    ],
+    "f1d14e2aed850dac": [
+      "ep5_blackchin_tilapia_9x16/assets/videos/vid_07_lab_microscope.mp4"
+    ],
+    "ee594c441edd88da": [
+      "ep5_blackchin_tilapia_9x16/assets/videos/vid_01_flapping_fish.mp4"
+    ],
+    "cc5b3424968b6a6f": [
+      "ep5_blackchin_tilapia_9x16/assets/videos/vid_06_ocean_coast.mp4"
+    ],
+    "81cd7236c9cc3f61": [
+      "ep6_krathong_cleanup_9x16/assets/images/ai01_cover_hero.jpg"
+    ],
+    "cd923c44b43b63d5": [
+      "ep6_krathong_cleanup_9x16/assets/images/p15_landfill.jpg"
+    ],
+    "bce143c6eb17e811": [
+      "ep6_krathong_cleanup_9x16/assets/images/p14_rama8_sunrise.jpg"
+    ],
+    "89523629962e79dd": [
+      "ep6_krathong_cleanup_9x16/assets/images/p06_rama9_night.jpg"
+    ],
+    "cdd97325194ac6e4": [
+      "ep6_krathong_cleanup_9x16/assets/images/p11_lumpini_lake.jpg"
+    ],
+    "aa938df6dd620368": [
+      "ep6_krathong_cleanup_9x16/assets/images/p12_bangkok_noi.jpg"
+    ],
+    "c31f787013de11ce": [
+      "ep6_krathong_cleanup_9x16/assets/images/p05_rama8_night.jpg"
+    ],
+    "d0dc768d699255ac": [
+      "ep6_krathong_cleanup_9x16/assets/images/p16_chaophraya_2.jpg"
+    ],
+    "bfd0fb79148c4924": [
+      "ep6_krathong_cleanup_9x16/assets/images/p09_phrapokklao.jpg"
+    ],
+    "c0d3ee163d92c1ea": [
+      "ep6_krathong_cleanup_9x16/assets/images/p10_benjakitti.jpg"
+    ],
+    "96cc6933b66d4c92": [
+      "ep6_krathong_cleanup_9x16/assets/images/p02_loy_lumpini_2.jpg"
+    ],
+    "837b2d6091cb2eb9": [
+      "ep6_krathong_cleanup_9x16/assets/images/p03_loy_crowd.jpg"
+    ],
+    "c3fc340fe078871d": [
+      "ep6_krathong_cleanup_9x16/assets/images/p_phone.jpg"
+    ],
+    "95e6324b6748b693": [
+      "ep6_krathong_cleanup_9x16/assets/images/ai02_workers_scoop.jpg"
+    ],
+    "818a7e7d6762c09b": [
+      "ep6_krathong_cleanup_9x16/assets/images/ai03_bread_pond.jpg"
+    ],
+    "fc207768c4f2f0cc": [
+      "ep6_krathong_cleanup_9x16/assets/images/p08_khlong_ongang.jpg"
+    ],
+    "b6c675a9121cf82b": [
+      "ep6_krathong_cleanup_9x16/assets/images/p04_krathong_leaf.jpg"
+    ],
+    "c2dc710ff108fe0d": [
+      "ep6_krathong_cleanup_9x16/assets/images/p07_chaophraya_night.jpg"
+    ],
+    "9aa765d9a6e11712": [
+      "ep6_krathong_cleanup_9x16/assets/images/p01_loy_lumpini_1.jpg"
+    ],
+    "88988e4e4f4db3b3": [
+      "ep6_krathong_cleanup_9x16/assets/images/p_trees.jpg"
+    ],
+    "c96163c9c9c3e9c3": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v05_candles_water.jpg"
+    ],
+    "db876439193f8c46": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v12_river_dark.jpg"
+    ],
+    "926945ba5f619e70": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v11_bangkok_skyline.jpg"
+    ],
+    "b4df4224f681477c": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v04_boat_night.jpg"
+    ],
+    "cecece4406c6c63b": [
+      "ep6_krathong_cleanup_9x16/assets/qa/qa_replacements.jpg"
+    ],
+    "965949666736d989": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v06_lantern_water.jpg"
+    ],
+    "a5c25ba5da25c4da": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v09_river_sunrise.jpg"
+    ],
+    "b2dbc92522d5ac1b": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v01_bangkok_night.jpg"
+    ],
+    "d3132c6c2993db2e": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v10_bridge_night.jpg"
+    ],
+    "ba68e8822e9b4d37": [
+      "ep6_krathong_cleanup_9x16/assets/qa/contact_sheet_ep6.jpg"
+    ],
+    "b0bb62f09df11f40": [
+      "ep6_krathong_cleanup_9x16/assets/qa/qa_videos.jpg"
+    ],
+    "926945ba5f641e74": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v02_bangkok_river.jpg"
+    ],
+    "f4aad5002df6f0aa": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v08_park_lake.jpg"
+    ],
+    "94cca83767c76a19": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v03_river_night.jpg"
+    ],
+    "d20e54f668e98774": [
+      "ep6_krathong_cleanup_9x16/assets/qa/qa_photos.jpg"
+    ],
+    "e5a05a3dc03d2bd5": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v07_garbage_truck.jpg"
+    ],
+    "96f93465618a99cd": [
+      "ep6_krathong_cleanup_9x16/assets/qa/kf_v13_bridge_lights.jpg"
+    ],
+    "d4ecab14e68159ae": [
+      "ep6_krathong_cleanup_9x16/assets/videos/v07_waste_truck.mp4"
+    ],
+    "d03b3693dc09b4f2": [
+      "ep6_krathong_cleanup_9x16/assets/videos/v01_candles_water.mp4"
+    ],
+    "d6b34960a2fd4731": [
+      "ep6_krathong_cleanup_9x16/assets/videos/v04_boat_night.mp4"
+    ],
+    "c7987a469c87ca6a": [
+      "ep6_krathong_cleanup_9x16/assets/videos/v03_river_dark.mp4"
+    ],
+    "a5cdd24a2ddd4aa1": [
+      "ep6_krathong_cleanup_9x16/assets/videos/v06_bangkok_park.mp4"
+    ],
+    "a6714f80bc4fb728": [
+      "ep6_krathong_cleanup_9x16/assets/videos/v02_bangkok_night.mp4"
+    ],
+    "f20922f9703d5de4": [
+      "ep6_krathong_cleanup_9x16/assets/videos/v05_city_bridges.mp4"
+    ],
+    "92cdb27643cc18bd": [
+      "ep6_krathong_cleanup_9x16/assets/videos_raw/v03_river_night_31063.mp4"
+    ],
+    "f0afd7002ff53288": [
+      "ep6_krathong_cleanup_9x16/assets/videos_raw/v08_park_lake_30395.mp4"
+    ],
+    "e55917e350e3685a": [
+      "ep6_krathong_cleanup_9x16/assets/videos_raw/v13_bridge_lights_42042.mp4"
+    ],
+    "926b45a253e59bf0": [
+      "ep6_krathong_cleanup_9x16/assets/videos_raw/v02_bangkok_river_21917.mp4"
+    ],
+    "bc40d33ee4983d47": [
+      "ep6_krathong_cleanup_9x16/assets/videos_raw/v07_garbage_truck_49213.mp4"
+    ],
+    "926945ba5b641e7c": [
+      "ep6_krathong_cleanup_9x16/assets/videos_raw/v11_bangkok_skyline_27770.mp4"
+    ],
+    "bcd34036c3cf7823": [
+      "ep6_krathong_cleanup_9x16/assets/videos_raw/v04_boat_night_36300.mp4"
+    ],
+    "ce03e42c193fcc67": [
+      "ep6_krathong_cleanup_9x16/assets/videos_raw/v12_river_dark_31087.mp4"
+    ],
+    "9963838d638bd5c9": [
+      "ep6_krathong_cleanup_9x16/assets/videos_raw/v05_candles_water_30241.mp4"
+    ],
+    "b2dad9252ad5a41b": [
+      "ep6_krathong_cleanup_9x16/assets/videos_raw/v01_bangkok_night_21916.mp4"
+    ],
+    "b51a6df04f08ca3d": [
+      "ep6_krathong_cleanup_9x16/assets/videos_raw/v09_river_sunrise_34886.mp4"
+    ],
+    "96a5693972664dd1": [
+      "ep7_microplastics_thailand_9x16/assets/images/i13_bangpakong_river1.jpg"
+    ],
+    "99c963769cd066a5": [
+      "ep7_microplastics_thailand_9x16/assets/images/i17_kettle_boil.jpg"
+    ],
+    "d50e534b2f393165": [
+      "ep7_microplastics_thailand_9x16/assets/images/i02_plathu_thai.jpg"
+    ],
+    "f0d0e26a6c9f076c": [
+      "ep7_microplastics_thailand_9x16/assets/videos/v05_microscope.mp4"
+    ],
+    "860a1d7c32e34dbd": [
+      "ep7_microplastics_thailand_9x16/assets/videos/v18_pour_clean.mp4"
+    ],
+    "a8350e5b54c9d765": [
+      "ep7_microplastics_thailand_9x16/assets/videos/v01_drink_water.mp4"
+    ],
+    "d2d22d69e9951636": [
+      "ep7_microplastics_thailand_9x16/assets/videos/v02_mackerel_grill.mp4"
+    ],
+    "9f1332b5874a349d": [
+      "ep7_microplastics_thailand_9x16/assets/videos/v09_plastic_waste.mp4"
+    ],
+    "aaabddb63241423e": [
+      "ep8_ewaste_538_factories_9x16/assets/media/real_s14_water.mp4"
+    ],
+    "eb0ff07e81e087a1": [
+      "ep8_ewaste_538_factories_9x16/assets/cutouts/s08_container.png"
+    ],
+    "bb72c00fc3dc86cc": [
+      "ep8_ewaste_538_factories_9x16/assets/cutouts/s02_phone_battery.png"
+    ],
+    "eeb49447914bc30f": [
+      "ep8_ewaste_538_factories_9x16/assets/cutouts/s05_lithium_pile.png"
+    ],
+    "ee1d85e29168ada3": [
+      "ep8_ewaste_538_factories_9x16/assets/cutouts/s18_megaphone_phone.png"
+    ],
+    "f93091cd86666a6d": [
+      "ep8_ewaste_538_factories_9x16/assets/cutouts/s13_gavel_files.png"
+    ],
+    "b3c8c81ece9f9c30": [
+      "ep8_ewaste_538_factories_9x16/assets/cutouts/s16_ewaste_bin.png"
+    ],
+    "fac4853f903b855a": [
+      "ep8_ewaste_538_factories_9x16/assets/cutouts/s11_wires_drums.png"
+    ],
+    "f596e12ac1cae0f2": [
+      "ep9_diesel_3934_9x16/assets/media/real_s10_pumping.mp4"
+    ],
+    "c461bde5113df514": [
+      "ep9_diesel_3934_9x16/assets/media/real_s01_gas_station.mp4"
+    ],
+    "c7813a3cd9c3634e": [
+      "ep9_diesel_3934_9x16/assets/media/real_s13_traffic.mp4"
+    ],
+    "e7bde79b80186071": [
+      "ep9_diesel_3934_9x16/assets/media/real_s04_trucks.mp4"
+    ],
+    "807ffd205f3b0075": [
+      "ep9_diesel_3934_9x16/assets/media/real_s07_refinery.mp4"
+    ],
+    "bf4fd0b0cf50c00f": [
+      "ep9_diesel_3934_9x16/assets/cutouts/s11_banknotes_coins.png"
+    ],
+    "bb9190b7c46bc46a": [
+      "ep9_diesel_3934_9x16/assets/cutouts/s08_barrels.png"
+    ],
+    "aff290858363d87c": [
+      "ep9_diesel_3934_9x16/assets/cutouts/s05_cash_pump.png"
+    ],
+    "b830c6c7e9598b39": [
+      "ep9_diesel_3934_9x16/assets/cutouts/s02_nozzles.png"
+    ],
+    "eecea53690199363": [
+      "ep9_diesel_3934_9x16/assets/cutouts/s14_fuel_gauge.png"
+    ]
+  }
+}

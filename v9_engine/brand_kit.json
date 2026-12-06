@@ -1,0 +1,72 @@
+{
+  "version": "9.0",
+  "channel": {
+    "name": "เรื่องลับไทย",
+    "watermark_text": "เรื่องลับไทย",
+    "watermark_opacity": 0.42,
+    "signature_sfx": "brand_intro",
+    "signature_duration_sec": 0.8
+  },
+  "palette": {
+    "obsidian_bg": "#121316",
+    "slate_surface": "#1B1E24",
+    "archival_paper": "#F4EFE6",
+    "paper_border": "#D9D0C1",
+    "ink_dark": "#18191D",
+    "ink_light": "#F5F2EB",
+    "muted_ash": "#8C929D",
+    "signal_red": "#D63A2E",
+    "archival_amber": "#D89B28",
+    "marker_yellow": "rgba(232, 198, 72, 0.52)",
+    "marker_red": "rgba(214, 58, 46, 0.34)",
+    "editorial_green": "#2E7D5B"
+  },
+  "typography": {
+    "display_font": "'Noto Sans Thai', sans-serif",
+    "editorial_serif": "'Noto Serif Thai', serif",
+    "mono_tabular": "'Noto Sans Thai', monospace",
+    "karaoke_size_px": 54,
+    "karaoke_weight": 900
+  },
+  "safe_zones": {
+    "canvas_9x16": { "width": 1080, "height": 1920 },
+    "tiktok_karaoke_bottom_px": 410,
+    "tiktok_karaoke_min_bottom_px": 380,
+    "visual_card_max_y_px": 1360,
+    "tiktok_right_rail_px": 150,
+    "tiktok_top_safe_px": 150,
+    "profile_grid_3x4": {
+      "x": 0,
+      "y": 240,
+      "width": 1080,
+      "height": 1440
+    }
+  },
+  "audio_master": {
+    "tts_sdk": "google-genai",
+    "tts_api_version": "v1beta",
+    "tts_model_primary": "gemini-3.8-flash-tts",
+    "tts_model_backup": "gemini-3.8-flash-lite-tts",
+    "tts_voice": "Puck",
+    "tts_temperature": 1.0,
+    "tts_transcript_prefix": "## Transcript:\n",
+    "use_rubberband": false,
+    "tempo": 1.0,
+    "target_pitch_hz": 106.0,
+    "pitch_tolerance_hz": 18.0,
+    "max_drift_hz": 18.0,
+    "target_lufs": -14.0,
+    "target_true_peak_db": -1.0,
+    "target_lra": 9.0,
+    "bgm_moods": ["mystery", "bartalk", "tension", "reveal", "chronicle", "epic_history"],
+    "sidechain_duck_db": -9.0
+  },
+  "visual_rules": {
+    "ban_neon_glow": true,
+    "ban_backdrop_filter": true,
+    "ban_css_transition": true,
+    "film_grain_opacity": 0.045,
+    "vignette_opacity": 0.38,
+    "min_thai_ratio": 0.98
+  }
+}

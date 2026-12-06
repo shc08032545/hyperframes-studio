@@ -1,0 +1,35 @@
+# Episode working folders & rendered binary media (stored in Google Drive, not Git)
+ep*/
+e_waste*/
+v12_demo_showcase/assets/
+v12_demo_showcase/output/
+v12_demo_showcase/qa/
+v12_demo_showcase/index.html
+v12_demo_showcase/node_modules/
+v12_demo_showcase/.hyperframes/
+v10_engine/assets/
+
+# Media, caches, builds & secrets
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.pdf
+__pycache__/
+*.py[cod]
+node_modules/
+.hyperframes/
+.env
+.env.*
+*.key
+*.pem
+.DS_Store

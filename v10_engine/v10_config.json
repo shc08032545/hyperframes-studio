@@ -1,0 +1,70 @@
+{
+  "version": "10.0",
+  "codename": "Sovereign Documentary & Historical Engine",
+  "audio_lock": {
+    "tts_sdk": "google-genai",
+    "tts_api_version": "v1beta",
+    "tts_model_primary": "gemini-3.8-flash-tts",
+    "tts_model_backup": "gemini-3.8-flash-lite-tts",
+    "tts_voice": "Puck",
+    "tts_temperature": 1.0,
+    "tts_transcript_prefix": "## Transcript:\n",
+    "use_rubberband": false,
+    "tempo": 1.0,
+    "target_lufs": -14.0,
+    "subtitle_engine": "faster-whisper-chunked-spoken-lines",
+    "mandatory_audio_qc_min_score": 9
+  },
+  "modes": {
+    "investigative": {
+      "label": "สารคดีสืบสวนร่วมสมัย",
+      "channel_watermark": "เรื่องลับไทย",
+      "bg": "#121316",
+      "surface": "#1B1E24",
+      "paper": "#F4EFE6",
+      "paper_border": "#D9D0C1",
+      "ink_dark": "#18191D",
+      "ink_light": "#F5F2EB",
+      "muted": "#8C929D",
+      "accent": "#D63A2E",
+      "secondary_accent": "#D89B28",
+      "highlight_fill": "rgba(232, 198, 72, 0.50)",
+      "string_color": "#C9332B",
+      "display_font": "'Noto Sans Thai', sans-serif",
+      "serif_font": "'Noto Serif Thai', serif",
+      "default_bgm": "bartalk",
+      "grain_opacity": 0.045
+    },
+    "historical": {
+      "label": "สารคดีประวัติศาสตร์",
+      "channel_watermark": "เรื่องลับประวัติศาสตร์",
+      "bg": "#171310",
+      "surface": "#241D17",
+      "paper": "#F2E7D3",
+      "paper_border": "#C9B799",
+      "ink_dark": "#231A12",
+      "ink_light": "#F4ECE0",
+      "muted": "#A69885",
+      "accent": "#9E2A22",
+      "secondary_accent": "#C29340",
+      "highlight_fill": "rgba(194, 147, 64, 0.44)",
+      "string_color": "#9E2A22",
+      "display_font": "'Noto Serif Thai', serif",
+      "serif_font": "'Noto Serif Thai', serif",
+      "default_bgm": "chronicle",
+      "grain_opacity": 0.065
+    }
+  },
+  "safe_zones": {
+    "width": 1080,
+    "height": 1920,
+    "karaoke_bottom_px": 410,
+    "top_safe_px": 150,
+    "right_rail_px": 150
+  },
+  "visual_ban": {
+    "ban_neon_glow": true,
+    "ban_backdrop_filter": true,
+    "ban_css_transition": true
+  }
+}
