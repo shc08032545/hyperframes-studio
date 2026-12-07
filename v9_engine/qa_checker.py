@@ -65,13 +65,16 @@ def qa_pre_render(project_dir: Path) -> dict[str, Any]:
     if re.search(r"(?<![-\w])transition\s*:", raw, re.I):
         issues.append("Forbidden CSS 'transition:' detected (use GSAP timeline instead).")
 
-    # 2. TikTok Safe Zone karaoke bottom check
-    m_k = re.search(r"#karaoke-wrap\s*\{[^}]*bottom\s*:\s*(\d+)px", raw, re.S)
-    karaoke_bottom = int(m_k.group(1)) if m_k else None
-    if karaoke_bottom is None:
-        warnings.append("Could not detect #karaoke-wrap bottom: <N>px.")
-    elif karaoke_bottom < 380:
-        issues.append(f"#karaoke-wrap bottom is {karaoke_bottom}px (< 380px TikTok Safe Zone!).")
+    # 2. LOCKED Subtitle Position Guard (MUST stay fixed at bottom: 355px across 100% of frames — NEVER jump!)
+    m_sub = re.search(r"#(?:sub-wrap|karaoke-wrap)\s*\{[^}]*bottom\s*:\s*(\d+)px", raw, re.S)
+    sub_bottom = int(m_sub.group(1)) if m_sub else None
+    if sub_bottom is None:
+        issues.append("Missing fixed CSS bottom on #sub-wrap / #karaoke-wrap (MUST lock at bottom: 355px!).")
+    elif sub_bottom < 350 or sub_bottom > 395:
+        issues.append(f"Subtitle bottom is {sub_bottom}px — MUST be locked inside 350–395px (standard 355px TikTok Safe Zone)!")
+    if re.search(r"(?:subWrap|sub_wrap|karaokeWrap|subLine|sub-wrap|karaoke-wrap)[^;\n]{0,80}\.style\.(?:bottom|top)\s*=", raw):
+        issues.append("FORBIDDEN dynamic JS subtitle jump detected (.style.bottom/top) — subtitle MUST stay locked at bottom: 355px on ALL frames!")
+    karaoke_bottom = sub_bottom
 
     # 3. Visible Thai text & Zero-Repeat media
     parser = VisibleTextExtractor()

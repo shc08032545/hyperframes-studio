@@ -13,6 +13,6 @@ Locked by user feedback on 2026-12-05:
 - [ ] **Rapid Sentence-Level Literal-Match Cuts (`1.8–3.5s/shot`, max `4.0s`):** Every spoken sentence/clause triggers an immediate fresh visual shot (`26–36` unique shots per 90–100s episode) matching the exact spoken words so viewers NEVER get bored!
 - [ ] **0–3s Visual Anomaly Shock Hook:** Immediate unbelievable visual + Thai province/number + `0.05s` `sub_boom` + bold 1-line headline (`76px`).
 - [ ] **Mid-Video 0.34s Beat Drop + Flash (`immediateRender: false`) + `sub_boom`:** Right before Act 4 biggest twist.
-- [ ] **100% Full-Bleed 9:16 (`1080×1920`), Zero Top HUD Bar, Bottom-Center 5–6 Word Thai Karaoke Subtitles (`bottom: 355px`), 100% Thai on screen.**
+- [ ] **100% Full-Bleed 9:16 (`1080×1920`), Zero Top HUD Bar, HARD-LOCKED Bottom-Center Thai Subtitles (`bottom: 355px` CONSTANT across 100% of frames — NEVER jump down on map/SVG scenes! Keep all map HUD & SVG cutaways above `y <= 1400px`!), 100% Thai on screen.**
 - [ ] **Locked Audio:** `google-genai` SDK (`v1beta`) `gemini-3.8-flash-tts`, `Puck`, `temperature=1`, `## Transcript:\n...`, `tempo=1.0` raw clean (NO `rubberband`), `-14 LUFS`, Mandatory Verbatim Audio QC `>= 9/10` on raw, master, and final MP4.
 - [ ] **Pure Open-Ended Question Ending Only:** End strictly on 1 sharp open-ended question (NO `"คอมเมนต์มาเลยครับ"`, NO `"มาคุยกัน"`, NO pulsing comment CTA button!) + `< 45 MB` Broadcast H.264 + Cover A Embedded (`attached_pic=1`) + `EPISODE_TRACKER.md` + `USED_MEDIA_REGISTRY.json` updated.

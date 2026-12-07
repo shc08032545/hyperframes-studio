@@ -60,8 +60,12 @@
    - **🗺️ v12.0 Core Visuals:** แผนที่ GeoJSON 77 จังหวัด + 10× Loupe (≥ 1 ฉาก), Animated SVG Cutaway ขยับจริง (≥ 1 ฉาก), Real HD Video B-Roll เคลื่อนไหวจริง (≥ 2 ช็อต), และ 2.5D Depth-Mask Title (≥ 1 ฉาก)
    - **✂️ Cutout Collage:** แฟ้มข่าวกระดาษ `.dossier` + ไฮไลต์เหลืองปาดทับ `.hl-bar` (≥ 4 จุด) + โพลาลอยด์แปะเทป `.polaroid` + `.tape` + `.boil` กระตุกทุก `0.16s` (≥ 6 ใบ) + แถบสแกน `.xray-bar` (≥ 2 จุด)
    - **⚡ Dynamic Impact FX:** `filmBurn()` แสงวาบเปลี่ยนองก์ (5–7 ครั้ง) + `impactStrobe()` พาดหัวยักษ์ `130px` กระแทกเต็มจอ 2 ครั้ง (รวมจุด Beat Drop) + `camShake()` + Zoom-Whip Transitions
-   - **🔤 Kinetic Text Motion:** `rollCounter()` ตัวเลขวิ่งนับขึ้น 3 จุด + กราฟแท่งเปรียบเทียบวิ่งจริง + ตราประทับ `.stamp-red` กระแทก + การ์ดสรุป 3 ตัวเลขเด้งทีละใบ + **ฉากจบการ์ด 2 มุมมองพร้อมแถบคำถามปลายเปิด (ห้ามใส่ปุ่ม CTA "คอมเมนต์มาเลย!" เด็ดขาด!)** + **ซับไทยเด้งคำต่อคำ (`bottom: 355px`, `margin: 0 9px`, ภาษาไทย 100%, ไม่มีแถบ HUD ด้านบน)**
-   - **Zero Duplicate `<img>` & Clean Lint:** ทุก `<img src>` ห้ามซ้ำ, ตรวจ SVG `<image href=...>` ครบทุกพาธ, ใช้เฉพาะ finite `repeat` (ห้าม `repeat: -1`), บีบ CSS + Google Fonts `Noto Sans Thai` → **`hyperframes lint: 0 errors, 0 warnings`**
+   - **🔤 Kinetic Text Motion:** `rollCounter()` ตัวเลขวิ่งนับขึ้น 3 จุด + กราฟแท่งเปรียบเทียบวิ่งจริง + ตราประทับ `.stamp-red` กระแทก + การ์ดสรุป 3 ตัวเลขเด้งทีละใบ + **ฉากจบการ์ด 2 มุมมองพร้อมแถบคำถามปลายเปิด (ห้ามใส่ปุ่ม CTA "คอมเมนต์มาเลย!" เด็ดขาด!)**
+   - **🔒 กฎเหล็กล็อกตำแหน่ง Subtitle ถาวร (ZERO JUMP — ล็อกถาวรทุกตอน!):**
+     - `#sub-wrap` ต้อง **ล็อกตำแหน่งคงที่ไว้ที่ `bottom: 355px` (`margin: 0 9px`, ภาษาไทย 100%, ไม่มีแถบ HUD ด้านบน)** ตลอด 100% ของความยาวคลิป!
+     - **ห้ามเขียน JS เปลี่ยน `subWrap.style.bottom` / `top` หรือทำให้ซับกระโดดลงล่างสุดเด็ดขาด** ไม่ว่าจะอยู่ฉากแผนที่ GeoJSON, ฉากผ่าตัด SVG, หรือฉากกราฟใดๆ!
+     - **ทุกฉากแผนที่ / SVG ผ่าตัด / การ์ดข้อมูล** ต้องออกแบบให้อยู่สูงกว่า `y <= 1400px` เพื่อเว้นช่องซับ `bottom: 355px` ว่าง 100% ตลอดทั้งคลิป!
+     - **บังคับผ่าน `qa_checker.qa_pre_render()`** (ตรวจล็อก `bottom: 355px` + ห้าม JS เลื่อนซับ) และ **`hyperframes lint: 0 errors, 0 warnings`** (รวม `<video>` พื้นหลังเป็น 1 แทร็ก `bg_master.mp4` + `autoAlpha` เพื่อเรนเดอร์เร็ว 12×)
 2. **สร้างปก A/B & ตรวจด้วยตาจริงก่อนเรนเดอร์ (Visual QA Gate):**
    - สร้าง Cover A/B + `cover_ab_safezone_preview.jpg` (ตรวจให้อยู่ในกรอบ 3:4 Safe Zone 100%)
    - ถ่าย **Contact Sheet 8 เฟรม** (`hyperframes snapshot --at ... --no-end`) เปิดดูด้วย `view_file` เช็กคำซ้อน, ป้ายภาษาต่างประเทศกวนตา, รูป Loupe โหลดครบ, ตำแหน่งหมุดแผนที่ — เจอจุดบกพร่องแก้ทันทีก่อนเรนเดอร์!

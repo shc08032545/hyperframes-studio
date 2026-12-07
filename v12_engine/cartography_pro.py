@@ -938,7 +938,7 @@ def _build_compass_rose_svg(cx: float = 972.0, cy: float = 165.0) -> str:
 </g>"""
 
 
-def _build_scale_bar_svg(scale_info: dict[str, Any], x: float = 58.0, y: float = 1435.0) -> str:
+def _build_scale_bar_svg(scale_info: dict[str, Any], x: float = 58.0, y: float = 1365.0) -> str:
     """Mathematically accurate Dynamic Scale Bar placed cleanly above bottom subtitle safe zone."""
     w = float(scale_info["width_px"])
     half = w * 0.5
@@ -1218,7 +1218,7 @@ def _build_css_styles() -> str:
 .v12-distance-hud {
   position: absolute;
   right: 46px;
-  top: 1388px;
+  top: 1310px;
   background: rgba(8, 13, 22, 0.88);
   border: 1.6px solid rgba(255, 209, 102, 0.72);
   border-left: 5px solid #FF3B30;
@@ -1703,7 +1703,7 @@ def build_broadcast_map_pack(
     scale_info = _compute_dynamic_scale_bar(c_lat, z_val, width)
     svg_grid = _build_grid_ticks_svg(c_lat, c_lon, z_val, width, height)
     svg_compass = _build_compass_rose_svg(cx=972.0, cy=165.0)
-    svg_scale = _build_scale_bar_svg(scale_info, x=58.0, y=1435.0)
+    svg_scale = _build_scale_bar_svg(scale_info, x=58.0, y=1365.0)
 
     # 7. Multi-Stage 3D Camera Choreography Metadata
     camera_choreo = _compute_camera_choreography(focus_points, (target_svg_x, target_svg_y))
