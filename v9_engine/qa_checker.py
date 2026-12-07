@@ -86,14 +86,30 @@ def qa_pre_render(project_dir: Path) -> dict[str, Any]:
     parser = VisibleTextExtractor()
     parser.feed(raw)
     visible_text = " ".join(parser.chunks)
-    # Also check KARAOKE JSON text
-    m_kj = re.search(r"const\s+KARAOKE\s*=\s*(\[.*?\]);", raw, re.S)
-    if m_kj:
-        try:
-            k_items = json.loads(m_kj.group(1))
-            visible_text += " " + " ".join(it.get("text", "") for it in k_items)
-        except Exception:
-            pass
+    # Also check KARAOKE / SUBS JSON text & orphan chunks
+    orphan_subs: list[str] = []
+    for var_name in ("KARAOKE", "SUBS"):
+        m_kj = re.search(rf"const\s+{var_name}\s*=\s*(\[.*?\]);", raw, re.S)
+        if m_kj:
+            try:
+                k_items = json.loads(m_kj.group(1))
+                for it in k_items:
+                    txt = str(it.get("text") or it.get("t") or "").strip()
+                    if txt:
+                        visible_text += " " + txt
+                        if len(txt) <= 5:
+                            orphan_subs.append(txt)
+            except Exception:
+                pass
+
+    if orphan_subs:
+        warnings.append(f"Tiny 1-word orphan subtitle chunks detected (rebalance 3-6 words/card): {orphan_subs[:6]}")
+
+    # 3a. Banned Outro Comment-Begging CTA Guard (Pure Open-Ended Question ONLY!)
+    banned_cta_pat = r"(?:คอมเมนต์มาเลย|คอมเมนต์มาคุย|พิมพ์มาคุย|พิมพ์ใต้คลิป|เมนต์มาเลย|กดไลก์|กดติดตาม|กดแชร์)"
+    m_cta = re.search(banned_cta_pat, visible_text)
+    if m_cta:
+        issues.append(f"FORBIDDEN comment-begging outro CTA detected on screen ('{m_cta.group(0)}') — end with pure open-ended question ONLY!")
 
     stray_eng = sorted(set(re.findall(r"\b[A-Za-z]{2,}\b", visible_text)))
     if stray_eng:
@@ -107,6 +123,11 @@ def qa_pre_render(project_dir: Path) -> dict[str, Any]:
         seen.add(src)
     if dups:
         issues.append(f"Duplicate media assets detected (Zero-Repeat rule): {dups}")
+
+    # 3b. Single-Track Background Video Guard (prevents 12x slower ffmpeg multi-decoder timeouts!)
+    vid_count = sum(1 for src in parser.media_srcs if src.startswith("video:"))
+    if vid_count > 2:
+        issues.append(f"Too many <video> elements ({vid_count} > 2) — consolidate background clips into 1 single assets/epXX_bg_master.mp4 track for 12x faster encoding!")
 
     # 4. HyperFrames StaticGuard lint
     lint_errors = None

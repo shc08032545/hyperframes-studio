@@ -654,7 +654,7 @@ def build_incinerator_cutaway_svg(
     <!-- 9. EDITORIAL FOOTER BAR (Safely above y=1460 subtitle zone!) -->
     <g id="v12-inc-footer">
       <text x="52" y="1408" fill="#94a3b8" font-size="18" class="th-sub">ระบบเตาเผากากอุตสาหกรรมแบบหมุนความร้อนสูง • ปราศจากการฝังกลบสารพิษตกค้าง</text>
-      <text x="1028" y="1408" text-anchor="end" fill="#64748b" font-size="16" class="mono-num">1080×1920 • V12 CUTAWAY</text>
+      <text x="1028" y="1408" text-anchor="end" fill="#64748b" font-size="16" class="mono-num">แผนภาพผ่าตัดวิศวกรรม • 30 เฟรม/วิ</text>
     </g>
   </svg>
 </div>"""

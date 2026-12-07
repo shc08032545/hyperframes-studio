@@ -1036,14 +1036,14 @@ def _build_loupe_svg(
     <circle class="v12-radar-ring v12-loupe-pulse" cx="0" cy="0" r="14" fill="none" stroke="#FF3B30" stroke-width="2.2"/>
     <circle cx="0" cy="0" r="6" fill="#FF3B30" stroke="#FFFFFF" stroke-width="2"/>
 
-    <!-- Top Badge: 10x SAT ZOOM -->
-    <rect x="-84" y="{-r - 22:.1f}" width="168" height="28" rx="6" fill="#B91C1C" stroke="#FCA5A5" stroke-width="1.2"/>
-    <text x="0" y="{-r - 3:.1f}" text-anchor="middle" font-family="JetBrains Mono, Prompt, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF" letter-spacing="0.8">10× SAT ZOOM · Z{loupe_meta['zoom']}</text>
+    <!-- Top Badge: 100% Thai 10x Satellite Zoom -->
+    <rect x="-92" y="{-r - 22:.1f}" width="184" height="28" rx="6" fill="#B91C1C" stroke="#FCA5A5" stroke-width="1.2"/>
+    <text x="0" y="{-r - 3:.1f}" text-anchor="middle" font-family="Noto Sans Thai, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">ขยายดาวเทียม 10 เท่า</text>
 
-    <!-- Bottom Coordinate Stamp -->
-    <rect x="-112" y="{r + 12:.1f}" width="224" height="48" rx="8" fill="rgba(8, 13, 22, 0.92)" stroke="#FFD166" stroke-width="1.5"/>
-    <text x="0" y="{r + 33:.1f}" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="16" font-weight="800" fill="#FFD166" letter-spacing="0.5">{stamp}</text>
-    <text x="0" y="{r + 52:.1f}" text-anchor="middle" font-family="Prompt, Noto Sans Thai, sans-serif" font-size="14" font-weight="700" fill="#E2E8F0">{sub_lbl}</text>
+    <!-- Bottom Coordinate Stamp (clamped inside viewport, zero right-edge clip) -->
+    <rect x="-120" y="{r + 12:.1f}" width="240" height="48" rx="8" fill="rgba(8, 13, 22, 0.92)" stroke="#FFD166" stroke-width="1.5"/>
+    <text x="0" y="{r + 33:.1f}" text-anchor="middle" font-family="Noto Sans Thai, sans-serif" font-size="15" font-weight="800" fill="#FFD166">{stamp}</text>
+    <text x="0" y="{r + 52:.1f}" text-anchor="middle" font-family="Noto Sans Thai, sans-serif" font-size="13.5" font-weight="700" fill="#E2E8F0">{sub_lbl[:24]}</text>
   </g>
 </g>"""
 
@@ -1226,7 +1226,6 @@ def _build_css_styles() -> str:
   padding: 10px 18px;
   color: #F8FAFC;
   box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
-  backdrop-filter: blur(6px);
 }
 .v12-distance-hud .v12-hud-kicker {
   font-family: 'JetBrains Mono', monospace;
@@ -1608,29 +1607,30 @@ def build_broadcast_map_pack(
         if primary_pin is None and is_prim:
             primary_pin = pin_info
 
-        # Smart badge side offset to avoid overlaps on clustered Eastern Thailand pins
+        # Smart badge side offset: orient edge pins inward so 3D zoom never clips labels
+        box_w = max(210.0, min(340.0, max(len(label) * 12.6, len(sublabel) * 9.2) + 38.0))
+        box_h = 62.0 if sublabel else 42.0
+
         side = p.get("badge_side")
         if side is None:
-            if px > 580:
-                side = "right" if py < 900 else "bottom-right"
-            elif px < 420:
+            if px > 700:
                 side = "left" if py < 950 else "bottom-left"
+            elif px < 380:
+                side = "right" if py < 950 else "bottom-right"
             else:
-                side = "top" if idx % 2 == 0 else "bottom-left"
+                side = "top" if idx % 2 == 0 else "bottom-right"
 
         offset_map = {
             "right": (36, -54),
-            "left": (-268, -54),
-            "top": (-116, -98),
-            "bottom": (-116, 46),
+            "left": (-(box_w + 32), -54),
+            "top": (-box_w * 0.5, -98),
+            "bottom": (-box_w * 0.5, 46),
             "bottom-right": (34, 34),
-            "bottom-left": (-268, 34),
+            "bottom-left": (-(box_w + 32), 34),
         }
         ox, oy = offset_map.get(side, (36, -54))
-        bx = max(44.0, min(LOGICAL_W - 284.0, px + ox))
-        by = max(130.0, min(1335.0, py + oy))
-        box_w = max(210.0, min(320.0, len(label) * 12.2 + 34.0))
-        box_h = 62.0 if sublabel else 42.0
+        bx = max(88.0, min(LOGICAL_W - box_w - 88.0, px + ox))
+        by = max(180.0, min(1280.0, py + oy))
         # Anchor leader line to nearest box edge
         anchor_x = bx if px < bx else (bx + box_w if px > bx + box_w else px)
         anchor_y = by + box_h * 0.5
@@ -1763,14 +1763,14 @@ def build_broadcast_map_pack(
     title_html = ""
     if title_badge:
         title_html = f"""  <div class="v12-title-badge">
-    <div class="v12-kicker">SATELLITE INTEL · THAILAND GEOJSON</div>
+    <div class="v12-kicker">ภาพถ่ายดาวเทียม • แผนที่จังหวัดไทย</div>
     <div class="v12-title">{html.escape(title_badge)}</div>
   </div>"""
 
     distance_html = ""
     if total_route_km > 0:
         distance_html = f"""  <div class="v12-distance-hud">
-    <span class="v12-hud-kicker">CORRIDOR DISTANCE</span>
+    <span class="v12-hud-kicker">ระยะทางเส้นทาง</span>
     <span class="v12-distance-val" data-target-km="{total_route_km:.1f}">{int(round(total_route_km)):,} กม.</span>
   </div>"""
 
