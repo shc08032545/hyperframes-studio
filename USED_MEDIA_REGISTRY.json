@@ -1,8 +1,8 @@
 {
   "version": "2.0",
-  "total_indexed_files": 589,
-  "unique_sha256": 464,
-  "unique_phash": 463,
+  "total_indexed_files": 645,
+  "unique_sha256": 520,
+  "unique_phash": 516,
   "hashes": {
     "b8b077338d5b322e8d0dbaf5d7277a76d77036899d6eab867a8b6a45a6b04ad9": [
       "e_waste_china_thailand_9x16/assets/cutouts/battery_sticker.png",
@@ -960,6 +960,174 @@
     ],
     "88ecec9a0671a3b1b7a24118cca0b29cee3ab8d8dbca7ea8ff745125525b79fc": [
       "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Police_car_Thailand_01_JPG.jpg"
+    ],
+    "85137f066f2c6bca317e2115fe2f8edd245860682bcac5093e4ad168dee2311a": [
+      "ep19_cornfield_ewaste_20rai/assets/ep19_bg_master.mp4"
+    ],
+    "3e3dd22355ed2c1e07e093b4c32444b11923c522e31e23fb415a175819a51700": [
+      "ep19_cornfield_ewaste_20rai/assets/map_v12/base_map.jpg"
+    ],
+    "d14562dc5b7a26c02316a8c556354a0346e8736b97dd41700c391d8ef00abac9": [
+      "ep19_cornfield_ewaste_20rai/assets/map_v12/loupe_crop.jpg"
+    ],
+    "dbf8da603c6bae284f6a392d921fd27f90c9ce7a923f66eb0d033247e7ff5972": [
+      "ep19_cornfield_ewaste_20rai/assets/parallax_3d/p3d_02.mp4"
+    ],
+    "0bc574d659a761c4aa7c8689fabeae1b791681603526ea7dfa5ff31b884dc9d1": [
+      "ep19_cornfield_ewaste_20rai/assets/parallax_3d/p3d_01.mp4"
+    ],
+    "dffc6d3e0ef248efc3e9cf46051718c8ac4eceaeefa519be4b03fe89b6c05a6c": [
+      "ep19_cornfield_ewaste_20rai/assets/parallax_3d/p3d_04.mp4"
+    ],
+    "f9803c811da52f3abcf4ff78a4cdb3eb584ebb98c06cbdc47f48e495fc552c73": [
+      "ep19_cornfield_ewaste_20rai/assets/parallax_3d/p3d_07.mp4"
+    ],
+    "21d9bbbb90fdae61c48ddb74fa91c2fef8933caf6cbb47f55700e77bd475cc6e": [
+      "ep19_cornfield_ewaste_20rai/assets/parallax_3d/p3d_05.mp4"
+    ],
+    "c5acdeb675e85d0a422364f42f815ded196db107980d069dabe6f1d5d344c806": [
+      "ep19_cornfield_ewaste_20rai/assets/parallax_3d/p3d_03.mp4"
+    ],
+    "cb6bede0fa3901ddb5a4b1ed402e5ece78cf2b3aafea656314f3051afc5858f6": [
+      "ep19_cornfield_ewaste_20rai/assets/parallax_3d/p3d_06.mp4"
+    ],
+    "460d520393ad6f228f8fc1dbd505446939d4cc1056e286b9875ca375f06ddbd1": [
+      "ep19_cornfield_ewaste_20rai/assets/parallax_3d/p3d_08.mp4"
+    ],
+    "1ac671eee01edd15c0e3949435606ca1d2871ee04cfb865c075136b5e165560f": [
+      "ep19_cornfield_ewaste_20rai/assets/depth_mask/farmer_fg_matte.png"
+    ],
+    "f48fb0ed40eb758dbf6dc4b57c9363e0f8073bd786275b6a6a6462be99fc940f": [
+      "ep19_cornfield_ewaste_20rai/assets/depth_mask/hero_bg.jpg"
+    ],
+    "ba417c48afb0c16618ec31178a0534cc82e0a1895fe6becb015e962045f2d0bc": [
+      "ep19_cornfield_ewaste_20rai/assets/depth_mask/farmer_bg.jpg"
+    ],
+    "2bb834fc8dda76c70f04cc10452af545da493cc2266c625bb5c9677e549f4b1e": [
+      "ep19_cornfield_ewaste_20rai/assets/depth_mask/hero_fg_matte.png"
+    ],
+    "0acac72fdc153334fef411472d11cc994d9aec9f8eee9aac40e062e2c1e4c86b": [
+      "ep19_cornfield_ewaste_20rai/assets/stills/still_05.jpg"
+    ],
+    "5ae4a11fface13a468b3a3f2bfdcda1ab03c7f9bf517460f2ca1770ff8a6ef9c": [
+      "ep19_cornfield_ewaste_20rai/assets/stills/still_01.jpg"
+    ],
+    "b86c3bddfb8a6f8ccc390948cc88e75e91eb8ece08d16e4e1d57b3eec3af9b99": [
+      "ep19_cornfield_ewaste_20rai/assets/stills/still_04.jpg"
+    ],
+    "274c048961648761f61ee3ea88de314790841e7159f1e06c583eae3baa97c491": [
+      "ep19_cornfield_ewaste_20rai/assets/stills/still_08.jpg"
+    ],
+    "85bf43bd1e6ce0bc5f29d5a11c92b9af7743282ac8d322fcf96cd93c43ccea57": [
+      "ep19_cornfield_ewaste_20rai/assets/stills/still_06.jpg"
+    ],
+    "e9e8e67c4fc11507ee0cc46765828563c52ee7a80cd6956fd051e7ef120fef81": [
+      "ep19_cornfield_ewaste_20rai/assets/stills/still_02.jpg"
+    ],
+    "0ca32b82b796718a12d2f316aa1965ec0f2ccc3fcdf2862dfbd01cd2c0854d0c": [
+      "ep19_cornfield_ewaste_20rai/assets/stills/still_07.jpg"
+    ],
+    "d9e2357a6886d78d42d5c1a34dfafaf318c6c61854a125c7141c295e3d83f063": [
+      "ep19_cornfield_ewaste_20rai/assets/stills/still_03.jpg"
+    ],
+    "8338336963ede31d53723deef1634429daebdeeede97cfa135ae9a41188bf2c9": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_excavator_03_JCB_Digging_Earth_at_Kerala_jpg.jpg"
+    ],
+    "e6ab47639e39aa9cfcb6393ee631c60765199e5e6709da576467daede2b65086": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_dumptruck_03_Logan_Lake_Mining_Dump_Truck_1_jpg.jpg"
+    ],
+    "41c18956d4f07390193990662dc56680131318ef4eb95b7fb9d8d8802af386cf": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_pcb_01_PCB_HDR_Macro_Fisheye_3596077174_jpg.jpg"
+    ],
+    "3b85c5e0382bc60b3f4cf361021d9a2cdb5fa3a0e83b79d7ad022c82ff569826": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_pcb_02_Integrated_sound_chip_and_digital_audio_.jpg"
+    ],
+    "e7cab733d4e656bfa0e45d81a4c4044e461836851aea9545592da9b59aa2b5df": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_industrial_01_Yen_Binh_Industrial_Park_ss_jpg.jpg"
+    ],
+    "27556d95b65e1cc6af412dfe99b209ddb16081f8f4013a9d958fc2c718879a7e": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_maize_th_02_Maize_fields_and_forest_in_Pang_Mapha_Di.jpg"
+    ],
+    "0034ac7777a875f24ae7727109e9f634324a2aadfc7ddd749c886edc70677174": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_circuit_mod_02_Computer_motherboard_2_jpg.jpg"
+    ],
+    "e680011ac53a3715cb93920166520578a6e0297e4c54771e4b9491e6e6e6fa05": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_maize_th_01_Maize_fields_in_Pang_Mapha_District_2_jp.jpg"
+    ],
+    "c62dcf01a0f2f29a44acae18f6446ce89f6fae482da5291ecdc5be84da9ddaa5": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_dumptruck_02_Logan_Lake_Mining_Dump_Truck_2_jpg.jpg"
+    ],
+    "64ed69e604e3dc8081b5d48c6fa8a78bc8ee21bfeb687d007ed67e50d9964a27": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_circuit_mod_01_Computer_motherboard_6_jpg.jpg"
+    ],
+    "ec116cb85b3bb2cada21576bc714f867a95d55373c312bceb18b8e4a58d001ed": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_parliament_th_01_Sappaya-Sapasathan_Pano_I_jpg.jpg"
+    ],
+    "57c4eab7f673fc2b4e12920e59daf38da79c801af09815f34eda75a59e49a78d": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_excavator_01_Power_Shovel_Etec_jpg.jpg"
+    ],
+    "6298488ae82b2b0b5313a88010cef6a90b081aa6040a29530f528ef534d93bce": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_excavator_02_Excavator_performs_earth_digging_jpg.jpg"
+    ],
+    "ee6d51760f11db138f70fe501d15f2e5cea01bd483f544b22600f0bd1cc5b4da": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_industrial_02_Yen_Binh_Industrial_Park_TS_jpg.jpg"
+    ],
+    "a0c47436e6b6ec152a690aa187751357a708291f3e6087eb6abbe186820b87e3": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_ewaste_01_Electronic_junk_separation_in_view_of_re.jpg"
+    ],
+    "8218c43518af60e564affe8bcfd964297d9397e9ec15fc2138f6a993d4890cb7": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_industrial_03_Yen_Binh_Industrial_Park_SO_jpg.jpg"
+    ],
+    "5783ea8a259287243ca2cd7b5be635145ff75f022ac26197d0d98be83bb728cd": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_scrap_plastic_01_DFC_4508_A_narrow_pathway_winds_through_.jpg"
+    ],
+    "89de78336c8b01a37138e03fe44f203f0f75b30ef7ea9c2956c6e7381a6f9344": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_cornfield_02_Landscape_view_of_Cornfield_jpg.jpg"
+    ],
+    "b9f23c58927c5cdbc01b9d4f742d542752a6beda601ccc8f553b536c7d195afa": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_parliament_th_02_Sappaya-Sapasathan_Pano_III_jpg.jpg"
+    ],
+    "8c9891910f4aede766c60cf96b88ae91daf16d46c7f416328a21606811ec0407": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_cornfield_03_Cornfield_with_a_person_standing_inside_.jpg"
+    ],
+    "f692d62c4c26ea399c96631f6af938940f7928bd4a3bee667fdf1e2ef1f61a91": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_polluted_water_01_Chencun_pronounced_Chen_Chuen_3620319759.jpg"
+    ],
+    "1f0ba8e8b45906c7fb9bf20724fc20953144d2d5c93acf16d95d6ee98996eab0": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_ewaste_03_Electronic_junk_separation_in_view_of_re.jpg"
+    ],
+    "522697235a153753e059f0f7b84fb9c371d58cf4beca6a9c461d731c405cece8": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_maize_th_03_Maize_fields_in_Pang_Mapha_District_1_jp.jpg"
+    ],
+    "53d998d1f960e21929f8fb6c66a436d4e21aa51d64c891729f5573fe1c06b11b": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_ewaste_02_Electronic_junk_separation_in_view_of_re.jpg"
+    ],
+    "b5eaa35f8861c956b4a87a34491505735663a6d44c60a230aefef4b750d506ae": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_dumptruck_01_Nufam_2023_Rheinstetten_P1130696_jpg.jpg"
+    ],
+    "9805d376b224435f421448399257eb25a90d516152f47b752c11461943aa1dd5": [
+      "ep19_cornfield_ewaste_20rai/assets/broll/broll_cornfield_01_wikimedia_wind_waves_in_a_corn_field.mp4"
+    ],
+    "8d6a78a9f60d3dab809177e68af18748cb2528bd7f4f5c08bacb89dea7717927": [
+      "ep19_cornfield_ewaste_20rai/assets/broll/broll_ewaste_01_wikimedia_def-tech_bharat_2026_ktpo_.mp4"
+    ],
+    "ff79160188b57ce56ac924ac3b2564d55859136df7011577a0d50b59e6c4d3ee": [
+      "ep19_cornfield_ewaste_20rai/assets/broll/broll_pit_01_wikimedia_a_muddy_water_flowing.preview.jpg"
+    ],
+    "18730556f92be104e0894815a9ede1c76ccf12a648c9df34cfabc88b67cb302d": [
+      "ep19_cornfield_ewaste_20rai/assets/broll/broll_truck_01_wikimedia_excavator_loading_a_dump_t.preview.jpg"
+    ],
+    "742df507955037c9e02667058f031cdc3c0eb7e7919c49edeb1578510d6202e7": [
+      "ep19_cornfield_ewaste_20rai/assets/broll/broll_cornfield_01_wikimedia_wind_waves_in_a_corn_field.preview.jpg"
+    ],
+    "364a9cac30b2d4e0c92543b577624ea27769b92010764c4941e9533e49d569fa": [
+      "ep19_cornfield_ewaste_20rai/assets/broll/broll_pit_01_wikimedia_a_muddy_water_flowing.mp4"
+    ],
+    "f740b07ccc012dad6a81548d1291e04c9fe3b505f0efd15f9697eb691d14c36a": [
+      "ep19_cornfield_ewaste_20rai/assets/broll/broll_ewaste_01_wikimedia_def-tech_bharat_2026_ktpo_.preview.jpg"
+    ],
+    "bc9488b4ff166622fc2b1b7d7008e607a9982c92c74158e5b761fdc6adf7e516": [
+      "ep19_cornfield_ewaste_20rai/assets/broll/broll_truck_01_wikimedia_excavator_loading_a_dump_t.mp4"
     ],
     "1ebcbc51b08e94946af2805db29187dcbdbfcd6f0a68c859119aca44c3901d9b": [
       "ep2_kok_river_arsenic_9x16/assets/ep2_v3/border_cargo_real.jpg"
@@ -2477,6 +2645,168 @@
     ],
     "f248c93e9675c992": [
       "ep18_prachinburi_incinerator_600t/assets/wikimedia/wm_Police_car_Thailand_01_JPG.jpg"
+    ],
+    "8000000000000000": [
+      "ep19_cornfield_ewaste_20rai/assets/ep19_bg_master.mp4"
+    ],
+    "83d47c17c37c3ca1": [
+      "ep19_cornfield_ewaste_20rai/assets/map_v12/base_map.jpg"
+    ],
+    "ac85e9dc43d05c75": [
+      "ep19_cornfield_ewaste_20rai/assets/map_v12/loupe_crop.jpg"
+    ],
+    "92a585c5e96e6137": [
+      "ep19_cornfield_ewaste_20rai/assets/parallax_3d/p3d_02.mp4"
+    ],
+    "97bb6831724e98b1": [
+      "ep19_cornfield_ewaste_20rai/assets/parallax_3d/p3d_01.mp4"
+    ],
+    "9cc388bfee40532d": [
+      "ep19_cornfield_ewaste_20rai/assets/parallax_3d/p3d_04.mp4"
+    ],
+    "c0dd2b469ae9a51e": [
+      "ep19_cornfield_ewaste_20rai/assets/parallax_3d/p3d_07.mp4"
+    ],
+    "90b79ab1a8435e79": [
+      "ep19_cornfield_ewaste_20rai/assets/parallax_3d/p3d_05.mp4"
+    ],
+    "94a96a16b583fa72": [
+      "ep19_cornfield_ewaste_20rai/assets/parallax_3d/p3d_03.mp4"
+    ],
+    "cccd59cccd307cc8": [
+      "ep19_cornfield_ewaste_20rai/assets/parallax_3d/p3d_06.mp4"
+    ],
+    "cce2b3cacab2194d": [
+      "ep19_cornfield_ewaste_20rai/assets/parallax_3d/p3d_08.mp4"
+    ],
+    "cc33987cc70817bd": [
+      "ep19_cornfield_ewaste_20rai/assets/depth_mask/farmer_fg_matte.png"
+    ],
+    "96b96835524e99b3": [
+      "ep19_cornfield_ewaste_20rai/assets/depth_mask/hero_bg.jpg",
+      "ep19_cornfield_ewaste_20rai/assets/stills/still_01.jpg"
+    ],
+    "98c384bcee68533d": [
+      "ep19_cornfield_ewaste_20rai/assets/depth_mask/farmer_bg.jpg",
+      "ep19_cornfield_ewaste_20rai/assets/stills/still_04.jpg"
+    ],
+    "c43b84cd7286dd63": [
+      "ep19_cornfield_ewaste_20rai/assets/depth_mask/hero_fg_matte.png"
+    ],
+    "94b69ad2f8425e78": [
+      "ep19_cornfield_ewaste_20rai/assets/stills/still_05.jpg"
+    ],
+    "cce2a3ca4eb2185f": [
+      "ep19_cornfield_ewaste_20rai/assets/stills/still_08.jpg"
+    ],
+    "cccd598ccc307ccd": [
+      "ep19_cornfield_ewaste_20rai/assets/stills/still_06.jpg"
+    ],
+    "8aa78cc1ef663513": [
+      "ep19_cornfield_ewaste_20rai/assets/stills/still_02.jpg"
+    ],
+    "c2d93d469ae9a51a": [
+      "ep19_cornfield_ewaste_20rai/assets/stills/still_07.jpg"
+    ],
+    "94a96b529487fb70": [
+      "ep19_cornfield_ewaste_20rai/assets/stills/still_03.jpg"
+    ],
+    "a90dbccfb03847c3": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_excavator_03_JCB_Digging_Earth_at_Kerala_jpg.jpg"
+    ],
+    "a183bcd1caac994f": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_dumptruck_03_Logan_Lake_Mining_Dump_Truck_1_jpg.jpg"
+    ],
+    "f2e10125e63e0ff4": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_pcb_01_PCB_HDR_Macro_Fisheye_3596077174_jpg.jpg"
+    ],
+    "fb089c7c768e6407": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_pcb_02_Integrated_sound_chip_and_digital_audio_.jpg"
+    ],
+    "9bcbc414bf39e043": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_industrial_01_Yen_Binh_Industrial_Park_ss_jpg.jpg"
+    ],
+    "de9c9eb626276508": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_maize_th_02_Maize_fields_and_forest_in_Pang_Mapha_Di.jpg"
+    ],
+    "fa6403bb2733fd00": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_circuit_mod_02_Computer_motherboard_2_jpg.jpg"
+    ],
+    "90b0d189eb4f1f66": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_maize_th_01_Maize_fields_in_Pang_Mapha_District_2_jp.jpg"
+    ],
+    "e1d4d4012a6ecf8f": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_dumptruck_02_Logan_Lake_Mining_Dump_Truck_2_jpg.jpg"
+    ],
+    "d09cf8f0ec2c227b": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_circuit_mod_01_Computer_motherboard_6_jpg.jpg"
+    ],
+    "aa975927e6035c71": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_parliament_th_01_Sappaya-Sapasathan_Pano_I_jpg.jpg"
+    ],
+    "a6b8f946c2ff1902": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_excavator_01_Power_Shovel_Etec_jpg.jpg"
+    ],
+    "d9eac2b737356050": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_excavator_02_Excavator_performs_earth_digging_jpg.jpg"
+    ],
+    "accbd3902cc7d3a8": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_industrial_02_Yen_Binh_Industrial_Park_TS_jpg.jpg"
+    ],
+    "afc1ce6428351ccf": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_ewaste_01_Electronic_junk_separation_in_view_of_re.jpg"
+    ],
+    "d48083f7fc3b660c": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_industrial_03_Yen_Binh_Industrial_Park_SO_jpg.jpg"
+    ],
+    "d188d9d790f4e534": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_scrap_plastic_01_DFC_4508_A_narrow_pathway_winds_through_.jpg"
+    ],
+    "dfdbc0881f1f02e2": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_cornfield_02_Landscape_view_of_Cornfield_jpg.jpg"
+    ],
+    "f684897ce40bde38": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_parliament_th_02_Sappaya-Sapasathan_Pano_III_jpg.jpg"
+    ],
+    "e5e1d0d23329cdd8": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_cornfield_03_Cornfield_with_a_person_standing_inside_.jpg"
+    ],
+    "92bd9ce8c2527695": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_polluted_water_01_Chencun_pronounced_Chen_Chuen_3620319759.jpg"
+    ],
+    "afc0c0752fcbd036": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_ewaste_03_Electronic_junk_separation_in_view_of_re.jpg"
+    ],
+    "d3d1d4b4b5352d41": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_maize_th_03_Maize_fields_in_Pang_Mapha_District_1_jp.jpg"
+    ],
+    "b25582c9b3cce94b": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_ewaste_02_Electronic_junk_separation_in_view_of_re.jpg"
+    ],
+    "fe81011e8cfcf525": [
+      "ep19_cornfield_ewaste_20rai/assets/wikimedia/wm_dumptruck_01_Nufam_2023_Rheinstetten_P1130696_jpg.jpg"
+    ],
+    "c5c8729186cc776b": [
+      "ep19_cornfield_ewaste_20rai/assets/broll/broll_cornfield_01_wikimedia_wind_waves_in_a_corn_field.mp4"
+    ],
+    "a01ed7616c0778de": [
+      "ep19_cornfield_ewaste_20rai/assets/broll/broll_ewaste_01_wikimedia_def-tech_bharat_2026_ktpo_.mp4"
+    ],
+    "97a6af818b41e754": [
+      "ep19_cornfield_ewaste_20rai/assets/broll/broll_pit_01_wikimedia_a_muddy_water_flowing.preview.jpg",
+      "ep19_cornfield_ewaste_20rai/assets/broll/broll_pit_01_wikimedia_a_muddy_water_flowing.mp4"
+    ],
+    "e2b758c321ecf4b0": [
+      "ep19_cornfield_ewaste_20rai/assets/broll/broll_truck_01_wikimedia_excavator_loading_a_dump_t.preview.jpg"
+    ],
+    "c58970d186dd764b": [
+      "ep19_cornfield_ewaste_20rai/assets/broll/broll_cornfield_01_wikimedia_wind_waves_in_a_corn_field.preview.jpg"
+    ],
+    "801ed7616c0779de": [
+      "ep19_cornfield_ewaste_20rai/assets/broll/broll_ewaste_01_wikimedia_def-tech_bharat_2026_ktpo_.preview.jpg"
+    ],
+    "e2b75cc3216cf4b0": [
+      "ep19_cornfield_ewaste_20rai/assets/broll/broll_truck_01_wikimedia_excavator_loading_a_dump_t.mp4"
     ],
     "99996265cccc65ab": [
       "ep2_kok_river_arsenic_9x16/assets/ep2_v3/border_cargo_real.jpg"
