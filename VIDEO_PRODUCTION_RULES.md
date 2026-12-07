@@ -29,7 +29,7 @@
    - `0–3 วิ` **Shock Hook + 2.5D Depth-Mask Title** (ผ่าน `retention_physics.score_hook_ab()` ชนะชัดเจน)
    - **Act 1–2:** ปูเหตุการณ์ + หลักฐาน + **แผนที่ True Cartography GeoJSON 77 จังหวัดไทย + 10× Loupe**
    - **Mid-Video (`~45–55 วิ`):** **0.34s Beat Drop + Impact Strobe 130px** เฉลยจุดหักมุม + **Animated SVG Cutaway** อธิบายกลไกลึก
-   - **Act 4–5:** **Real HD Motion Video B-Roll** + ต้นตอ + สรุป 3 ตัวเลข + **คำถาม 2 ขั้วปิดท้าย** กระตุ้นคอมเมนต์
+   - **Act 4–5:** **Real HD Motion Video B-Roll** + ต้นตอ + สรุป 3 ตัวเลข + **คำถามปลายเปิดชวนคิดอย่างเดียว (Pure Open-Ended Question Only)** — **ห้ามพูดหรือขึ้นป้าย `"คอมเมนต์มาเลยครับ"` / `"พิมพ์มาคุยกัน"` / `"กดไลก์กดติดตาม"` เด็ดขาด!**
 5. **แจ้งแผนให้ผู้ใช้เห็นก่อนลุย** (สรุปหัวข้อ, 3 ตัวเลข, และรายชื่อทีม Agent)
 
 ---
@@ -39,6 +39,7 @@
 - **🎙️ Agent #1 — Audio & Script Engineer (`invoke_subagent`, `workspace: inherit`):**
   - เขียนบทพากย์ **19 บรรทัด** (`~1,120–1,200` ตัวอักษรไทย เพื่อคุมความยาว **`88–104 วิ`**)
   - **กฎเหล็กบทพากย์ (Strict Audio Lock):** ไทยล้วน 100%, **ห้ามใส่เลขอารบิก / อักษรย่ออังกฤษ / เครื่องหมาย `ฯ`** ใน `SPOKEN_LINES` (สะกดคำอ่านเต็ม เช่น `จีพีเอส`, `อาร์โอ`, `สองเท่าครึ่ง`)
+  - **กฎเหล็กตอนจบ (Pure Open-Ended Ending — ล็อกถาวร):** บรรทัดสุดท้ายต้องจบด้วย **คำถามปลายเปิดชวนคิดอย่างเดียว** แบบสารคดี Vox / Johnny Harris **ห้ามพูดคำว่า `"คอมเมนต์มาเลยครับ"`, `"คอมเมนต์มาคุยกัน"`, `"พิมพ์ใต้คลิป"`, `"กดไลก์กดติดตาม"` เด็ดขาด!** (ตรวจผ่าน `retention_physics.simulate_retention_curve()` → `has_banned_outro_cta == False`)
   - เจนเสียง 1-Pass ด้วย **`google-genai` SDK (`v1beta`) • `gemini-3.8-flash-tts` • `Puck` • `temperature=1` • `tempo=1.0`** (ห้ามใช้ `rubberband`)
   - รัน Forced Alignment (`thai_word_align.py` + **`[ALIGN GUARD]`**) ตัดช็อตเร็ว **`1.8–3.5 วิ/ช็อต`** (`32–40` คัต)
   - มาสเตอร์เสียง **`-14 LUFS`** พร้อม **Beat Drop `0.34 วิ`** ก่อนจุดหักมุม + 12 SFX
@@ -59,7 +60,7 @@
    - **🗺️ v12.0 Core Visuals:** แผนที่ GeoJSON 77 จังหวัด + 10× Loupe (≥ 1 ฉาก), Animated SVG Cutaway ขยับจริง (≥ 1 ฉาก), Real HD Video B-Roll เคลื่อนไหวจริง (≥ 2 ช็อต), และ 2.5D Depth-Mask Title (≥ 1 ฉาก)
    - **✂️ Cutout Collage:** แฟ้มข่าวกระดาษ `.dossier` + ไฮไลต์เหลืองปาดทับ `.hl-bar` (≥ 4 จุด) + โพลาลอยด์แปะเทป `.polaroid` + `.tape` + `.boil` กระตุกทุก `0.16s` (≥ 6 ใบ) + แถบสแกน `.xray-bar` (≥ 2 จุด)
    - **⚡ Dynamic Impact FX:** `filmBurn()` แสงวาบเปลี่ยนองก์ (5–7 ครั้ง) + `impactStrobe()` พาดหัวยักษ์ `130px` กระแทกเต็มจอ 2 ครั้ง (รวมจุด Beat Drop) + `camShake()` + Zoom-Whip Transitions
-   - **🔤 Kinetic Text Motion:** `rollCounter()` ตัวเลขวิ่งนับขึ้น 3 จุด + กราฟแท่งเปรียบเทียบวิ่งจริง + ตราประทับ `.stamp-red` กระแทก + การ์ดสรุป 3 ตัวเลขเด้งทีละใบ + การ์ดถกเถียง 2 ฝ่ายบินชนกัน + ปุ่ม CTA เต้น + **ซับไทยเด้งคำต่อคำ (`bottom: 355px`, `margin: 0 9px`, ภาษาไทย 100%, ไม่มีแถบ HUD ด้านบน)**
+   - **🔤 Kinetic Text Motion:** `rollCounter()` ตัวเลขวิ่งนับขึ้น 3 จุด + กราฟแท่งเปรียบเทียบวิ่งจริง + ตราประทับ `.stamp-red` กระแทก + การ์ดสรุป 3 ตัวเลขเด้งทีละใบ + **ฉากจบการ์ด 2 มุมมองพร้อมแถบคำถามปลายเปิด (ห้ามใส่ปุ่ม CTA "คอมเมนต์มาเลย!" เด็ดขาด!)** + **ซับไทยเด้งคำต่อคำ (`bottom: 355px`, `margin: 0 9px`, ภาษาไทย 100%, ไม่มีแถบ HUD ด้านบน)**
    - **Zero Duplicate `<img>` & Clean Lint:** ทุก `<img src>` ห้ามซ้ำ, ตรวจ SVG `<image href=...>` ครบทุกพาธ, ใช้เฉพาะ finite `repeat` (ห้าม `repeat: -1`), บีบ CSS + Google Fonts `Noto Sans Thai` → **`hyperframes lint: 0 errors, 0 warnings`**
 2. **สร้างปก A/B & ตรวจด้วยตาจริงก่อนเรนเดอร์ (Visual QA Gate):**
    - สร้าง Cover A/B + `cover_ab_safezone_preview.jpg` (ตรวจให้อยู่ในกรอบ 3:4 Safe Zone 100%)

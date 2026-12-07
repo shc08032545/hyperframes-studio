@@ -121,9 +121,11 @@ def simulate_retention_curve(
         if danger:
             risk_windows.append(pt)
 
-    # Check open-question ending
+    # Check open-question ending (pure open-ended question ONLY — NO cliché "คอมเมนต์มาเลยครับ"!)
     ending_text = " ".join(sentences[-2:])
-    has_open_question = any(k in ending_text for k in ("?", "ไหม", "ไหน", "คิดยังไง", "คอมเมนต์", "ถ้าเป็นคุณ"))
+    has_open_question = any(k in ending_text for k in ("?", "ไหม", "ไหน", "หรือ", "คิดยังไง", "ถ้าเป็นคุณ", "จริงหรือ", "หรือยัง"))
+    banned_outro_phrases = ("คอมเมนต์", "คอมเม้น", "พิมพ์ใต้คลิป", "กดไลก์", "กดติดตาม", "มาคุยกัน")
+    has_banned_outro_cta = any(k in ending_text for k in banned_outro_phrases)
 
     issues: list[str] = []
     if total_dur < 52.0 or total_dur > 105.0:
@@ -133,7 +135,9 @@ def simulate_retention_curve(
     if lecture_violations:
         issues.append(f"PSA/lecture phrasing detected in sentences {lecture_violations}")
     if not has_open_question:
-        issues.append("Missing open-ended comment-driving question at the ending")
+        issues.append("Missing pure open-ended question at the ending")
+    if has_banned_outro_cta:
+        issues.append("Banned cliché outro CTA detected — end strictly with a pure open-ended question only (NO 'คอมเมนต์มาเลยครับ')")
     if distinct_numbers > 6:
         issues.append(f"High cognitive load: {distinct_numbers} numeric beats (keep to 2-4 killer numbers!)")
 
@@ -146,6 +150,7 @@ def simulate_retention_curve(
         "predicted_completion_pct": predicted_completion,
         "numeric_beats": distinct_numbers,
         "has_open_question_ending": has_open_question,
+        "has_banned_outro_cta": has_banned_outro_cta,
         "risk_windows": risk_windows,
         "issues": issues,
         "curve": curve,
@@ -159,6 +164,6 @@ if __name__ == "__main__":
         "เพราะ 99% ของอินเทอร์เน็ตข้ามประเทศซ่อนอยู่ใต้ก้นทะเล",
         "แล้วสายพวกนี้ขึ้นฝั่งไทยตรงไหน? คำตอบซ่อนอยู่ตามชายหาดเงียบๆ 4 จุด",
         "แต่รู้ไหมครับว่าศัตรูตัวร้ายที่ทำสายขาดปีละ 200 ครั้งไม่ใช่ฉลามกัด",
-        "ถ้าวันหนึ่งสมอเรือเกี่ยวสายขาดพร้อมกันจนเน็ตล่ม 24 ชั่วโมง ชีวิตคุณจะป่วนเรื่องไหนก่อนครับ คอมเมนต์มาคุยกันได้นะครับ",
+        "ถ้าวันหนึ่งสมอเรือเกี่ยวสายขาดพร้อมกันจนเน็ตล่ม 24 ชั่วโมง ชีวิตคุณจะสะดุดเรื่องไหนก่อน?",
     ]
     print(json.dumps(simulate_retention_curve(sample), ensure_ascii=False, indent=2))

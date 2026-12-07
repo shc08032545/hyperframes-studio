@@ -15,4 +15,4 @@ Locked by user feedback on 2026-12-05:
 - [ ] **Mid-Video 0.34s Beat Drop + Flash (`immediateRender: false`) + `sub_boom`:** Right before Act 4 biggest twist.
 - [ ] **100% Full-Bleed 9:16 (`1080×1920`), Zero Top HUD Bar, Bottom-Center 5–6 Word Thai Karaoke Subtitles (`bottom: 355px`), 100% Thai on screen.**
 - [ ] **Locked Audio:** `google-genai` SDK (`v1beta`) `gemini-3.8-flash-tts`, `Puck`, `temperature=1`, `## Transcript:\n...`, `tempo=1.0` raw clean (NO `rubberband`), `-14 LUFS`, Mandatory Verbatim Audio QC `>= 9/10` on raw, master, and final MP4.
-- [ ] **2-Side Debate CTA + `< 45 MB` Broadcast H.264 + Cover A Embedded (`attached_pic=1`) + `EPISODE_TRACKER.md` + `USED_MEDIA_REGISTRY.json` updated.**
+- [ ] **Pure Open-Ended Question Ending Only:** End strictly on 1 sharp open-ended question (NO `"คอมเมนต์มาเลยครับ"`, NO `"มาคุยกัน"`, NO pulsing comment CTA button!) + `< 45 MB` Broadcast H.264 + Cover A Embedded (`attached_pic=1`) + `EPISODE_TRACKER.md` + `USED_MEDIA_REGISTRY.json` updated.
