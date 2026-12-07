@@ -76,6 +76,12 @@ def qa_pre_render(project_dir: Path) -> dict[str, Any]:
         issues.append("FORBIDDEN dynamic JS subtitle jump detected (.style.bottom/top) — subtitle MUST stay locked at bottom: 355px on ALL frames!")
     karaoke_bottom = sub_bottom
 
+    # 2b. Mandatory News Agency / Primary Source Attribution Guard
+    has_dossier = bool(re.search(r'class="[^"]*\bdossier\b', raw))
+    has_src_credit = bool(re.search(r'(?:src-credit|dossier-src|ที่มา\s*:|แหล่งข่าว\s*:|อ้างอิง\s*:|ข้อมูล\s*:)', raw))
+    if has_dossier and not has_src_credit:
+        issues.append("Missing mandatory news agency / source attribution (.src-credit / 'ที่มา:' / 'แหล่งข่าว:') on news dossier & footage!")
+
     # 3. Visible Thai text & Zero-Repeat media
     parser = VisibleTextExtractor()
     parser.feed(raw)
