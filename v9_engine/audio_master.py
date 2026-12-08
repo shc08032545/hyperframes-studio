@@ -234,7 +234,7 @@ def verify_audio_qc(media_path: Path, expected_opening: str) -> dict[str, Any]:
     }
     last_err: Exception | None = None
     data = None
-    for mdl in ("gemini-3-flash-preview", "gemini-2.5-flash"):
+    for mdl in ("gemini-3.8-flash", "gemini-3-flash-preview", "gemini-2.5-flash", "gemini-flash-latest"):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{mdl}:generateContent?key={api_key}"
         for attempt in range(3):
             try:

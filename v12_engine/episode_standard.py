@@ -172,6 +172,7 @@ html, body {
 /* News Agency Paper Dossier (.dossier + mandatory news masthead + yellow .hl-bar) */
 .dossier {
   position: absolute;
+  z-index: 18;
   width: 840px;
   left: 120px;
   background: #F4EFE4;
@@ -216,6 +217,7 @@ html, body {
 /* Boiled Polaroid Cutout + Masking Tape + Mandatory .src-credit */
 .polaroid {
   position: absolute;
+  z-index: 18;
   background: #F8F5EE;
   padding: 14px 14px 48px 14px;
   border-radius: 6px;
@@ -252,6 +254,7 @@ html, body {
 /* Impact Strobe 126px, Stat Card, X-Ray Scan, Bar Chart, Film Burn */
 .stat-card {
   position: absolute;
+  z-index: 18;
   left: 110px;
   width: 860px;
   background: rgba(9, 15, 26, 0.92);

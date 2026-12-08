@@ -1,8 +1,8 @@
 {
   "version": "2.0",
-  "total_indexed_files": 726,
-  "unique_sha256": 601,
-  "unique_phash": 578,
+  "total_indexed_files": 826,
+  "unique_sha256": 701,
+  "unique_phash": 672,
   "hashes": {
     "b8b077338d5b322e8d0dbaf5d7277a76d77036899d6eab867a8b6a45a6b04ad9": [
       "e_waste_china_thailand_9x16/assets/cutouts/battery_sticker.png",
@@ -1371,6 +1371,306 @@
     ],
     "f05ef7411e87e6d299016fe6a0f706f54aa0b4285905ce6d11191169e60e942b": [
       "ep20_kraburi_river_arsenic/assets/bg_chunks/bg_c3.mp4"
+    ],
+    "1287c8737d24ea5f2d1f4a8028dbb2550de35fec0a135673cdf1915a2482bc3b": [
+      "ep21_lamtakong_underground_power/assets/ep21_bg_master.mp4"
+    ],
+    "a841eeb2e08b67869a98de1584b9ed9284e9a67167cb61fc6c1dfe6bccc7d496": [
+      "ep21_lamtakong_underground_power/assets/photos/rock_tunnel_engineering_03_Inside_penstock_maltakraftwerke_jpg.jpg"
+    ],
+    "7867340b0660e1296bff57417850224fe0671f131ae403370cce6103c1dc2da9": [
+      "ep21_lamtakong_underground_power/assets/photos/high_voltage_grid_03_Power_Line_Pylon_-_geograph_org_uk_-_3837438.jpg"
+    ],
+    "fb3d3dafeb10b779e22ae84660c35045bd090849fa03bbd158f785975464cb1f": [
+      "ep21_lamtakong_underground_power/assets/photos/khao_yai_thiang_wind_04_Black_mountain_wind_farm_near_Ammanford_jpg.jpg"
+    ],
+    "3ddd3957e3db67ae1d9aacd13bf6f46a7be3786b4d35e4f25f0c4e0d82753a73": [
+      "ep21_lamtakong_underground_power/assets/photos/mittraphap_highway_01_Mittraphap_Album10_jpg.jpg"
+    ],
+    "b79e30e535a2ea7363002c64e592a26f673577d7f0dc0dd365dd2930474892c3": [
+      "ep21_lamtakong_underground_power/assets/photos/underground_cavern_04_Okukiyotsu_II_power_station_B1_jpg.jpg"
+    ],
+    "6a08bbdaec6872fa57b01cb32865b349c9b92e656e071d816c4b0120ba97f946": [
+      "ep21_lamtakong_underground_power/assets/photos/solar_farm_thailand_03_Hall_Farm_solar_farm_-_geograph_org_uk_-_539.jpg"
+    ],
+    "f9683f659af923d760cc57ac9ea666bdc6b444c16a16ff42a761cd8d7b1153ef": [
+      "ep21_lamtakong_underground_power/assets/photos/high_voltage_grid_01_-_panoramio_1570_jpg.jpg"
+    ],
+    "13461ac0db9e50c89a00af5e1cb3b7b8fc94ed51d24d13334205c09124cb0f03": [
+      "ep21_lamtakong_underground_power/assets/photos/battery_storage_02_Air-cooled_industrial_and_commercial_battery.jpg"
+    ],
+    "ae4852fe1fb2a6545c24201adf4c38ab31687b34a70580181b9ce484dccf8b30": [
+      "ep21_lamtakong_underground_power/assets/photos/lamtakong_dam_03_Motorway_6_and_Lam_Takhong_Reservoir_from_Kh.jpg"
+    ],
+    "cfab285e1f994478267427e8c8aaa640d4c9f6c2a5ad7c3c326519c2edf81a13": [
+      "ep21_lamtakong_underground_power/assets/photos/francis_turbine_03_P_e_erp_vac_vodn_elektr_rna_Dlouh_Str_n_Sedm.jpg"
+    ],
+    "607644b28ee44a2a6a80b60088cc896aa0860bf6d2818ef6a0e453ec1fa96f52": [
+      "ep21_lamtakong_underground_power/assets/photos/battery_storage_01_1_MW_4_MWh_Turner_Energy_Storage_Project_in_.jpg"
+    ],
+    "48e7cc59edf7b3c17ea741c4d94b8f0800f69e00270c4f8e4d978a57d0e3be29": [
+      "ep21_lamtakong_underground_power/assets/photos/rock_tunnel_engineering_02_Ductile_cast_iron_pipes_JPG.jpg"
+    ],
+    "435aa2304d4dcc7f9ecab18819102185f0e7cbd2db75c81c6b49db1f2b5a7b26": [
+      "ep21_lamtakong_underground_power/assets/photos/underground_cavern_01_P_e_erp_vac_vodn_elektr_rna_Dlouh_Str_n_Je_b.jpg"
+    ],
+    "a7ceb7e3610d4e1021e50ac442477c7b14f35c0108df42ba09c23619e02828aa": [
+      "ep21_lamtakong_underground_power/assets/photos/lamtakong_dam_02_Khao_Yai_Tieng_I_jpg.jpg"
+    ],
+    "2e47b3e808faf0b244031d0a575a8fb76fb3f0d1c773dfc22bc28abd25d18ccd": [
+      "ep21_lamtakong_underground_power/assets/photos/underground_cavern_03_Banks_Reservoir_pumping_station_Grand_Coulee.jpg"
+    ],
+    "ea2fa7f3013241890faadc33674048460a4a71d6a91f85525eaaedba850a8796": [
+      "ep21_lamtakong_underground_power/assets/photos/high_voltage_grid_02_Anchor_pylon_of_high-voltage_overhead_power_.jpg"
+    ],
+    "0b67bef434c99946bbaf7a611bfbf7b157fc3d9cf3f29f37e5d0c68c6cb8d5c5": [
+      "ep21_lamtakong_underground_power/assets/photos/khao_yai_thiang_wind_04_T401_to_T405_Wind_Turbines_Goole_Fields_2_Wi.jpg"
+    ],
+    "572fa0c317befd95018a0a5a88c6ff213c8a14376e26a9292255d45b7935d2e9": [
+      "ep21_lamtakong_underground_power/assets/photos/underground_cavern_02_P_e_erp_vac_vodn_elektr_rna_Dlouh_Str_n_Podz.jpg"
+    ],
+    "8b03427a53a5f18d1e6bca768148c019ddc53346e9cd5595118b10abe3462960": [
+      "ep21_lamtakong_underground_power/assets/photos/khao_yai_thiang_wind_03_Afsluitdijk_-_wind_turbines_jpg.jpg"
+    ],
+    "926db814cbab1cc502bf5a3d51699011dd2285f9542674f1a23df381f5d1b0c8": [
+      "ep21_lamtakong_underground_power/assets/photos/rock_tunnel_engineering_02_Footbridge_and_penstock_at_White_Holme_Reser.jpg"
+    ],
+    "265280fc678af2b7296d746c4245062156ecc19fcb6247282bb4a1d4ef1475b6": [
+      "ep21_lamtakong_underground_power/assets/photos/mittraphap_highway_03_Mittraphap_Album3_jpg.jpg"
+    ],
+    "d6733e25c3654a828cdee11514f6971891a88f6c239c07b72390cd100cacefd0": [
+      "ep21_lamtakong_underground_power/assets/photos/khao_yai_thiang_wind_01_EGAT_wind_turbine_phuket_jpg.jpg"
+    ],
+    "60ec5f79f6b13491a98a17da2ff23ba8e09d46d24ee50d06db59fd56a642dbba": [
+      "ep21_lamtakong_underground_power/assets/photos/lamtakong_dam_05_Khlong_Phai_Sikhio_District_Nakhon_Ratchasim.jpg"
+    ],
+    "365472306a502e4c59b5b22f419f75a113705cc118f5e8b77e60b84d235507ba": [
+      "ep21_lamtakong_underground_power/assets/photos/lamtakong_dam_04_Khlong_Phai_Sikhio_District_Nakhon_Ratchasim.jpg"
+    ],
+    "4d65ed15018027baec018e45cc5d02995fb3571d3a0db833e3fe7bbd37937625": [
+      "ep21_lamtakong_underground_power/assets/photos/francis_turbine_03_A_view_four_stories_down_into_a_disassembled.jpg"
+    ],
+    "0e0557c9dce19671095c75b1c66199c3b64b68841a6ce116d3b398a89246d4ae": [
+      "ep21_lamtakong_underground_power/assets/photos/solar_farm_thailand_01_20131002_xl_wiki_5096_JPG.jpg"
+    ],
+    "8ea870a8fea829fd6b6a9706ab79c55761c87e1e5a7df9b67d91206a31f2ad60": [
+      "ep21_lamtakong_underground_power/assets/photos/lamtakong_dam_01_2019_0211_Lam_Takhong_Reservoir_jpg.jpg"
+    ],
+    "a67fc4b07fc5ca2e40feab3d1fa634f0b96f381ec1910d8271a87e0d4569fe91": [
+      "ep21_lamtakong_underground_power/assets/map_v12/base_map.jpg"
+    ],
+    "e7b6de5cb849ce3fe5190b724e221be619511dc8aa8803a4117c111d4520dc69": [
+      "ep21_lamtakong_underground_power/assets/map_v12/loupe_crop.jpg"
+    ],
+    "71dca59c1c297ee695ce65cd512be8dc8c6558e2344bcbf2569083c68bdf3712": [
+      "ep21_lamtakong_underground_power/assets/map_v12/_preview_map.png"
+    ],
+    "c164c2a692796df2cd896626f585aa802aaaf3d2516ffadb0369080400cc22a9": [
+      "ep21_lamtakong_underground_power/assets/depth_mask/egat_turbine_fg_matte.png"
+    ],
+    "5944affd91a64837d1f2570ba155edd656b4ec243f856278d0531f288292345b": [
+      "ep21_lamtakong_underground_power/assets/depth_mask/egat_turbine_bg.jpg"
+    ],
+    "68ad0b40f2379d849ec0a9dc027a2064037367bc148a3d6069ca936ececba1ae": [
+      "ep21_lamtakong_underground_power/assets/depth_mask/hero_bg.jpg"
+    ],
+    "0a8a59c60e02e3833d7156539ee35b7070ea7b21d1c107ea23e5a256a55b257c": [
+      "ep21_lamtakong_underground_power/assets/depth_mask/_preview_hero_qa.jpg"
+    ],
+    "e9aba47898ca7815b50b8831038aaa148d0ea70132f3f462104a242ab4ede451": [
+      "ep21_lamtakong_underground_power/assets/depth_mask/_preview_egat_turbine_qa.jpg"
+    ],
+    "91bb01460d81a4acb671cefa056bc8281809a66914a53f4f68e4b0a0f9cc3c05": [
+      "ep21_lamtakong_underground_power/assets/depth_mask/hero_fg_matte.png"
+    ],
+    "842ee4c6867a441cf71263fc79464fbce81ad94564b9ead871177fb456fbd9fb": [
+      "ep21_lamtakong_underground_power/assets/cover/cover_ep21_a.jpg"
+    ],
+    "9aa938e15436aa8c82d13ede1d89cfadd3d948e5632dde6a60a3acb864de8bb0": [
+      "ep21_lamtakong_underground_power/assets/parallax/p3d_02.mp4"
+    ],
+    "1e56aae567b58bb9a325ca5c6d6dd7037d669ef3c8eebebaf7d9f79e0bd86aa9": [
+      "ep21_lamtakong_underground_power/assets/parallax/p3d_01.mp4"
+    ],
+    "0fa43559588258f164258b387f2479d4315563a0c10e0228c0cae3347bc870d5": [
+      "ep21_lamtakong_underground_power/assets/parallax/p3d_04.mp4"
+    ],
+    "4c62314b41c2199eb6de5334fcd9f195da3cb24f16b7b6cd0fc5852eb946592f": [
+      "ep21_lamtakong_underground_power/assets/parallax/p3d_07.mp4"
+    ],
+    "36ddfed255a6e1e4d0370dd7524962808aac77a414454f7e95bb5ff3764c18f0": [
+      "ep21_lamtakong_underground_power/assets/parallax/p3d_05.mp4"
+    ],
+    "6d09c6ae965c678653348df68741dc1eb3f2f7a0ad0eedb1eda03bf898e68785": [
+      "ep21_lamtakong_underground_power/assets/parallax/p3d_03.mp4"
+    ],
+    "ec14da911b3c7f1a1596619dbd4015147668f21fde636fd90ba4d24c83b4fd6d": [
+      "ep21_lamtakong_underground_power/assets/parallax/p3d_06.mp4"
+    ],
+    "6447bfbcaf4b4410543bed47e2439d38c375685735b0412c970e2e8b2075939d": [
+      "ep21_lamtakong_underground_power/assets/parallax/p3d_08.mp4"
+    ],
+    "f4a5a13f2396128b98357066c8e807859f4efd6a6ff365d2093dac99fc22cf23": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_10.mp4"
+    ],
+    "260fa47463ab265313036f571b492a8887b06855baf08c7b8bea11a1dea05776": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_06.mp4"
+    ],
+    "8e3637d6cb3eb401b1c69c7ee094c5bde14137206878c200da233a415c43e973": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_32.mp4"
+    ],
+    "4b09861c0d81d70387e037f48f36c42e6a4b4a81264596065faf5e0be4204162": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_22.mp4"
+    ],
+    "ff9cf1bb875207b9ae13e408254f260a36032fc0eafd5a8a9297b48da817544d": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_00.mp4"
+    ],
+    "4c1e8c0134bbfa6c5ee2c004738ed6057465c2d628d883b2c570767462aaaf56": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_29.mp4"
+    ],
+    "f2a1ba42b2e1e7f4cff72146a8121e2b31274d7a936e69e67156c417e40e5d65": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_07.mp4"
+    ],
+    "e7399404c8a45694c1335b1a7dc6b26fc4f4443f3eb9f7538f6fc87d13a7cf50": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_19.mp4"
+    ],
+    "23c7556311864b4d76eb44bc2df88901e3e7f3de7bfa350617eb242c50bcfffd": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_11.mp4"
+    ],
+    "cbd69919cef5215137f56b25b7dd4445a54f9063e93fc6ea81380bc515669cab": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_08.mp4"
+    ],
+    "36079bd4a6717db77952846098df230719902e430e370f453ed113a5cef7ea74": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_25.mp4"
+    ],
+    "cfadda83a975c4be8df9d0885fa47d0989e672a911d2f90a659da2dedb8250d8": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_18.mp4"
+    ],
+    "91200fa9bce50fbe20ab2f95ddbb2a512d2813bd718370a8a5e590dc4cda054a": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_05.mp4"
+    ],
+    "ca79f5ddb1058911910b125a57cb31eab25492ad69111dd3ba9e15cb6301a306": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_24.mp4"
+    ],
+    "d944ee0fd19bae716e0d909acb809a7470214d9c92a643846c2018f9b4d8205c": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_01.mp4"
+    ],
+    "deb698d58e359602a65a0aa23533543774a804ca274033ccf0fb6a6b09281023": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_23.mp4"
+    ],
+    "82a142d8aa03408465c4ed16490517bb941206c39f07ebb31c3a0463c79c77a0": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_12.mp4"
+    ],
+    "1107bd7e2a16aef14bbd3c261a22e822858e21644fd8409b9494904abc95312f": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_17.mp4"
+    ],
+    "d77a042b1ce8b1a21a654ab6c217848e97c520a25a86527b31c09dd087b324ca": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_31.mp4"
+    ],
+    "04f8d7967cd1b3c1ec51966c20c0cffcaaf61a3c7a559a7c7ad6e6b137c292e3": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_15.mp4"
+    ],
+    "4b0aa5cc24af8e8de3abcf86166fe12753584c9d5e0646d75381a200845bbaed": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_14.mp4"
+    ],
+    "5ea88b63f4d1cccaf94da71bf394034b583abb59ad5fb756bfcc54784109ae4c": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_02.mp4"
+    ],
+    "018fc6b26c3893627dcf5cfe63b13cfd6e17af1944cc4afa75d5f824f6a3e4cf": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_27.mp4"
+    ],
+    "cdcd5c87ac2c9fd2ec9d82834688021ddfbbedc3ea20d715539df85d5318fafc": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_03.mp4"
+    ],
+    "eea93957f218e6e09800fd635a9f0eadfafe4df6faa9efa87548d9f0849f9fab": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_13.mp4"
+    ],
+    "e3bf05b276de8ed56d72f55d714165705d17e7159f513939f34c9df5d0140939": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_30.mp4"
+    ],
+    "575c4bb1d038601fa741f6891c25fe1b4c3aba5d05541f841301c0fc7f981277": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_21.mp4"
+    ],
+    "6643b57f6dbe1bc07f3f3500a95fc113b53126d64ed5922df24c939449d0d73a": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_09.mp4"
+    ],
+    "6f6e39d8a0df5abf45c1c56de2eb69261c86fd0e2ea45d4ae790bd5349241706": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_16.mp4"
+    ],
+    "887538e5989717458ebacb1575361bc8709b9b3ba7d87470558d33ea3b4b506e": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_26.mp4"
+    ],
+    "99dcfd61c5f0130f2dd926d895e1a3ec66181a3555b8b618593d3a136d019378": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_04.mp4"
+    ],
+    "73317c2e77bb872eaa4e97c4876c7780621db98c2e74015d0cdc9880f2705083": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_20.mp4"
+    ],
+    "4ec189303b1d95d22340d23a243df33e8660a5afab71f5fce8e384f8d3c0052a": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_28.mp4"
+    ],
+    "0584e37c336eeb4ed82c570676be2e312145a775ad6e43c25ba60cc456c4512f": [
+      "ep21_lamtakong_underground_power/assets/svg_cutaway/_preview_phase1.png"
+    ],
+    "64b7e8a2a1035abf5ed1ec3d7a3a749218567a8133e3b5756c069c244974c76f": [
+      "ep21_lamtakong_underground_power/assets/svg_cutaway/_preview_phase2.png"
+    ],
+    "c14f6bd8da68818ce859cf0609f91c947ccdb8b62959084227a5e065677203cc": [
+      "ep21_lamtakong_underground_power/assets/broll/hydro_dam_water_01_wikimedia_spillway.preview.jpg"
+    ],
+    "61ff2ddca3f3489bf412d368af847d3620e3e94c3c77fa223cb276679e83db4f": [
+      "ep21_lamtakong_underground_power/assets/broll/night_city_power_01_wikimedia_berlin_bundesautobahn_100_.preview.jpg"
+    ],
+    "87126acfbf430a37fab9253436dde8f922ce54f93554be202f109096dd7a9493": [
+      "ep21_lamtakong_underground_power/assets/broll/wind_turbines_01_wikimedia_brooklyn_wind_turbine.preview.jpg"
+    ],
+    "7d3edd42136a1a9fa75b3003ca8fa890f31a3d25b8b47e4cf15cdb4353e49482": [
+      "ep21_lamtakong_underground_power/assets/broll/underground_tunnel_01_wikimedia_tunnel.preview.jpg"
+    ],
+    "c848a567a7c50e9f14e10dadcf06eab4c45911113bdc7546510cfdf1ce72ad06": [
+      "ep21_lamtakong_underground_power/assets/broll/hydro_dam_water_01_wikimedia_spillway.mp4"
+    ],
+    "e800e61e0a1af9391ddf6abebe62c59a105fe3966e9528b9f73722f4645ea90f": [
+      "ep21_lamtakong_underground_power/assets/broll/power_transmission_01_wikimedia_overhead_lines.mp4"
+    ],
+    "46448782991bfece0e6246fbbf2e22f48b85e89dcefc8b6e54dd4073097dabd0": [
+      "ep21_lamtakong_underground_power/assets/broll/power_transmission_01_wikimedia_overhead_lines.preview.jpg"
+    ],
+    "3c24d4b5064a834464e0ae79cc61fc680a4de31af2bd5edf90cc579614c79ea2": [
+      "ep21_lamtakong_underground_power/assets/broll/_broll_contact_sheet.jpg"
+    ],
+    "b116d75e1e124756bd5dd29484cb79066a91355220515a74a10e557300188026": [
+      "ep21_lamtakong_underground_power/assets/broll/night_city_power_01_wikimedia_berlin_bundesautobahn_100_.mp4"
+    ],
+    "4233674c79a80af70e3e4bc4d5ead52cdddda4ba76d87e83ed0e5f3c45a2833d": [
+      "ep21_lamtakong_underground_power/assets/broll/wind_turbines_01_wikimedia_brooklyn_wind_turbine.mp4"
+    ],
+    "fbe78294c9926af39426aaee4a35f02f7498bdbf3c5ebf5ddb5608daeafc2d87": [
+      "ep21_lamtakong_underground_power/assets/broll/underground_tunnel_01_wikimedia_tunnel.mp4"
+    ],
+    "b7394a0e266d2f4fb55a0c9a2ccd07d1a862415a4ecfd7ed61f88d508aab5f48": [
+      "ep21_lamtakong_underground_power/assets/bg_chunks/bg_08.mp4"
+    ],
+    "e1d7ba27c98a0c16e957d10739d80d10633c7271a9588315a560b31313d6bbd5": [
+      "ep21_lamtakong_underground_power/assets/bg_chunks/bg_06.mp4"
+    ],
+    "efae3ac1aa6bee79dc454e06dfb8d1f97be7605494d9bb8478f40e73a46bcfdb": [
+      "ep21_lamtakong_underground_power/assets/bg_chunks/bg_07.mp4"
+    ],
+    "fbb3ee0f24c69312f61324928cb821b5709d9abe9a1fab8585ea304adb358fe9": [
+      "ep21_lamtakong_underground_power/assets/bg_chunks/bg_02.mp4"
+    ],
+    "5e4ce28e030512a088c93b57e8015449179fc3f3781ed2d25a1dbc04fd93b29a": [
+      "ep21_lamtakong_underground_power/assets/bg_chunks/bg_03.mp4"
+    ],
+    "83e37be8b50c1e5a0df40c7e6c8740296fde03374ca27ce20b2bbb8104c62bab": [
+      "ep21_lamtakong_underground_power/assets/bg_chunks/bg_04.mp4"
+    ],
+    "cc3a57ec0b52bad1db08d6e28dc936d6a3ff0661b06d7d74ba56542ed973f038": [
+      "ep21_lamtakong_underground_power/assets/bg_chunks/bg_05.mp4"
+    ],
+    "f6306034eb778a270dd1d76cce07574477681f368734a78d584f8f617c0efa17": [
+      "ep21_lamtakong_underground_power/assets/bg_chunks/bg_01.mp4"
     ],
     "1ebcbc51b08e94946af2805db29187dcbdbfcd6f0a68c859119aca44c3901d9b": [
       "ep2_kok_river_arsenic_9x16/assets/ep2_v3/border_cargo_real.jpg"
@@ -3255,6 +3555,294 @@
     ],
     "cbda966d1c4e2bc0": [
       "ep20_kraburi_river_arsenic/assets/bg_chunks/bg_c3.mp4"
+    ],
+    "b6f6c6c4884bc3c3": [
+      "ep21_lamtakong_underground_power/assets/ep21_bg_master.mp4",
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_17.mp4"
+    ],
+    "f91ee5889a65c893": [
+      "ep21_lamtakong_underground_power/assets/photos/rock_tunnel_engineering_03_Inside_penstock_maltakraftwerke_jpg.jpg"
+    ],
+    "b9b07f06d2ba14c9": [
+      "ep21_lamtakong_underground_power/assets/photos/high_voltage_grid_03_Power_Line_Pylon_-_geograph_org_uk_-_3837438.jpg"
+    ],
+    "d0e01774525ecb6d": [
+      "ep21_lamtakong_underground_power/assets/photos/khao_yai_thiang_wind_04_Black_mountain_wind_farm_near_Ammanford_jpg.jpg"
+    ],
+    "9195e46c7b5b85a4": [
+      "ep21_lamtakong_underground_power/assets/photos/mittraphap_highway_01_Mittraphap_Album10_jpg.jpg"
+    ],
+    "c1003c3711ffe36b": [
+      "ep21_lamtakong_underground_power/assets/photos/underground_cavern_04_Okukiyotsu_II_power_station_B1_jpg.jpg"
+    ],
+    "8791f9fe0b0705e1": [
+      "ep21_lamtakong_underground_power/assets/photos/solar_farm_thailand_03_Hall_Farm_solar_farm_-_geograph_org_uk_-_539.jpg"
+    ],
+    "b4d24b2d36f3e184": [
+      "ep21_lamtakong_underground_power/assets/photos/high_voltage_grid_01_-_panoramio_1570_jpg.jpg"
+    ],
+    "92d1fd5be90ab1c0": [
+      "ep21_lamtakong_underground_power/assets/photos/battery_storage_02_Air-cooled_industrial_and_commercial_battery.jpg"
+    ],
+    "e7b1c17e09615e49": [
+      "ep21_lamtakong_underground_power/assets/photos/lamtakong_dam_03_Motorway_6_and_Lam_Takhong_Reservoir_from_Kh.jpg"
+    ],
+    "908f9a65bcd2a58e": [
+      "ep21_lamtakong_underground_power/assets/photos/francis_turbine_03_P_e_erp_vac_vodn_elektr_rna_Dlouh_Str_n_Sedm.jpg"
+    ],
+    "8fba7265ccb2611c": [
+      "ep21_lamtakong_underground_power/assets/photos/battery_storage_01_1_MW_4_MWh_Turner_Energy_Storage_Project_in_.jpg"
+    ],
+    "95cbdc1cdc6c84e1": [
+      "ep21_lamtakong_underground_power/assets/photos/rock_tunnel_engineering_02_Ductile_cast_iron_pipes_JPG.jpg"
+    ],
+    "df0f9485385a954b": [
+      "ep21_lamtakong_underground_power/assets/photos/underground_cavern_01_P_e_erp_vac_vodn_elektr_rna_Dlouh_Str_n_Je_b.jpg"
+    ],
+    "a7a7732784c7f00c": [
+      "ep21_lamtakong_underground_power/assets/photos/lamtakong_dam_02_Khao_Yai_Tieng_I_jpg.jpg"
+    ],
+    "cfd2c4699ef21861": [
+      "ep21_lamtakong_underground_power/assets/photos/underground_cavern_03_Banks_Reservoir_pumping_station_Grand_Coulee.jpg"
+    ],
+    "f5560bc971ed1682": [
+      "ep21_lamtakong_underground_power/assets/photos/high_voltage_grid_02_Anchor_pylon_of_high-voltage_overhead_power_.jpg"
+    ],
+    "81e36f50ccaf19c6": [
+      "ep21_lamtakong_underground_power/assets/photos/khao_yai_thiang_wind_04_T401_to_T405_Wind_Turbines_Goole_Fields_2_Wi.jpg"
+    ],
+    "c9879481cfeb62ca": [
+      "ep21_lamtakong_underground_power/assets/photos/underground_cavern_02_P_e_erp_vac_vodn_elektr_rna_Dlouh_Str_n_Podz.jpg"
+    ],
+    "aad53b856d1349b2": [
+      "ep21_lamtakong_underground_power/assets/photos/khao_yai_thiang_wind_03_Afsluitdijk_-_wind_turbines_jpg.jpg"
+    ],
+    "f28bcd1c7203ade4": [
+      "ep21_lamtakong_underground_power/assets/photos/rock_tunnel_engineering_02_Footbridge_and_penstock_at_White_Holme_Reser.jpg"
+    ],
+    "84afcb5030786eaf": [
+      "ep21_lamtakong_underground_power/assets/photos/mittraphap_highway_03_Mittraphap_Album3_jpg.jpg"
+    ],
+    "f89c8e6b948c6b94": [
+      "ep21_lamtakong_underground_power/assets/photos/khao_yai_thiang_wind_01_EGAT_wind_turbine_phuket_jpg.jpg"
+    ],
+    "c9b3324e4798d42f": [
+      "ep21_lamtakong_underground_power/assets/photos/lamtakong_dam_05_Khlong_Phai_Sikhio_District_Nakhon_Ratchasim.jpg"
+    ],
+    "d5d1862b2b0df455": [
+      "ep21_lamtakong_underground_power/assets/photos/lamtakong_dam_04_Khlong_Phai_Sikhio_District_Nakhon_Ratchasim.jpg"
+    ],
+    "fea5ef28940a6386": [
+      "ep21_lamtakong_underground_power/assets/photos/francis_turbine_03_A_view_four_stories_down_into_a_disassembled.jpg"
+    ],
+    "d8fc4523ea1127ec": [
+      "ep21_lamtakong_underground_power/assets/photos/solar_farm_thailand_01_20131002_xl_wiki_5096_JPG.jpg"
+    ],
+    "9786c8178fd8629b": [
+      "ep21_lamtakong_underground_power/assets/photos/lamtakong_dam_01_2019_0211_Lam_Takhong_Reservoir_jpg.jpg"
+    ],
+    "a1c17e9f4127d2ac": [
+      "ep21_lamtakong_underground_power/assets/map_v12/base_map.jpg"
+    ],
+    "8b3ca14a506ecd9f": [
+      "ep21_lamtakong_underground_power/assets/map_v12/loupe_crop.jpg"
+    ],
+    "b981721e4923d6af": [
+      "ep21_lamtakong_underground_power/assets/map_v12/_preview_map.png"
+    ],
+    "f04fb3866f1086ab": [
+      "ep21_lamtakong_underground_power/assets/depth_mask/egat_turbine_fg_matte.png"
+    ],
+    "9081ed7e8bc136cb": [
+      "ep21_lamtakong_underground_power/assets/depth_mask/egat_turbine_bg.jpg"
+    ],
+    "ee93cc728a670857": [
+      "ep21_lamtakong_underground_power/assets/depth_mask/hero_bg.jpg"
+    ],
+    "cce6f23b84391933": [
+      "ep21_lamtakong_underground_power/assets/depth_mask/_preview_hero_qa.jpg"
+    ],
+    "cd52e9b7c864b6a0": [
+      "ep21_lamtakong_underground_power/assets/depth_mask/_preview_egat_turbine_qa.jpg"
+    ],
+    "ec13cd720f658857": [
+      "ep21_lamtakong_underground_power/assets/depth_mask/hero_fg_matte.png"
+    ],
+    "8a877f4b04627b95": [
+      "ep21_lamtakong_underground_power/assets/cover/cover_ep21_a.jpg"
+    ],
+    "deb4296c6099ea6c": [
+      "ep21_lamtakong_underground_power/assets/parallax/p3d_02.mp4"
+    ],
+    "ec93d5729f601a43": [
+      "ep21_lamtakong_underground_power/assets/parallax/p3d_01.mp4"
+    ],
+    "ed53a8a615aa835d": [
+      "ep21_lamtakong_underground_power/assets/parallax/p3d_04.mp4"
+    ],
+    "8ea94279975c70ae": [
+      "ep21_lamtakong_underground_power/assets/parallax/p3d_07.mp4"
+    ],
+    "94c6c2b0f46963be": [
+      "ep21_lamtakong_underground_power/assets/parallax/p3d_05.mp4",
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_06.mp4",
+      "ep21_lamtakong_underground_power/assets/bg_chunks/bg_02.mp4"
+    ],
+    "8481ef7c89c336cb": [
+      "ep21_lamtakong_underground_power/assets/parallax/p3d_03.mp4"
+    ],
+    "d32f2f341f967840": [
+      "ep21_lamtakong_underground_power/assets/parallax/p3d_06.mp4"
+    ],
+    "899689568bbb9789": [
+      "ep21_lamtakong_underground_power/assets/parallax/p3d_08.mp4"
+    ],
+    "f594ea1c6504aeea": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_10.mp4"
+    ],
+    "b3b28c33ce0cb770": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_32.mp4"
+    ],
+    "b5a9ca4e3191cace": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_22.mp4"
+    ],
+    "ec93c5729f601a53": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_00.mp4"
+    ],
+    "eb80d3ac15324dfa": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_29.mp4"
+    ],
+    "9748ee94967b80b5": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_07.mp4"
+    ],
+    "8d9681568bbb9789": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_19.mp4"
+    ],
+    "deb42b4c6099ea6c": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_11.mp4",
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_04.mp4"
+    ],
+    "d32f2f341f9e7040": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_08.mp4"
+    ],
+    "f0f5302fa0c6d94e": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_25.mp4"
+    ],
+    "a9f4c70a3934c6cb": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_18.mp4"
+    ],
+    "b6e0c13ca3c97497": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_05.mp4"
+    ],
+    "8481ef7e89c136cb": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_24.mp4",
+      "ep21_lamtakong_underground_power/assets/bg_chunks/bg_06.mp4"
+    ],
+    "e2190ea7f3bc21c3": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_01.mp4"
+    ],
+    "d399c39de2bd0419": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_23.mp4"
+    ],
+    "a8d72a857d927aa2": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_12.mp4"
+    ],
+    "cc9b336ccc33338c": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_31.mp4"
+    ],
+    "99d1e12ab6b632ca": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_15.mp4"
+    ],
+    "8ea14279975c72ae": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_14.mp4"
+    ],
+    "9f5f1080ce7fb910": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_02.mp4"
+    ],
+    "97e84073cd0033ff": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_27.mp4"
+    ],
+    "ed53aa8615aa835d": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_03.mp4"
+    ],
+    "c9c8f6b71514474b": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_13.mp4"
+    ],
+    "b9b06f06d29d14cb": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_30.mp4"
+    ],
+    "ec93d5629f601a53": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_21.mp4"
+    ],
+    "bba87b3681f40965": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_09.mp4"
+    ],
+    "c59ca30f7c21bed0": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_16.mp4"
+    ],
+    "9f9f2060ff1028cf": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_26.mp4"
+    ],
+    "aaf5d7482835d6c8": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_20.mp4"
+    ],
+    "9a26419557dd22af": [
+      "ep21_lamtakong_underground_power/assets/bg_segs/seg_28.mp4"
+    ],
+    "c5c0722f1e7a341f": [
+      "ep21_lamtakong_underground_power/assets/svg_cutaway/_preview_phase1.png"
+    ],
+    "8595351f5b7a680e": [
+      "ep21_lamtakong_underground_power/assets/svg_cutaway/_preview_phase2.png"
+    ],
+    "c9c8f6b71514464f": [
+      "ep21_lamtakong_underground_power/assets/broll/hydro_dam_water_01_wikimedia_spillway.preview.jpg"
+    ],
+    "c5bca30f7c219ad1": [
+      "ep21_lamtakong_underground_power/assets/broll/night_city_power_01_wikimedia_berlin_bundesautobahn_100_.preview.jpg"
+    ],
+    "e2590ea7e3bc21c3": [
+      "ep21_lamtakong_underground_power/assets/broll/wind_turbines_01_wikimedia_brooklyn_wind_turbine.preview.jpg"
+    ],
+    "8e4d71b2464eb939": [
+      "ep21_lamtakong_underground_power/assets/broll/underground_tunnel_01_wikimedia_tunnel.preview.jpg"
+    ],
+    "c9c8f7b71514464b": [
+      "ep21_lamtakong_underground_power/assets/broll/hydro_dam_water_01_wikimedia_spillway.mp4"
+    ],
+    "99d1e32ab6a4b2d2": [
+      "ep21_lamtakong_underground_power/assets/broll/power_transmission_01_wikimedia_overhead_lines.mp4"
+    ],
+    "99d1e12ab6a6b2ca": [
+      "ep21_lamtakong_underground_power/assets/broll/power_transmission_01_wikimedia_overhead_lines.preview.jpg",
+      "ep21_lamtakong_underground_power/assets/bg_chunks/bg_04.mp4"
+    ],
+    "8cb4f1c373c62659": [
+      "ep21_lamtakong_underground_power/assets/broll/_broll_contact_sheet.jpg"
+    ],
+    "85fca30658a5bbca": [
+      "ep21_lamtakong_underground_power/assets/broll/night_city_power_01_wikimedia_berlin_bundesautobahn_100_.mp4"
+    ],
+    "e2190ee7f33c03c3": [
+      "ep21_lamtakong_underground_power/assets/broll/wind_turbines_01_wikimedia_brooklyn_wind_turbine.mp4"
+    ],
+    "8d4978b56667b838": [
+      "ep21_lamtakong_underground_power/assets/broll/underground_tunnel_01_wikimedia_tunnel.mp4"
+    ],
+    "ccb0336ccc33b3cc": [
+      "ep21_lamtakong_underground_power/assets/bg_chunks/bg_08.mp4"
+    ],
+    "eb84d1a6153a4dea": [
+      "ep21_lamtakong_underground_power/assets/bg_chunks/bg_07.mp4"
+    ],
+    "d6b4294e609bea6c": [
+      "ep21_lamtakong_underground_power/assets/bg_chunks/bg_03.mp4"
+    ],
+    "a8f5d70828b7d6c8": [
+      "ep21_lamtakong_underground_power/assets/bg_chunks/bg_05.mp4"
+    ],
+    "e21d0ee37815c379": [
+      "ep21_lamtakong_underground_power/assets/bg_chunks/bg_01.mp4"
     ],
     "99996265cccc65ab": [
       "ep2_kok_river_arsenic_9x16/assets/ep2_v3/border_cargo_real.jpg"

@@ -1,0 +1,22 @@
+{
+  "file": "/home/antigravity/shc08032545/hyperframes-studio/ep21_lamtakong_underground_power/output/ep21_lamtakong_underground_power_v12_1_final.mp4",
+  "size_mb": 24.86,
+  "duration_s": 91.57,
+  "resolution": "1080x1920",
+  "fps": "30/1",
+  "attached_pic": true,
+  "audio_codec": "aac",
+  "audio_sr": "48000",
+  "decode_errors": 0,
+  "decode_error_lines": [],
+  "lufs_summary": [
+    "[Parsed_ebur128_0 @ 0x1a8627c0] t: 91.2       TARGET:-23 LUFS    M: -35.7 S: -14.9     I: -13.5 LUFS       LRA:   4.2 LU  FTPK: -32.1 -32.2 dBFS  TPK:  -0.9  -0.9 dBFS",
+    "[Parsed_ebur128_0 @ 0x1a8627c0] t: 91.3       TARGET:-23 LUFS    M: -37.2 S: -14.9     I: -13.5 LUFS       LRA:   4.2 LU  FTPK: -33.2 -34.1 dBFS  TPK:  -0.9  -0.9 dBFS",
+    "[Parsed_ebur128_0 @ 0x1a8627c0] t: 91.4       TARGET:-23 LUFS    M: -39.5 S: -15.2     I: -13.5 LUFS       LRA:   4.2 LU  FTPK: -34.8 -38.7 dBFS  TPK:  -0.9  -0.9 dBFS",
+    "[Parsed_ebur128_0 @ 0x1a8627c0] t: 91.5       TARGET:-23 LUFS    M: -42.3 S: -15.8     I: -13.5 LUFS       LRA:   4.2 LU  FTPK: -41.9 -42.6 dBFS  TPK:  -0.9  -0.9 dBFS",
+    "I:         -13.5 LUFS",
+    "Peak:       -0.9 dBFS"
+  ],
+  "qc_model": null,
+  "final_audio_qc": null
+}
