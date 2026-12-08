@@ -93,6 +93,14 @@ def qa_pre_render(project_dir: Path) -> dict[str, Any]:
             issues.append(
                 f"FORBIDDEN subtitle border on '{sel_name}' ('border: {m_bd.group(1).strip()}') — subtitles MUST have NO box/border!"
             )
+    if not re.search(r"-webkit-text-stroke\s*:", raw, re.I):
+        issues.append("Missing '-webkit-text-stroke' on box-free subtitles (MUST use heavy black stroke + drop shadow from v12_engine/episode_standard.py!).")
+    if not re.search(r"\.sub-tok\b", raw):
+        issues.append("Missing word-by-word kinetic subtitle class '.sub-tok' (MUST import unified subtitle DNA from v12_engine/episode_standard.py!).")
+
+    # 2a2. Zero Top HUD Bar Guard (source credits belong on .dossier/.polaroid/.src-credit, NOT floating top HUD pills!)
+    if re.search(r"id\s*=\s*[\"'](?:scene-credit-pill|top-hud|top-bar-hud)[\"']", raw, re.I):
+        issues.append("FORBIDDEN floating top HUD pill detected (#scene-credit-pill / #top-hud) — keep top safe zone clean; pin .src-credit directly on .polaroid/.dossier/map/SVG!")
 
     # 2b. Mandatory News Agency / Primary Source Attribution Guard
     has_dossier = bool(re.search(r'class="[^"]*\bdossier\b', raw))
