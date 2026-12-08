@@ -76,6 +76,24 @@ def qa_pre_render(project_dir: Path) -> dict[str, Any]:
         issues.append("FORBIDDEN dynamic JS subtitle jump detected (.style.bottom/top) — subtitle MUST stay locked at bottom: 355px on ALL frames!")
     karaoke_bottom = sub_bottom
 
+    # 2a. LOCKED Box-Free Borderless Subtitle Guard (NO background box, NO border, NO pill around subtitles!)
+    for m_blk in re.finditer(
+        r"([#.](?:sub-wrap|sub-box|sub-line|sub-text|karaoke-wrap|karaoke-line|karaoke-box))\s*\{([^}]*)\}",
+        raw,
+        re.S | re.I,
+    ):
+        sel_name, body = m_blk.group(1), m_blk.group(2)
+        m_bg = re.search(r"background(?:-color)?\s*:\s*([^;]+)", body, re.I)
+        if m_bg and not re.match(r"^(?:none|transparent)\b", m_bg.group(1).strip(), re.I):
+            issues.append(
+                f"FORBIDDEN subtitle background box on '{sel_name}' ('background: {m_bg.group(1).strip()}') — subtitles MUST be box-free floating text with heavy black stroke/shadow ONLY!"
+            )
+        m_bd = re.search(r"(?<![-\w])border(?:-(?:top|bottom|left|right|width))?\s*:\s*([^;]+)", body, re.I)
+        if m_bd and not re.match(r"^(?:none|0(?:px)?)\b", m_bd.group(1).strip(), re.I):
+            issues.append(
+                f"FORBIDDEN subtitle border on '{sel_name}' ('border: {m_bd.group(1).strip()}') — subtitles MUST have NO box/border!"
+            )
+
     # 2b. Mandatory News Agency / Primary Source Attribution Guard
     has_dossier = bool(re.search(r'class="[^"]*\bdossier\b', raw))
     has_src_credit = bool(re.search(r'(?:src-credit|dossier-src|ที่มา\s*:|แหล่งข่าว\s*:|อ้างอิง\s*:|ข้อมูล\s*:)', raw))
