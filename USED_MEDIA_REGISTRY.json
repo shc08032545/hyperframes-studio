@@ -1,8 +1,8 @@
 {
   "version": "2.0",
-  "total_indexed_files": 645,
-  "unique_sha256": 520,
-  "unique_phash": 516,
+  "total_indexed_files": 726,
+  "unique_sha256": 601,
+  "unique_phash": 578,
   "hashes": {
     "b8b077338d5b322e8d0dbaf5d7277a76d77036899d6eab867a8b6a45a6b04ad9": [
       "e_waste_china_thailand_9x16/assets/cutouts/battery_sticker.png",
@@ -1128,6 +1128,249 @@
     ],
     "bc9488b4ff166622fc2b1b7d7008e607a9982c92c74158e5b761fdc6adf7e516": [
       "ep19_cornfield_ewaste_20rai/assets/broll/broll_truck_01_wikimedia_excavator_loading_a_dump_t.mp4"
+    ],
+    "c5ab3e079316530b8a95484287bd1986394aa92242af6ee40bd117cbd03e42e4": [
+      "ep20_kraburi_river_arsenic/assets/ep20_bg_master.mp4"
+    ],
+    "25af1b7c29481ce0262cd57eb4ea926edf167ff164a39d28853f5ba6d3947637": [
+      "ep20_kraburi_river_arsenic/assets/map_v12/base_map.jpg"
+    ],
+    "ca4daa0f819a08d9916b7582a680891d5f386f76c0032f332473d3bbfc448877": [
+      "ep20_kraburi_river_arsenic/assets/map_v12/loupe_crop.jpg"
+    ],
+    "4d4e6d6e4cf189e112b284dbd5706c24541d272281350a06bce977066181fae6": [
+      "ep20_kraburi_river_arsenic/assets/parallax_3d/p3d_02.mp4"
+    ],
+    "6b64b8cb45dcbd7b36efbc96a4e3c577aec9f607150ad85f279f123aaeb80952": [
+      "ep20_kraburi_river_arsenic/assets/parallax_3d/p3d_01.mp4"
+    ],
+    "8397905c35060407dcd0e020483ab3978cd4de7824571c31c444820ac6e142d0": [
+      "ep20_kraburi_river_arsenic/assets/parallax_3d/p3d_04.mp4"
+    ],
+    "d526b97b633d6a4071fbef38bdb75c79bbbe485a27316e2f13bedc77962e174a": [
+      "ep20_kraburi_river_arsenic/assets/parallax_3d/p3d_07.mp4"
+    ],
+    "7bb09a18bb0d3159dbcdf12856370020f5d3bf8603ec062c18526b858a74caca": [
+      "ep20_kraburi_river_arsenic/assets/parallax_3d/p3d_05.mp4"
+    ],
+    "ddc21f04fbf74c5af1052f8c93354e915c7f98e8e550de79ea85129f46fb6bd8": [
+      "ep20_kraburi_river_arsenic/assets/parallax_3d/p3d_03.mp4"
+    ],
+    "2d19f1579022fffee70ec70bb9eb93fb092d16c43024bf9c93aeb7d14b077783": [
+      "ep20_kraburi_river_arsenic/assets/parallax_3d/p3d_06.mp4"
+    ],
+    "e959ded2869c88a2dc8b137ba3925f076e634df4321afe87bc0b63988d778aec": [
+      "ep20_kraburi_river_arsenic/assets/parallax_3d/p3d_08.mp4"
+    ],
+    "e517ad5530a267be153c9d52c5548182011eecce5c12f56c6dfc14ed85fe5bd9": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/ranong_river_03_Ranong_98_60435E_9_94922N_jpg.jpg"
+    ],
+    "60536dc8fdf532c65aeed355ad3df654fc92ec343f798a2ddc9963c06b1972b6": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/mine_tailings_01_Berkeley_Pit_Continental_Mine_Yankee_Doo.jpg"
+    ],
+    "7e7fff6d7dac174c4620adc4e7157ab4c78ec6963d04e19687bccb865a0ad13f": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/ranong_mangrove_03_Moo_Koh_Ranong_National_Park_jpg.jpg"
+    ],
+    "9e2fabd90ad8eef7075465347cf02568b1557f39a7d214f3005c5acfc227f2bf": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/ranong_river_02_Pak_Nam_Mueang_Ranong_District_Ranong_Thai.jpg"
+    ],
+    "f8e06c68f8cfd2ccf4b6c628fce8e28ceb6765881f65cdde7863b162f4e66783": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/ranong_river_01_Pak_Nam_Mueang_Ranong_District_Ranong_Thai.jpg"
+    ],
+    "78ebe87c890e465344acca0817feba71d16b51961c45d1fcd9afa68fddbdb8e6": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/myanmar_border_02_Kawthoung_Myanmar_Burma_-_panoramio_jpg.jpg"
+    ],
+    "88a48378e7d83d1986ecb01a705bbc1b62cbac97a7f4758938e3819f9fc57e9c": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/open_pit_mine_01_NSG_NR_285_Staatsbruch_Landkreis_Saalfeld-.jpg"
+    ],
+    "eeef613159b6d833b82f90294b1fd78bda895bc672205a89c91c1d15a0a49a4e": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/mangrove_forest_01_Samut_Prakan_mangroves_8210393947_jpg.jpg"
+    ],
+    "8ae11b5d1f8778fcbbbf421d19dcc24de17fbe74f8b1b6460f3570e354f3f8a8": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/muddy_river_01_DFC_2151_Overcast_day_along_a_calm_riversi.jpg"
+    ],
+    "1dfed2565ff168348b141d8b00b66b8ad2a897ea98dc0be53db80c4277cd3c1e": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/thai_parliament_02_Sappaya-Sapasathan_08_jpg.jpg"
+    ],
+    "4e216da154bcdb04e163be1616446912c68e014f43cec5a8151a177edb2c0bae": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/myanmar_border_01_Kawthaung_15_jpg.jpg"
+    ],
+    "d690811eafbd9de5fd812f9f0ba37504030ecf460e1c6f2d7dd4fb030a62421c": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/ranong_town_02_Khao_Niwet_Mueang_Ranong_District_Ranong.jpg"
+    ],
+    "393f2e245652dbe1eeab8a03333bd902f213eaba64c34e898dd457ff66dbdf58": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/thai_fishing_boat_01_Koh_Tarutao_Thailand_Andaman_Sea_jpg.jpg"
+    ],
+    "ba5680a19e7f79f488e25c07d1025432f971feeba0786f77de28c54aa1d223ee": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/thai_parliament_01_Sappaya-Sapasathan_2019-07-25_jpg.jpg"
+    ],
+    "59925279c890333b6bb3451b23db8d2f329e4a11888eb541a820e204ecd3d391": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/village_water_01_Bang_Kachao_Landsat_jpg.jpg"
+    ],
+    "6fd9d3dd21d9395127df73d5b4e4eb42bf8de191e71ec934ca23669b1efe7b21": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/open_pit_mine_02_Indian_Rare_Earths_Limited_at_Kovilthottam.jpg"
+    ],
+    "4387e088a8fa25b45fc618949151087e1a85a52886d386660292c9d3be964ba4": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/ranong_town_01_Khao_Niwet_Mueang_Ranong_District_Ranong.jpg"
+    ],
+    "b036993b11504eb3255e49c4009488d65d73456e716ab29d1abb6966e801ca77": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/thai_fishing_boat_02_Khao_Lak_Andaman_Sea_Thailand_jpg.jpg"
+    ],
+    "63b9756344008ed4c5ab2d796f6f24b21fefb306541991f40c7a83d33de16722": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/chemistry_arsenic_01_EPA_GULF_BREEZE_LABORATORY_CHEMISTRY_LAB.jpg"
+    ],
+    "4dda9a9b86f1a2e12f2a3e37b81eff940f347ad61be2bbb3f02d55d033d19469": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/chemistry_arsenic_02_Anton_H_R_Noreen_testing_sample_at_Dearb.jpg"
+    ],
+    "f15ee2fb1737fb5ecb1272ca04df75f2f26393796b46d37d9579c96603eec7ec": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/mine_tailings_02_Waste_rock_slurry_pipelines_Yankee_Doodl.jpg"
+    ],
+    "c26c0f8981c6c721801b549dd60f580ead49b7c7f0a86b6a6ceafd7199e19881": [
+      "ep20_kraburi_river_arsenic/assets/depth_mask/river_hero_bg.jpg"
+    ],
+    "87d0ccf6ad748ffb5158063de05574cc43907d59db62e469cce65f0ceb3c45fa": [
+      "ep20_kraburi_river_arsenic/assets/depth_mask/river_cliff_fg_matte.png"
+    ],
+    "fd7335ecba30cb8b44b74a387cff27ba00ddbe471145cb69b98604a41998b279": [
+      "ep20_kraburi_river_arsenic/assets/bg_8chunks/bg_08.mp4"
+    ],
+    "efc067e1c962018da72b1bcf6be5a1ecd74244adc4f2f71da45b2f3125d398ab": [
+      "ep20_kraburi_river_arsenic/assets/bg_8chunks/bg_06.mp4"
+    ],
+    "e2c02d64b4608c817ca8e1fe1de048a39f6868f674e1593a17196a82d6579e85": [
+      "ep20_kraburi_river_arsenic/assets/bg_8chunks/bg_07.mp4"
+    ],
+    "8cab822c98d53247ada78cdadb40d58cc0adac8158b729e4e3ce906a15f03a40": [
+      "ep20_kraburi_river_arsenic/assets/bg_8chunks/bg_02.mp4"
+    ],
+    "81ae191dd7141c24608f0599d447285747173b5b1eb9164510890e39a12cb8cb": [
+      "ep20_kraburi_river_arsenic/assets/bg_8chunks/bg_03.mp4"
+    ],
+    "a157edb3b62f2ef53a74a8764f253b71393cad1acaaef4c36b32ac37c6257faa": [
+      "ep20_kraburi_river_arsenic/assets/bg_8chunks/bg_04.mp4"
+    ],
+    "f7771245440edd3edf0c3c5129ba95a5a7cc68cf46df07e6baa1258963982988": [
+      "ep20_kraburi_river_arsenic/assets/bg_8chunks/bg_05.mp4"
+    ],
+    "5a97eda1fcd854240a3405c5208398cc339cfa45367187912db82c825ebe326f": [
+      "ep20_kraburi_river_arsenic/assets/bg_8chunks/bg_01.mp4"
+    ],
+    "e5b445d96a902ea8c37225d3d2ba6d13d28897f34d3dbbdbed68315736ca0d89": [
+      "ep20_kraburi_river_arsenic/assets/broll_v12/muddy_flood_01_wikimedia.mp4"
+    ],
+    "5692d4b59734a1802542e883d13785bfed04a741009ed2d628e8aaf5d3184a8c": [
+      "ep20_kraburi_river_arsenic/assets/broll_v12/muddy_river_01_wikimedia_the_sun_rises_over_the_ind.preview.jpg"
+    ],
+    "aa144e4266325540f95f1807987c85d43277ee9b575b87ff8e221c59b9e357f7": [
+      "ep20_kraburi_river_arsenic/assets/broll_v12/open_pit_mine_01_wikimedia.preview.jpg"
+    ],
+    "7724109d24226b2c06e7930dab0300690a1624be173e4cdc99b4b5120ecf6d08": [
+      "ep20_kraburi_river_arsenic/assets/broll_v12/open_pit_mine_01_wikimedia.mp4"
+    ],
+    "862bac250374aca42b91eed3988d9bd2f2501b5aa91658a25ac592022d47f451": [
+      "ep20_kraburi_river_arsenic/assets/broll_v12/river_boat_01_wikimedia.preview.jpg"
+    ],
+    "a87c3c6222c81f0c221fe9bcb49d0ae055618a57aa82a4038a86dc437b8b8c65": [
+      "ep20_kraburi_river_arsenic/assets/broll_v12/muddy_flood_01_wikimedia.preview.jpg"
+    ],
+    "3c690275bba6e6a42fdf6a4c6a2e5fd8c6b72aa734bdf390912668245f1b7f79": [
+      "ep20_kraburi_river_arsenic/assets/broll_v12/muddy_river_01_wikimedia_the_sun_rises_over_the_ind.mp4"
+    ],
+    "813e7d2ef84e2b43a73b5ce750d20e2dcaa99e0645552c252a7e7bb584928cac": [
+      "ep20_kraburi_river_arsenic/assets/broll_v12/river_boat_01_wikimedia.mp4"
+    ],
+    "13d6fb43a9f7b3e2ae7a4fa5c51e81e13300c329a1817e154cc6627e3e30bac6": [
+      "ep20_kraburi_river_arsenic/assets/stills/still_05.jpg"
+    ],
+    "0c1e321b96bd3f784d3a308e5733e18fbd18843c90f2255f6d33f89a2722ac1a": [
+      "ep20_kraburi_river_arsenic/assets/stills/still_01.jpg"
+    ],
+    "0f1f11dd63e50445a8280453255edb5804e078cc3e708697bfed9690e3c9db68": [
+      "ep20_kraburi_river_arsenic/assets/stills/still_04.jpg"
+    ],
+    "299d5327c797e64e1bc75dc1bf585d4166de13172911e964914f04751de490d4": [
+      "ep20_kraburi_river_arsenic/assets/stills/still_08.jpg"
+    ],
+    "a7c87bbb06c9a6c165a403c4dcf1f9cde08884d50c6d335d5d6d2ee56e4890d2": [
+      "ep20_kraburi_river_arsenic/assets/stills/still_06.jpg"
+    ],
+    "dd59ad84295c2208244b2c898201168627ae3d3c5a9fe3274822fcdcf9303082": [
+      "ep20_kraburi_river_arsenic/assets/stills/still_02.jpg"
+    ],
+    "d9128a6d546d0290f38a22696342e00bf5ee260f45f1d8990344aca176203a42": [
+      "ep20_kraburi_river_arsenic/assets/stills/still_07.jpg"
+    ],
+    "829c90ad16c5c9efc5d9e08faf571d752734e2aff0687e49885abdb10cdad905": [
+      "ep20_kraburi_river_arsenic/assets/stills/still_03.jpg"
+    ],
+    "b575e65414a6fb55fa28f31c8bf4aa275747ab01dec58be3a735db5a2c08c474": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_10.mp4"
+    ],
+    "1dd748d23cacc4eafd3d47042cb4bca10ad1dc8b657acabb7f6a5c8af074c83a": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_06.mp4"
+    ],
+    "9d53cdcb4e52efa78a40f2ce36f20c857e3a6f246f2031a04378c8e0cfb0ba65": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_00.mp4"
+    ],
+    "4f49917d192404119df6cb433258e1a9d09e9251809c770513ade6c4763f78cc": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_07.mp4"
+    ],
+    "13ca6cbeea976c41cde0c5987cba24f701b5b0c68cac0c82b436e750b3ec64b3": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_11.mp4"
+    ],
+    "9e85ae0ee6d81208c2b7a2ae142e26a31cace8f868c1b74273f10a1c51f92880": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_08.mp4"
+    ],
+    "7d9d2683d6ecb80d1dc129dcc4f48daccbb2089d9105cf641b5e21b731d3e85d": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_18.mp4"
+    ],
+    "dc7235e38a5ecad8ffede7bb8c1e4ac71d67e8c52ecade931243488479ed2b95": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_05.mp4"
+    ],
+    "88590066a20b93f98592c8f298221ec115573bb533275a4eb7a48251e0c0a5f0": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_01.mp4"
+    ],
+    "68981f32503c8b6190ad601e69804a48b1e2fe74c6a671a876d58987b6cc3b05": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_12.mp4"
+    ],
+    "ee4528bab96a246ab18d5ba91fa960424cce5800e5f22590c3aadb9c0040ca4f": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_17.mp4"
+    ],
+    "da3e011fdb1b6606cc2df4592e9236d7898c7948c3b116abdf16f1690766db98": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_15.mp4"
+    ],
+    "0507e3c4509d80bbdd345a03cc7c7e669e51d35da7c4866a402fd1239f02f3d7": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_14.mp4"
+    ],
+    "66c49789addacfe877bcfaacfca82976990b3be43fe999699ebc12ece2045631": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_02.mp4"
+    ],
+    "fb349e3fa5888c5554f18a165b69b809b776e1b050bcc5825ad583059920a640": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_03.mp4"
+    ],
+    "9c328f0c780e8310795b0e9cf0d56a00b32ad174fe4f7bf9c2566ffd07da4317": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_13.mp4"
+    ],
+    "008bcbe9de329a509bb4a74d4bb23d1fa04297c16aff6dc59a02b6f141a9c3a5": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_09.mp4"
+    ],
+    "c668f2c593b71dc62d6acaedfc7d1ba7a0f7f7a51df24bb9854156b2dc50c9f3": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_16.mp4"
+    ],
+    "139d46dca7770ccbd551879624becb202055ae1fba61908b6c6b2108ff0316c9": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_04.mp4"
+    ],
+    "4d348026f17a0a7d1d635b7255d8c03d9dea23e89c6e519a6128491c0f9ee47c": [
+      "ep20_kraburi_river_arsenic/assets/bg_chunks/bg_c2.mp4"
+    ],
+    "2edf22e67727ff027f9520fa7cc5396fa177756ca011d0773dc0e024c0b9206b": [
+      "ep20_kraburi_river_arsenic/assets/bg_chunks/bg_c4.mp4"
+    ],
+    "0a7ec2dc30e1b5e2e2ca46a514ecbb28c6c347611a696d0f5bc63f8f1e546f28": [
+      "ep20_kraburi_river_arsenic/assets/bg_chunks/bg_c1.mp4"
+    ],
+    "f05ef7411e87e6d299016fe6a0f706f54aa0b4285905ce6d11191169e60e942b": [
+      "ep20_kraburi_river_arsenic/assets/bg_chunks/bg_c3.mp4"
     ],
     "1ebcbc51b08e94946af2805db29187dcbdbfcd6f0a68c859119aca44c3901d9b": [
       "ep2_kok_river_arsenic_9x16/assets/ep2_v3/border_cargo_real.jpg"
@@ -2807,6 +3050,211 @@
     ],
     "e2b75cc3216cf4b0": [
       "ep19_cornfield_ewaste_20rai/assets/broll/broll_truck_01_wikimedia_excavator_loading_a_dump_t.mp4"
+    ],
+    "8ff56e0b153181d3": [
+      "ep20_kraburi_river_arsenic/assets/ep20_bg_master.mp4"
+    ],
+    "835696b56dc9b1a1": [
+      "ep20_kraburi_river_arsenic/assets/map_v12/base_map.jpg"
+    ],
+    "dc9e31318e8f71e0": [
+      "ep20_kraburi_river_arsenic/assets/map_v12/loupe_crop.jpg"
+    ],
+    "9984acea94f5e64a": [
+      "ep20_kraburi_river_arsenic/assets/parallax_3d/p3d_02.mp4",
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_02.mp4",
+      "ep20_kraburi_river_arsenic/assets/bg_chunks/bg_c1.mp4"
+    ],
+    "9b99e4a694d8c9b1": [
+      "ep20_kraburi_river_arsenic/assets/parallax_3d/p3d_01.mp4",
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_00.mp4",
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_07.mp4",
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_18.mp4",
+      "ep20_kraburi_river_arsenic/assets/bg_chunks/bg_c2.mp4"
+    ],
+    "80a6b8b9c69d3c5e": [
+      "ep20_kraburi_river_arsenic/assets/parallax_3d/p3d_04.mp4",
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_06.mp4"
+    ],
+    "e5437aad1e1cce28": [
+      "ep20_kraburi_river_arsenic/assets/parallax_3d/p3d_07.mp4"
+    ],
+    "8ef46e4b1539a1d1": [
+      "ep20_kraburi_river_arsenic/assets/parallax_3d/p3d_05.mp4",
+      "ep20_kraburi_river_arsenic/assets/bg_8chunks/bg_02.mp4",
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_09.mp4"
+    ],
+    "c3ccc1c16d32cd2f": [
+      "ep20_kraburi_river_arsenic/assets/parallax_3d/p3d_03.mp4"
+    ],
+    "968337a71a71d81d": [
+      "ep20_kraburi_river_arsenic/assets/parallax_3d/p3d_06.mp4",
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_12.mp4"
+    ],
+    "d99919f1e50f18b1": [
+      "ep20_kraburi_river_arsenic/assets/parallax_3d/p3d_08.mp4",
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_08.mp4",
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_17.mp4"
+    ],
+    "9e06cc007903cfff": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/ranong_river_03_Ranong_98_60435E_9_94922N_jpg.jpg"
+    ],
+    "8b25344bf59f01dc": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/mine_tailings_01_Berkeley_Pit_Continental_Mine_Yankee_Doo.jpg"
+    ],
+    "a4ca81fb25be099b": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/ranong_mangrove_03_Moo_Koh_Ranong_National_Park_jpg.jpg"
+    ],
+    "cfc811072393df74": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/ranong_river_02_Pak_Nam_Mueang_Ranong_District_Ranong_Thai.jpg"
+    ],
+    "9c9ca120615dcf6f": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/ranong_river_01_Pak_Nam_Mueang_Ranong_District_Ranong_Thai.jpg"
+    ],
+    "8180c3b9babc376d": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/myanmar_border_02_Kawthoung_Myanmar_Burma_-_panoramio_jpg.jpg"
+    ],
+    "cf92819d2f69344b": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/open_pit_mine_01_NSG_NR_285_Staatsbruch_Landkreis_Saalfeld-.jpg"
+    ],
+    "9ec16368609f9ee1": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/mangrove_forest_01_Samut_Prakan_mangroves_8210393947_jpg.jpg"
+    ],
+    "d3f2aca51a51e856": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/muddy_river_01_DFC_2151_Overcast_day_along_a_calm_riversi.jpg"
+    ],
+    "abd40973a51eec91": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/thai_parliament_02_Sappaya-Sapasathan_08_jpg.jpg"
+    ],
+    "d386f4a0ab6b6872": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/myanmar_border_01_Kawthaung_15_jpg.jpg"
+    ],
+    "969e964e971cc487": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/ranong_town_02_Khao_Niwet_Mueang_Ranong_District_Ranong.jpg"
+    ],
+    "d8c660b8e76499c7": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/thai_fishing_boat_01_Koh_Tarutao_Thailand_Andaman_Sea_jpg.jpg"
+    ],
+    "b381844cbcb30bfe": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/thai_parliament_01_Sappaya-Sapasathan_2019-07-25_jpg.jpg"
+    ],
+    "a3e0db1accc8cf19": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/village_water_01_Bang_Kachao_Landsat_jpg.jpg"
+    ],
+    "828e556a07f17e17": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/open_pit_mine_02_Indian_Rare_Earths_Limited_at_Kovilthottam.jpg"
+    ],
+    "97346a4a3db3a664": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/ranong_town_01_Khao_Niwet_Mueang_Ranong_District_Ranong.jpg"
+    ],
+    "cccc0c26b3e6e6c6": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/thai_fishing_boat_02_Khao_Lak_Andaman_Sea_Thailand_jpg.jpg"
+    ],
+    "c50d29c27dc356f4": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/chemistry_arsenic_01_EPA_GULF_BREEZE_LABORATORY_CHEMISTRY_LAB.jpg"
+    ],
+    "ff5a68658db0834a": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/chemistry_arsenic_02_Anton_H_R_Noreen_testing_sample_at_Dearb.jpg"
+    ],
+    "ee909f4827332b2d": [
+      "ep20_kraburi_river_arsenic/assets/real_photos/mine_tailings_02_Waste_rock_slurry_pipelines_Yankee_Doodl.jpg"
+    ],
+    "9999e6a692d869b1": [
+      "ep20_kraburi_river_arsenic/assets/depth_mask/river_hero_bg.jpg",
+      "ep20_kraburi_river_arsenic/assets/stills/still_01.jpg"
+    ],
+    "9649f6926df28954": [
+      "ep20_kraburi_river_arsenic/assets/depth_mask/river_cliff_fg_matte.png"
+    ],
+    "d99919f1e54e18b1": [
+      "ep20_kraburi_river_arsenic/assets/bg_8chunks/bg_08.mp4"
+    ],
+    "948337a71a75d81d": [
+      "ep20_kraburi_river_arsenic/assets/bg_8chunks/bg_06.mp4"
+    ],
+    "e5437abd1e1cce20": [
+      "ep20_kraburi_river_arsenic/assets/bg_8chunks/bg_07.mp4",
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_15.mp4"
+    ],
+    "81a6b8b9c6997c5a": [
+      "ep20_kraburi_river_arsenic/assets/bg_8chunks/bg_03.mp4",
+      "ep20_kraburi_river_arsenic/assets/bg_8chunks/bg_05.mp4"
+    ],
+    "d99919d1e50f18f1": [
+      "ep20_kraburi_river_arsenic/assets/bg_8chunks/bg_04.mp4"
+    ],
+    "80f63fa88081dfcf": [
+      "ep20_kraburi_river_arsenic/assets/bg_8chunks/bg_01.mp4"
+    ],
+    "e9a4249adad2d4ba": [
+      "ep20_kraburi_river_arsenic/assets/broll_v12/muddy_flood_01_wikimedia.mp4",
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_01.mp4"
+    ],
+    "b887766e091ce731": [
+      "ep20_kraburi_river_arsenic/assets/broll_v12/muddy_river_01_wikimedia_the_sun_rises_over_the_ind.preview.jpg",
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_16.mp4"
+    ],
+    "caaa85e639486ed3": [
+      "ep20_kraburi_river_arsenic/assets/broll_v12/open_pit_mine_01_wikimedia.preview.jpg"
+    ],
+    "caaaa5643a496ed3": [
+      "ep20_kraburi_river_arsenic/assets/broll_v12/open_pit_mine_01_wikimedia.mp4"
+    ],
+    "bc8683eb3cb88387": [
+      "ep20_kraburi_river_arsenic/assets/broll_v12/river_boat_01_wikimedia.preview.jpg",
+      "ep20_kraburi_river_arsenic/assets/broll_v12/river_boat_01_wikimedia.mp4"
+    ],
+    "e9a4248adad2daba": [
+      "ep20_kraburi_river_arsenic/assets/broll_v12/muddy_flood_01_wikimedia.preview.jpg"
+    ],
+    "b887367e091ce731": [
+      "ep20_kraburi_river_arsenic/assets/broll_v12/muddy_river_01_wikimedia_the_sun_rises_over_the_ind.mp4"
+    ],
+    "bff4680b153541d3": [
+      "ep20_kraburi_river_arsenic/assets/stills/still_05.jpg"
+    ],
+    "81a6b8b9ced87c58": [
+      "ep20_kraburi_river_arsenic/assets/stills/still_04.jpg"
+    ],
+    "d99919d1e50d18f3": [
+      "ep20_kraburi_river_arsenic/assets/stills/still_08.jpg"
+    ],
+    "96833fb61a71c90d": [
+      "ep20_kraburi_river_arsenic/assets/stills/still_06.jpg"
+    ],
+    "99c684eb94f3664a": [
+      "ep20_kraburi_river_arsenic/assets/stills/still_02.jpg"
+    ],
+    "e56b7a9d1e18cc21": [
+      "ep20_kraburi_river_arsenic/assets/stills/still_07.jpg"
+    ],
+    "c3c8c9c1cd71c9e9": [
+      "ep20_kraburi_river_arsenic/assets/stills/still_03.jpg"
+    ],
+    "81a6b8b9c6993c5e": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_10.mp4",
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_14.mp4"
+    ],
+    "caaaa1ed344b6bc4": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_11.mp4"
+    ],
+    "c3ccc1c14d32cd6f": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_05.mp4"
+    ],
+    "8ff46e4b153981d1": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_03.mp4"
+    ],
+    "c3ccc1c16d32cd6b": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_13.mp4"
+    ],
+    "b88586fa3db0968e": [
+      "ep20_kraburi_river_arsenic/assets/_bg_tmp/seg_04.mp4"
+    ],
+    "bc8376660958e735": [
+      "ep20_kraburi_river_arsenic/assets/bg_chunks/bg_c4.mp4"
+    ],
+    "cbda966d1c4e2bc0": [
+      "ep20_kraburi_river_arsenic/assets/bg_chunks/bg_c3.mp4"
     ],
     "99996265cccc65ab": [
       "ep2_kok_river_arsenic_9x16/assets/ep2_v3/border_cargo_real.jpg"
