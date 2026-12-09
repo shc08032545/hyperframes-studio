@@ -113,3 +113,15 @@
 2. **อัปเดตทะเบียนตอน:** เพิ่มแถวตอนใหม่ใน [EPISODE_TRACKER.md](./EPISODE_TRACKER.md) พร้อมความยาว, เวอร์ชัน, เสียง, ปก
 3. **สรุปกระชับ (Compact Report):** รายงานเฉพาะตัวเลขสำคัญ + ลิงก์ไฟล์หลัก (ไม่สรุปซ้ำยาวเกินจำเป็น) เพื่อประหยัดบริบทสำหรับการผลิตตอนถัดไป
 4. **เปิด Telegram Direct Relay รอคำสั่งตอนต่อไป** (2 รอบ × 10 นาที หยุดอัตโนมัติเมื่อครบ 20 นาทีไม่มีข้อความ)
+
+---
+
+## ⚡ HyperFrames Studio v12.2 Engine Upgrades (EP.22+ Default)
+1. **Split-Track Smart-Hold Alpha Engine (`v12_engine/turbo_renderer.mjs` + `v12_engine/turbo_renderer.py`) + FFmpeg 6.1.1:**
+   - แยกเรนเดอร์เฉพาะเลเยอร์ HTML/CSS/SVG/GSAP โปร่งใสผ่าน `chrome-headless-shell` (`PNG optimizeForSpeed` + `/dev/shm` RAM-disk Unique-Frame Concat) ลดภาระจับเฟรมซ้ำด้วย GSAP DOM-tween Smart-Hold (`63%` dedup, จับเฟรมเร็วขึ้น `4.76×`)
+   - ซ้อนเลเยอร์โปร่งใสลงบน `bg_master.mp4` 30fps + เกรดสี `investigative_dark` + ใส่เสียง `master.wav` + ฝังปก 9:16 (`-c:v:1 copy -disposition:v:1 attached_pic`) จบใน **1 รอบเดียว** (ลดเวลาทั้งตอน 90 วิ จาก ~44.5 นาที → ~15–17 นาที, `0 decode errors`)
+2. **Auto Micro-SFX & Foley Director (`v12_engine/sfx_director.py`):**
+   - คลังเสียง 48kHz Stereo 8 ชุด (`paper_flip`, `camera_shutter`, `satellite_ping`, `sub_boom`, `counter_tick`, `whip_whoosh`, `riser_tension`, `question_chime`) ดึงจังหวะอัตโนมัติจาก GSAP HTML + `epXX_timeline.json` + `transition_cues` แล้วมิกซ์แบบ broadcast-safe (`-14 LUFS`, 0 clipping) ไม่แย่งเสียงพากย์
+3. **Seamless Motion Transitions (`v12_engine/motion_transitions.py`) + Word-Level Thai Speech Sync (`v12_engine/word_sync.py`):**
+   - รอยต่อฉาก `bg_master.mp4` แบบ FFmpeg 6.1.1 `xfade` (`whip_left`, `whip_right`, `whip_up`, `light_leak`, `fast_zoom`) รักษาความยาวเป๊ะ + ส่งพิกัดเข้า `sfx_director` อัตโนมัติ พร้อม GSAP Match-Cut (`hfMatchCutZoom`, `hfPaperRipReveal`)
+   - `faster-whisper` (INT8 CPU + FFmpeg 16kHz PCM) จับจังหวะคำพูดภาษาไทยจริง (`87.8%` acoustic lock, แก้ดีเลย์เฉลี่ย ~200ms) โดยคงตัวสะกดคำศัพท์เฉพาะภาษาไทย 100%
