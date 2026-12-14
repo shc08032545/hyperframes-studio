@@ -186,11 +186,14 @@ def align_subtitle_cards(
     matched_cards = 0
     vad_snapped_cards = 0
     cursor = 0
+    running_offset = 0.0
     total_asr = len(asr_chars)
 
     for idx, card in enumerate(subtitle_cards):
         orig_s = float(card["start"])
         orig_e = float(card["end"])
+        est_s = max(0.0, orig_s + running_offset)
+        est_e = max(est_s + 0.30, orig_e + running_offset)
         raw_tokens = list(card.get("tokens") or str(card.get("text", "")).split())
         is_dict_tokens = bool(raw_tokens and isinstance(raw_tokens[0], dict))
         tok_texts: list[str] = [
@@ -199,12 +202,12 @@ def align_subtitle_cards(
         ]
         card_norm = _norm_thai("".join(tok_texts))
 
-        # Narrow search window in ASR character array around orig_s..orig_e (+/- 1.6s)
+        # Adaptive search window centered around offset-corrected estimate (-2.0s..+3.0s)
         lo = cursor
-        while lo < total_asr and asr_chars[lo][2] < max(0.0, orig_s - 1.2):
+        while lo < total_asr and asr_chars[lo][2] < max(0.0, est_s - 2.0):
             lo += 1
         hi = lo
-        while hi < total_asr and asr_chars[hi][1] <= orig_e + 1.5:
+        while hi < total_asr and asr_chars[hi][1] <= est_e + 3.0:
             hi += 1
 
         match = _align_substring_to_whisper(card_norm, asr_str, asr_chars, lo, hi)
@@ -212,16 +215,19 @@ def align_subtitle_cards(
             a_i, a_j, score = match
             new_s = asr_chars[min(a_i, total_asr - 1)][1]
             new_e = asr_chars[min(max(a_i, a_j - 1), total_asr - 1)][2]
-            if abs(new_s - orig_s) > max_shift_s:
-                new_s = orig_s + (max_shift_s if new_s > orig_s else -max_shift_s)
-            if abs(new_e - orig_e) > max_shift_s:
-                new_e = orig_e + (max_shift_s if new_e > orig_e else -max_shift_s)
+            eff_max_shift = 3.5 if score >= 0.45 else max(max_shift_s, 1.2)
+            if abs(new_s - est_s) > eff_max_shift:
+                new_s = est_s + (eff_max_shift if new_s > est_s else -eff_max_shift)
+            if abs(new_e - est_e) > eff_max_shift:
+                new_e = est_e + (eff_max_shift if new_e > est_e else -eff_max_shift)
             new_e = max(new_s + 0.35, new_e)
             cursor = max(cursor, a_i)
+            if score >= 0.45:
+                running_offset = 0.65 * (new_s - orig_s) + 0.35 * running_offset
             matched_cards += 1
             shifts_ms.append(abs(new_s - orig_s) * 1000.0)
         else:
-            new_s, new_e, score = _snap_to_nearest_vad_span(orig_s, orig_e, spans, max_snap=0.35)
+            new_s, new_e, score = _snap_to_nearest_vad_span(est_s, est_e, spans, max_snap=0.45)
             if score > 0:
                 vad_snapped_cards += 1
                 shifts_ms.append(abs(new_s - orig_s) * 1000.0)

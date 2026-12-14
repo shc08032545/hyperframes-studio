@@ -337,7 +337,8 @@ def build_kinetic_subtitle_cues(
 ) -> list[dict[str, Any]]:
     """
     Convert balanced Thai subtitles into word-by-word kinetic token cues
-    (zero orphan chunks <= 5 chars, proportional word timings inside each cue).
+    (zero orphan chunks <= 5 chars; preserves exact acoustic token timings when provided,
+    otherwise computes proportional word timings inside each cue).
     """
     cues: list[dict[str, Any]] = []
     for item in subtitles:
@@ -347,6 +348,27 @@ def build_kinetic_subtitle_cues(
         start = round(float(item["start"]), 3)
         end = round(float(item["end"]), 3)
         dur = max(0.15, end - start)
+
+        raw_tokens = item.get("tokens")
+        if (
+            isinstance(raw_tokens, list)
+            and raw_tokens
+            and all(isinstance(tk, dict) and "w" in tk and "s" in tk and "e" in tk for tk in raw_tokens)
+        ):
+            tokens = [
+                {
+                    "w": str(tk["w"]),
+                    "s": round(float(tk["s"]), 3),
+                    "e": round(float(tk["e"]), 3),
+                    "a": bool(tk["a"]) if "a" in tk else any(k in str(tk["w"]) for k in accent_keywords),
+                }
+                for tk in raw_tokens
+                if str(tk.get("w") or "").strip()
+            ]
+            if tokens:
+                cues.append({"start": start, "end": end, "text": txt, "tokens": tokens})
+                continue
+
         words = [w for w in txt.split() if w]
         if not words:
             words = [txt]
@@ -368,7 +390,7 @@ def build_kinetic_subtitle_cues(
 
 
 def build_kinetic_subtitle_js(cues: list[dict[str, Any]]) -> str:
-    """Return deterministic word-by-word floating subtitle JS (ZERO box, ZERO position jump!)."""
+    """Return deterministic word-by-word floating subtitle JS (ZERO box, ZERO position jump, instant card handoff!)."""
     cues_json = json.dumps(cues, ensure_ascii=False)
     return f"""
 const SUBS = {cues_json};
@@ -377,7 +399,9 @@ function renderStandardSubtitles(t) {{
   if (!subLineEl) return;
   let active = null;
   for (let i = 0; i < SUBS.length; i++) {{
-    if (t >= SUBS[i].start - 0.03 && t <= SUBS[i].end + 0.12) {{
+    const nextStart = (i + 1 < SUBS.length) ? SUBS[i + 1].start : 999999;
+    const effEnd = Math.min(SUBS[i].end + 0.08, nextStart - 0.015);
+    if (t >= SUBS[i].start - 0.02 && t <= effEnd) {{
       active = SUBS[i];
       break;
     }}
