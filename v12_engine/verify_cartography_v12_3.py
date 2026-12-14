@@ -98,12 +98,6 @@ def build_three_cases() -> list[dict[str, Any]]:
                 ],
             }
         ],
-        loupe_target={
-            "lat": 14.812,
-            "lon": 101.564,
-            "label": "อ่างบนเขายายเที่ยง",
-            "sublabel": "อ.สีคิ้ว จ.นครราชสีมา",
-        },
         title_badge="โรงไฟฟ้าใต้ดินลำตะคอง (นครราชสีมา → สระบุรี)",
         subtitle_badge="สูบน้ำขึ้นเขาเวลากลางคืน ปล่อยปั่นไฟในโถงลึก 350 เมตร",
         source_credit="แผนที่ดาวเทียมและขอบเขตจังหวัดไทย • กฟผ.",
@@ -163,12 +157,6 @@ def build_three_cases() -> list[dict[str, Any]]:
                 "coords": [(13.951, 101.718), (13.918, 101.575), (13.748, 101.355), (13.690, 101.077), (13.595, 100.840), (13.538, 100.648)],
             },
         ],
-        loupe_target={
-            "lat": 13.951,
-            "lon": 101.718,
-            "label": "จุดฝังกลบ 20 ไร่ ปราจีนบุรี",
-            "sublabel": "ต.ลาดตะเคียน อ.กบินทร์บุรี",
-        },
         title_badge="แกะรอยขยะอิเล็กทรอนิกส์ ปราจีนบุรี → สระบุรี · บางปู",
         subtitle_badge="เชื่อม 2 เส้นทางขนส่งข้ามภาคตะวันออกและภาคกลาง",
     )
@@ -210,12 +198,6 @@ def build_three_cases() -> list[dict[str, Any]]:
                 "coords": [(13.845, 100.577), (14.000, 100.785), (14.122, 101.005)],
             }
         ],
-        loupe_target={
-            "lat": 13.845,
-            "lon": 100.577,
-            "label": "เตาปฏิกรณ์กลางกรุงเทพฯ",
-            "sublabel": "ริมถนนวิภาวดีฯ เขตจตุจักร",
-        },
         title_badge="เตาปฏิกรณ์นิวเคลียร์วิจัยกลางกรุงเทพฯ นานกว่า 64 ปี",
         subtitle_badge="จากพื้นที่บางเขน (2 เมกะวัตต์) เทียบแผนขยายสู่องครักษ์ (20 เมกะวัตต์)",
         source_credit="สำนักงานปรมาณูเพื่อสันติ • แผนที่ประเทศไทย",
@@ -394,6 +376,8 @@ def main() -> None:
         assert qa["english_tokens"] == [], f"English tokens leaked: {qa['english_tokens']}"
         assert qa["pin_overlaps"] == 0, f"Pin overlaps detected: {qa['pin_overlaps']}"
         assert qa["loupe_overlaps"] == 0, f"Loupe overlaps detected: {qa['loupe_overlaps']}"
+        assert not c["pack"]["loupe"].get("enabled", True), f"Loupe should be disabled by default: {c['pack']['loupe']}"
+        assert "ขยายดาวเทียม" not in c["pack"]["html_fragment"], "Loupe text leaked into HTML!"
         assert qa["edge_clips"] == 0, f"Edge clips detected: {qa['edge_clips']}"
         assert qa["max_element_y"] <= 1395.0, f"Max element Y exceeded 1395: {qa['max_element_y']}"
 

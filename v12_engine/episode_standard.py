@@ -41,6 +41,7 @@ STANDARD_RENDER_CONFIG: dict[str, Any] = {
     "cartography_default_style": "editorial_clarity",
     "cartography_mini_locator": True,
     "cartography_numbered_steps": True,
+    "cartography_show_loupe": False,
     "chunk_duration_sec": 11.75,
     "workers": 1,
     "quality": "draft",

@@ -8,7 +8,7 @@
 
 1. **🗺️ True Cartography 77 จังหวัดไทย v12.3 Clarity-First (`v12_engine/cartography_pro.py` + `v12_engine/data/thailand_provinces.geojson`):**
    - พื้นหลังแผนที่สะอาดระดับสตูดิโอ (`style="editorial_clarity"` น้ำทะเลน้ำเงินเข้ม/แผ่นดินเทาหินชนวน + ถนนจาง 19% + ป้ายต่างชาติ 0%) ซ้อน **แผนที่ย่อยประเทศไทย 77 จังหวัด (Mini-Locator)** + ระยะห่าง กทม. + Spotlight Scrim เน้นจังหวัดหลัก
-   - หมุดลำดับเลขเรื่องเล่า **`1 → 2 → 3`** ฟอนต์ `Prompt` 23px/17px + ตัวแก้การซ้อนทับอัตโนมัติ + เส้นทางแม่น้ำ/ถนน + ลูกศรนำทาง + กล้องแพนมุมนุ่มนวล (`gentle_editorial`) + แว่นขยายดาวเทียม 10 เท่า (Z14) + `layout_qa` ภาษาไทยล้วน 100% (y ≤ 1385px)
+   - หมุดลำดับเลขเรื่องเล่า **`1 → 2 → 3`** ฟอนต์ `Prompt` 23px/17px + ตัวแก้การซ้อนทับอัตโนมัติ + เส้นทางแม่น้ำ/ถนน + ลูกศรนำทาง + กล้องแพนมุมนุ่มนวล (`gentle_editorial`) + **ไร้กรอบขยายดาวเทียม 10 เท่าให้จอโล่ง (`show_loupe=False` ค่าเริ่มต้น)** + `layout_qa` ภาษาไทยล้วน 100% (y ≤ 1385px)
 2. **⚙️ Animated SVG Forensic Cutaways (`v12_engine/svg_explainer_engine.py`):**
    - แผนภาพผ่าตัดกลไกวิศวกรรม/ธรณีวิทยา **ขยับจริงทุกชิ้นส่วน 30fps** (เช่น เตาเผาหมุน 1,200°C + เปลวไฟ + เกจ์ความร้อนวิ่งสด + ฟองหอดักคลอรีน หรือ บ่อบาดาลลึก 50 ม. + สายสารพิษซึมลงชั้นหิน + มิเตอร์ความลึก)
 3. **🎥 Real HD Motion Video B-Roll (`v12_engine/video_broll_engine.py`):**
@@ -44,7 +44,7 @@
 3. **ล็อก 3 Killer Numbers เท่านั้น:** จำกัดตัวเลขหลักให้จำง่ายสูงสุด 3 ตัวเลขต่อคลิป (เช่น `2.5 เท่า`, `125 คน`, `94 ราย`)
 4. **วางโครงสร้างเล่าเรื่อง 90–105 วินาที (ห้ามเกิน `118s`):**
    - `0–3 วิ` **Shock Hook + 2.5D Depth-Mask Title** (ผ่าน `retention_physics.score_hook_ab()` ชนะชัดเจน)
-   - **Act 1–2:** ปูเหตุการณ์ + หลักฐาน + **แผนที่ True Cartography GeoJSON 77 จังหวัดไทย + 10× Loupe**
+   - **Act 1–2:** ปูเหตุการณ์ + หลักฐาน + **แผนที่ True Cartography GeoJSON 77 จังหวัดไทย (Clarity-First ไม่มีกรอบขยายดาวเทียม)**
    - **Mid-Video (`~45–55 วิ`):** **0.34s Beat Drop + Impact Strobe 130px** เฉลยจุดหักมุม + **Animated SVG Cutaway** อธิบายกลไกลึก
    - **Act 4–5:** **Real HD Motion Video B-Roll** + ต้นตอ + สรุป 3 ตัวเลข + **คำถามปลายเปิดชวนคิดอย่างเดียว (Pure Open-Ended Question Only)** — **ห้ามพูดหรือขึ้นป้าย `"คอมเมนต์มาเลยครับ"` / `"พิมพ์มาคุยกัน"` / `"กดไลก์กดติดตาม"` เด็ดขาด!**
 5. **แจ้งแผนให้ผู้ใช้เห็นก่อนลุย** (สรุปหัวข้อ, 3 ตัวเลข, และรายชื่อทีม Agent)
@@ -63,7 +63,7 @@
   - **บังคับ Verbatim Audio QC ≥ `9/10`** (`prompt_leak_detected: false`) ทั้งเสียงดิบและเสียงมาสเตอร์
 - **🗺️ Agent #2 — Cartography, Cutaway & B-Roll Engineer (`invoke_subagent`, `workspace: inherit`):**
   - ตั้งค่า `hyperframes.json` (`0.10.15`, `30fps`, `1080×1920`) และ `package.json`
-  - สร้างแผนที่ **True Cartography GeoJSON 77 จังหวัด + 10× Loupe + รถ/หมุดวิ่งตามเส้นทาง** (`v12_engine/cartography_pro.py`)
+  - สร้างแผนที่ **True Cartography GeoJSON 77 จังหวัด v12.3 Clarity-First + เส้นทาง/หมุดเลข 1→2→3 (`show_loupe=False`)** (`v12_engine/cartography_pro.py`)
   - สร้าง **Animated SVG Forensic Cutaway** 1–2 ฉาก (`v12_engine/svg_explainer_engine.py`)
   - ดึง **Real HD Motion Video B-Roll** 3–5 คลิป (`v12_engine/video_broll_engine.py`) + ภาพข่าว/สถานที่จริงสดใหม่ 25+ ภาพ และตรวจ **PHash Registry v2.0 (`fresh_footage_engine.check_freshness`) ให้ `duplicate_count == 0`**
   - สร้าง **2.5D Depth-Mask Title** (`v12_engine/depth_text_mask.py`) และ **3D Parallax 30fps** 8–10 ช็อต (`v11_engine/depth_parallax_3d.py`) ไร้ป้ายภาษาต่างประเทศกวนตา
@@ -74,7 +74,7 @@
 
 ### 3. `/create` — ประกอบงาน เรนเดอร์ ตรวจ QA และส่งมอบครบชุด
 1. **ประกอบ `index.html` แบบ v12.0 (ห้ามทำภาพนิ่งลอยๆ เรียบๆ เด็ดขาด!):**
-   - **🗺️ v12.0 Core Visuals:** แผนที่ GeoJSON 77 จังหวัด + 10× Loupe (≥ 1 ฉาก), Animated SVG Cutaway ขยับจริง (≥ 1 ฉาก), Real HD Video B-Roll เคลื่อนไหวจริง (≥ 2 ช็อต), และ 2.5D Depth-Mask Title (≥ 1 ฉาก)
+   - **🗺️ v12.0 Core Visuals:** แผนที่ GeoJSON 77 จังหวัด v12.3 Clarity-First (≥ 1 ฉาก, ไร้กรอบขยายดาวเทียม), Animated SVG Cutaway ขยับจริง (≥ 1 ฉาก), Real HD Video B-Roll เคลื่อนไหวจริง (≥ 2 ช็อต), และ 2.5D Depth-Mask Title (≥ 1 ฉาก)
    - **✂️ Cutout Collage:** แฟ้มข่าวกระดาษ `.dossier` + ไฮไลต์เหลืองปาดทับ `.hl-bar` (≥ 4 จุด) + โพลาลอยด์แปะเทป `.polaroid` + `.tape` + `.boil` กระตุกทุก `0.16s` (≥ 6 ใบ) + แถบสแกน `.xray-bar` (≥ 2 จุด)
    - **⚡ Dynamic Impact FX:** `filmBurn()` แสงวาบเปลี่ยนองก์ (5–7 ครั้ง) + `impactStrobe()` พาดหัวยักษ์ `130px` กระแทกเต็มจอ 2 ครั้ง (รวมจุด Beat Drop) + `camShake()` + Zoom-Whip Transitions
    - **🔤 Kinetic Text Motion:** `rollCounter()` ตัวเลขวิ่งนับขึ้น 3 จุด + กราฟแท่งเปรียบเทียบวิ่งจริง + ตราประทับ `.stamp-red` กระแทก + การ์ดสรุป 3 ตัวเลขเด้งทีละใบ + **ฉากจบการ์ด 2 มุมมองพร้อมแถบคำถามปลายเปิด (ห้ามใส่ปุ่ม CTA "คอมเมนต์มาเลย!" เด็ดขาด!)**
@@ -128,5 +128,5 @@
 4. **Clarity-First Broadcast Cartography v12.3 (`v12_engine/cartography_pro.py`):**
    - แผนที่ข่าวแนวตั้ง 9:16 แบบ `editorial_clarity` แยกสีพื้นน้ำ/บกชัดเจนและลบอักษรน้ำภาษาอังกฤษที่จางติดมากับไทล์ พร้อมมาสก์ส่องสว่างพื้นที่เป้าหมาย (`#v12-focus-mask`)
    - มุมขวาบนแสดง **แผนที่ย่อยประเทศไทย 77 จังหวัด** (`ประเทศไทย` + `↑ เหนือ` + จุด `กทม.` + กรอบพื้นที่เกิดเหตุ + ป้ายบอกภูมิภาคและระยะห่างจากกรุงเทพฯ) อ่านพิกัดได้ใน < 1 วินาที
-   - ลำดับเล่าเรื่องด้วยหมุดตัวเลข `1→2→3` + การ์ดชื่อขนาดใหญ่อ่านง่ายบนมือถือ (`23px/17px Prompt`), เส้นทางลูกศร/เชฟรอนเชื่อมโยงจุด (`strokeDashoffset` + `.v12-route-chevron` ตรงกับ GSAP `seek()`), ตัวแก้ตำแหน่งป้ายอัตโนมัติ (`_layout_callout_cards` กันชนทุกจุดและกรอบ `10× Satellite Loupe`) พร้อมแถบสัญลักษณ์+มาตราส่วนรวมด้านล่าง (`y <= 1385px` ปลอดภัยเหนือซับ `bottom: 355px`)
+   - ลำดับเล่าเรื่องด้วยหมุดตัวเลข `1→2→3` + การ์ดชื่อขนาดใหญ่อ่านง่ายบนมือถือ (`23px/17px Prompt`), เส้นทางลูกศร/เชฟรอนเชื่อมโยงจุด (`strokeDashoffset` + `.v12-route-chevron` ตรงกับ GSAP `seek()`), ตัวแก้ตำแหน่งป้ายอัตโนมัติ (`_layout_callout_cards` กันชนทุกจุดสำคัญ) และ**ไร้กรอบขยายดาวเทียม 10 เท่าให้จอโล่ง (`show_loupe=False` ค่าเริ่มต้น)** พร้อมแถบสัญลักษณ์+มาตราส่วนรวมด้านล่าง (`y <= 1385px` ปลอดภัยเหนือซับ `bottom: 355px`)
    - ฟอนต์ `Prompt` และ `gsap.min.js` ออฟไลน์ในเครื่อง 100% พร้อมระบบตรวจคุณภาพอัตโนมัติ `_audit_map_pack` (`layout_qa`: ห้ามมีข้อความภาษาอังกฤษ, 0 ป้ายทับกัน, 0 backdrop-filter/transition/repeat:-1)

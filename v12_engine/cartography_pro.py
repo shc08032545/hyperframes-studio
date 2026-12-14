@@ -17,7 +17,8 @@ Key v12.3 Clarity-First Upgrades (100% backward-compatible with v12.0–v12.2 ca
      immediately with crisp colored borders + zero diagonal hatch visual noise.
   4. Numbered Story Pins (`1`, `2`, `3`) & Multi-Obstacle Auto-Layout Solver:
      23px ExtraBold pin titles + 17px sublabels with automatic collision avoidance against
-     Header, Mini-Locator, 10× Loupe, Bottom Legend/Subtitle Safe Zone, and other pins,
+     Header, Mini-Locator, Bottom Legend/Subtitle Safe Zone, and other pins (clean
+     Clarity-First default with `show_loupe=False`; optional loupe only if requested),
      plus smart province label nudging/suppression so labels NEVER overlap or get cut in half!
   5. Gentle Editorial Camera Choreography (`camera_mode="gentle_editorial"` default):
      Zero extreme 3D corner tilt blackouts (`1.03x -> 1.08x -> 1.12x`), zero distortion,
@@ -1581,14 +1582,14 @@ def _build_gsap_timeline_js(
     camera_choreo: dict[str, Any],
     total_km: float,
     route_ids: list[str],
-    has_loupe: bool = True,
+    has_loupe: bool = False,
 ) -> str:
     """
     4-Beat Guided Storytelling GSAP Timeline (zero MotionPathPlugin needed, zero repeat: -1):
       Beat 1 (0–20%): Region & highlighted provinces draw-on cleanly
       Beat 2 (14–44%): Numbered pins & callout cards pop in sequentially (1 -> 2 -> 3)
       Beat 3 (34–74%): Route draws smoothly + directional mover + live distance counter
-      Beat 4 (52–92%): Circular 10× Satellite Loupe zooms in softly
+      Beat 4 (52–92%): Optional circular 10× Satellite Loupe (`has_loupe=False` default)
     """
     choreo_json = json.dumps(camera_choreo, ensure_ascii=False)
     route_ids_json = json.dumps(route_ids, ensure_ascii=False)
@@ -2015,7 +2016,7 @@ def build_broadcast_map_pack(
     *,
     subtitle_badge: str = "",
     show_mini_locator: bool = True,
-    show_loupe: bool = True,
+    show_loupe: bool = False,
     show_legend: bool = True,
     show_grid: bool = False,
     show_bangkok_ref: bool = True,
@@ -2295,6 +2296,7 @@ def build_broadcast_map_pack(
         )
     else:
         loupe_cx, loupe_cy = None, None
+        loupe_jpg.unlink(missing_ok=True)
         loupe_meta = {"enabled": False, "lat": l_lat, "lon": l_lon, "coord_stamp": format_coord_stamp(l_lat, l_lon)}
 
     # 4. Run Multi-Obstacle Auto-Layout for Numbered Story Pins & Callout Cards
@@ -2695,14 +2697,14 @@ def build_broadcast_map_pack(
   <mask id="v12-focus-mask">
     <rect x="-300" y="-300" width="1680" height="2520" fill="#FFFFFF"/>
     {"".join(focus_mask_cutouts)}
-  </mask>
+  </mask>""" + ("""
   <clipPath id="v12-loupe-clip">
     <circle cx="0" cy="0" r="121"/>
   </clipPath>
   <radialGradient id="v12-loupe-vignette" cx="50%" cy="50%" r="50%">
     <stop offset="72%" stop-color="rgba(0,0,0,0)"/>
     <stop offset="100%" stop-color="rgba(5,10,18,0.46)"/>
-  </radialGradient>
+  </radialGradient>""" if show_loupe else "") + """
 </defs>"""
 
     svg_stage_overlay = (
@@ -2962,12 +2964,6 @@ def _run_demo_self_test() -> None:
         highlight_provinces=["Prachin Buri", "Saraburi", "Samut Prakan", "Chachoengsao", "Chon Buri"],
         primary_provinces=["Prachin Buri"],
         routes=routes,
-        loupe_target={
-            "lat": 13.951,
-            "lon": 101.718,
-            "label": "อ.กบินทร์บุรี · ปราจีนบุรี",
-            "sublabel": "จุดตั้งต้นเส้นทางขนส่ง",
-        },
         title_badge="เส้นทางขนส่งภาคตะวันออก: ปราจีนบุรี → สระบุรี · บางปู",
         subtitle_badge="แกะรอยเส้นทางจากต้นทางสู่เตาเผาและชายฝั่ง 2 จังหวัด",
     )
