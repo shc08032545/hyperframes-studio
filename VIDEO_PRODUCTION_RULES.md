@@ -6,9 +6,9 @@
 
 ## 🚀 เครื่องยนต์หลัก v12.0 (`v12_engine/`) ผสาน `v11_engine/`
 
-1. **🗺️ True Cartography 77 จังหวัดไทย (`v12_engine/cartography_pro.py` + `v12_engine/data/thailand_provinces.geojson`):**
-   - ขอบเขต **77 จังหวัดไทยจริง (GeoJSON)** ซ้อนภาพดาวเทียม Esri ArcGIS ไร้ลายน้ำ (`World_Imagery` + `World_Dark_Gray_Base` + `World_Transportation`)
-   - แว่นขยายดาวเทียม **10× Satellite Loupe (Z14)** + **รถ/หมุดวิ่งตามเส้นทางจริง (`getPointAtLength`)** + มิเตอร์ระยะทางสด + สเกลบาร์ + เข็มทิศ + กล้อง 3D แพน 3 จังหวะ
+1. **🗺️ True Cartography 77 จังหวัดไทย v12.3 Clarity-First (`v12_engine/cartography_pro.py` + `v12_engine/data/thailand_provinces.geojson`):**
+   - พื้นหลังแผนที่สะอาดระดับสตูดิโอ (`style="editorial_clarity"` น้ำทะเลน้ำเงินเข้ม/แผ่นดินเทาหินชนวน + ถนนจาง 19% + ป้ายต่างชาติ 0%) ซ้อน **แผนที่ย่อยประเทศไทย 77 จังหวัด (Mini-Locator)** + ระยะห่าง กทม. + Spotlight Scrim เน้นจังหวัดหลัก
+   - หมุดลำดับเลขเรื่องเล่า **`1 → 2 → 3`** ฟอนต์ `Prompt` 23px/17px + ตัวแก้การซ้อนทับอัตโนมัติ + เส้นทางแม่น้ำ/ถนน + ลูกศรนำทาง + กล้องแพนมุมนุ่มนวล (`gentle_editorial`) + แว่นขยายดาวเทียม 10 เท่า (Z14) + `layout_qa` ภาษาไทยล้วน 100% (y ≤ 1385px)
 2. **⚙️ Animated SVG Forensic Cutaways (`v12_engine/svg_explainer_engine.py`):**
    - แผนภาพผ่าตัดกลไกวิศวกรรม/ธรณีวิทยา **ขยับจริงทุกชิ้นส่วน 30fps** (เช่น เตาเผาหมุน 1,200°C + เปลวไฟ + เกจ์ความร้อนวิ่งสด + ฟองหอดักคลอรีน หรือ บ่อบาดาลลึก 50 ม. + สายสารพิษซึมลงชั้นหิน + มิเตอร์ความลึก)
 3. **🎥 Real HD Motion Video B-Roll (`v12_engine/video_broll_engine.py`):**
@@ -116,7 +116,7 @@
 
 ---
 
-## ⚡ HyperFrames Studio v12.2 Engine Upgrades (EP.22+ Default)
+## ⚡ HyperFrames Studio v12.2 + v12.3 Engine Upgrades (EP.22+ Default)
 1. **Split-Track Smart-Hold Alpha Engine (`v12_engine/turbo_renderer.mjs` + `v12_engine/turbo_renderer.py`) + FFmpeg 6.1.1:**
    - แยกเรนเดอร์เฉพาะเลเยอร์ HTML/CSS/SVG/GSAP โปร่งใสผ่าน `chrome-headless-shell` (`PNG optimizeForSpeed` + `/dev/shm` RAM-disk Unique-Frame Concat) ลดภาระจับเฟรมซ้ำด้วย GSAP DOM-tween Smart-Hold (`63%` dedup, จับเฟรมเร็วขึ้น `4.76×`)
    - ซ้อนเลเยอร์โปร่งใสลงบน `bg_master.mp4` 30fps + เกรดสี `investigative_dark` + ใส่เสียง `master.wav` + ฝังปก 9:16 (`-c:v:1 copy -disposition:v:1 attached_pic`) จบใน **1 รอบเดียว** (ลดเวลาทั้งตอน 90 วิ จาก ~44.5 นาที → ~15–17 นาที, `0 decode errors`)
@@ -125,3 +125,8 @@
 3. **Seamless Motion Transitions (`v12_engine/motion_transitions.py`) + Word-Level Thai Speech Sync (`v12_engine/word_sync.py`):**
    - รอยต่อฉาก `bg_master.mp4` แบบ FFmpeg 6.1.1 `xfade` (`whip_left`, `whip_right`, `whip_up`, `light_leak`, `fast_zoom`) รักษาความยาวเป๊ะ + ส่งพิกัดเข้า `sfx_director` อัตโนมัติ พร้อม GSAP Match-Cut (`hfMatchCutZoom`, `hfPaperRipReveal`)
    - `faster-whisper` (INT8 CPU + FFmpeg 16kHz PCM) จับจังหวะคำพูดภาษาไทยจริง (`87.8%` acoustic lock, แก้ดีเลย์เฉลี่ย ~200ms) โดยคงตัวสะกดคำศัพท์เฉพาะภาษาไทย 100%
+4. **Clarity-First Broadcast Cartography v12.3 (`v12_engine/cartography_pro.py`):**
+   - แผนที่ข่าวแนวตั้ง 9:16 แบบ `editorial_clarity` แยกสีพื้นน้ำ/บกชัดเจนและลบอักษรน้ำภาษาอังกฤษที่จางติดมากับไทล์ พร้อมมาสก์ส่องสว่างพื้นที่เป้าหมาย (`#v12-focus-mask`)
+   - มุมขวาบนแสดง **แผนที่ย่อยประเทศไทย 77 จังหวัด** (`ประเทศไทย` + `↑ เหนือ` + จุด `กทม.` + กรอบพื้นที่เกิดเหตุ + ป้ายบอกภูมิภาคและระยะห่างจากกรุงเทพฯ) อ่านพิกัดได้ใน < 1 วินาที
+   - ลำดับเล่าเรื่องด้วยหมุดตัวเลข `1→2→3` + การ์ดชื่อขนาดใหญ่อ่านง่ายบนมือถือ (`23px/17px Prompt`), เส้นทางลูกศร/เชฟรอนเชื่อมโยงจุด (`strokeDashoffset` + `.v12-route-chevron` ตรงกับ GSAP `seek()`), ตัวแก้ตำแหน่งป้ายอัตโนมัติ (`_layout_callout_cards` กันชนทุกจุดและกรอบ `10× Satellite Loupe`) พร้อมแถบสัญลักษณ์+มาตราส่วนรวมด้านล่าง (`y <= 1385px` ปลอดภัยเหนือซับ `bottom: 355px`)
+   - ฟอนต์ `Prompt` และ `gsap.min.js` ออฟไลน์ในเครื่อง 100% พร้อมระบบตรวจคุณภาพอัตโนมัติ `_audit_map_pack` (`layout_qa`: ห้ามมีข้อความภาษาอังกฤษ, 0 ป้ายทับกัน, 0 backdrop-filter/transition/repeat:-1)

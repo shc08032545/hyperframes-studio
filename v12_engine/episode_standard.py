@@ -14,10 +14,11 @@ share 100% identical broadcast visual DNA (zero style drift between episodes!):
     .polaroid + .tape + .boil (0.16s) + .src-credit + .stamp-red + .stat-card + .bar-row + .xray-bar +
     .impact-strobe (126px) + #summary-stack (3 Killer Numbers) + #ending-panel (2 Perspectives +
     PURE Open-Ended Question ONLY — ZERO comment-begging CTA!).
-  - v12.2 Engine Upgrades (EP.22+ Default):
+  - v12.2 + v12.3 Engine Upgrades (EP.22+ Default):
     1) Split-Track Smart-Hold Alpha Renderer (`v12_engine/turbo_renderer.mjs` + FFmpeg 6.1.1): 4.76x faster capture, single-pass grade+audio+cover!
     2) Auto Micro-SFX & Foley Director (`v12_engine/sfx_director.py`): 8 broadcast 48kHz stereo SFX synced to GSAP cues & transitions!
     3) Seamless Motion Transitions (`v12_engine/motion_transitions.py`) + Faster-Whisper Thai Word Sync (`v12_engine/word_sync.py`, 87.8% acoustic lock, 100% spelling preserved)!
+    4) Clarity-First Broadcast Cartography v12.3 (`v12_engine/cartography_pro.py`): Clean `editorial_clarity` basemap, 77-province Thailand Mini-Locator Inset + Bangkok distance anchor, spotlight scrim, numbered story steps (1->2->3), multi-obstacle auto-layout, gentle editorial camera, 100% Thai & built-in `layout_qa`!
 """
 
 from __future__ import annotations
@@ -26,7 +27,7 @@ import json
 import re
 from typing import Any
 
-# Locked Broadcast Render & Grading Parameters (v12.2 Turbo Split-Track + FFmpeg 6.1.1)
+# Locked Broadcast Render & Grading Parameters (v12.2 Turbo Split-Track + FFmpeg 6.1.1 + v12.3 Cartography)
 STANDARD_RENDER_CONFIG: dict[str, Any] = {
     "fps": 30,
     "width": 1080,
@@ -36,6 +37,10 @@ STANDARD_RENDER_CONFIG: dict[str, Any] = {
     "sfx_director_enabled": True,
     "seamless_transitions_enabled": True,
     "word_sync_whisper_model": "base",
+    "cartography_version": "v12.3_clarity_first",
+    "cartography_default_style": "editorial_clarity",
+    "cartography_mini_locator": True,
+    "cartography_numbered_steps": True,
     "chunk_duration_sec": 11.75,
     "workers": 1,
     "quality": "draft",
