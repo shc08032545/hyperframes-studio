@@ -96,10 +96,10 @@ def build_seamless_bg_master(
         filter_parts.append(
             f"[{i}:v]scale={width}:{height}:force_original_aspect_ratio=increase,"
             f"crop={width}:{height},fps={fps},format=yuv420p,setsar=1,"
-            f"trim=duration={trim_d:.3f},setpts=PTS-STARTPTS[v{i}]"
+            f"trim=duration={trim_d:.3f},setpts=PTS-STARTPTS,settb=AVTB[v{i}]"
         )
 
-    # Chain clips with xfade (or tiny 0.03s clean cut via concat/xfade=fade:duration=0.033)
+    # Chain clips with xfade (all links normalized to AVTB timebase so concat + xfade mix cleanly)
     prev_label = "v0"
     timeline_pos = resolved[0]["duration"]
     transition_cues: list[dict[str, Any]] = []
@@ -112,7 +112,7 @@ def build_seamless_bg_master(
             xf_dur = prev_item["xf_dur"]
             offset = max(0.05, timeline_pos)
             filter_parts.append(
-                f"[{prev_label}][v{i}]xfade=transition={xf_name}:duration={xf_dur:.3f}:offset={offset:.3f}[{out_label}]"
+                f"[{prev_label}][v{i}]xfade=transition={xf_name}:duration={xf_dur:.3f}:offset={offset:.3f},settb=AVTB[{out_label}]"
             )
             transition_cues.append({
                 "t": round(offset, 3),
@@ -121,8 +121,7 @@ def build_seamless_bg_master(
                 "duration_s": xf_dur,
             })
         else:
-            # Exact hard cut using 1-frame minimal concat via xfade=fade:duration=0.001 or concat filter
-            filter_parts.append(f"[{prev_label}][v{i}]concat=n=2:v=1:a=0[{out_label}]")
+            filter_parts.append(f"[{prev_label}][v{i}]concat=n=2:v=1:a=0,settb=AVTB[{out_label}]")
         prev_label = out_label
         timeline_pos += resolved[i]["duration"]
 

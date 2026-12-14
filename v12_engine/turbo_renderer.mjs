@@ -135,6 +135,9 @@ async function main() {
     .replace(/<audio\b[^>]*>[\s\S]*?<\/audio>/gi, '<!-- turbo audio stripped -->');
   const alphaStyle = `<style>
 html, body, #root, #stage, [data-composition-id] { background: transparent !important; background-color: transparent !important; }
+/* Lock Chrome PNG encoder to 4-channel RGBA (colorType=6) on 100% of frames including full-bleed Depth-Mask/Map/SVG scenes
+   so FFmpeg image2+overlay NEVER hits mid-stream RGB<->RGBA filtergraph reinitialization & frame drops! */
+#root { clip-path: polygon(2px 0, 100% 0, 100% 100%, 0 100%, 0 2px) !important; }
 </style>\n</head>`;
   patchedHtml = patchedHtml.replace(/<\/head>/i, alphaStyle);
 
@@ -253,6 +256,7 @@ html, body, #root, #stage, [data-composition-id] { background: transparent !impo
     let lastDomSig = '';
     let capturedCount = 0;
     let reusedCount = 0;
+    let nonRgbaCount = 0;
     let prevT = -1;
     const frameDur = 1.0 / fps;
     const entries = []; // { file, frames }
@@ -284,8 +288,10 @@ html, body, #root, #stage, [data-composition-id] { background: transparent !impo
             optimizeForSpeed: true,
             fromSurface: true,
           });
+          const pngBuf = Buffer.from(data, 'base64');
+          if (pngBuf.length > 25 && pngBuf[25] !== 6) nonRgbaCount++;
           const fp = path.join(workDir, `f_${String(capturedCount).padStart(5, '0')}.png`);
-          fs.writeFileSync(fp, Buffer.from(data, 'base64'));
+          fs.writeFileSync(fp, pngBuf);
           lastFile = fp;
           lastDomSig = domSig;
           capturedCount++;
@@ -303,20 +309,22 @@ html, body, #root, #stage, [data-composition-id] { background: transparent !impo
         }
       }
 
-      // Build FFmpeg concat file (each unique PNG decoded ONCE, held for exact frames * frameDur)
-      const lines = ['ffconcat version 1.0'];
+      // Build 0-byte frame-exact /dev/shm symlinks (`seq_00000.png`..`seq_NNNNN.png`)
+      // Avoids FFmpeg ffconcat's image2 1/25s timebase truncation bug that drops 0.033333s 1-frame PNG entries!
+      let seqIdx = 0;
       for (const ent of entries) {
-        lines.push(`file '${ent.file}'`);
-        lines.push(`duration ${(ent.frames * frameDur).toFixed(6)}`);
+        const baseName = path.basename(ent.file);
+        for (let k = 0; k < ent.frames; k++) {
+          fs.symlinkSync(baseName, path.join(workDir, `seq_${String(seqIdx).padStart(5, '0')}.png`));
+          seqIdx++;
+        }
       }
-      // FFmpeg concat demuxer quirk: repeat last file entry so last duration is respected
-      lines.push(`file '${entries[entries.length - 1].file}'`);
-      fs.writeFileSync(concatPath, lines.join('\n') + '\n');
 
       const tCaptureEnd = Date.now();
 
       // Single-pass FFmpeg 6.1.1 composite + optional investigative_dark grade + audio + cover
-      const ffArgs = ['-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', concatPath];
+      const seqPattern = path.join(workDir, 'seq_%05d.png');
+      const ffArgs = ['-y', '-v', 'error', '-framerate', String(fps), '-f', 'image2', '-i', seqPattern];
       let nextIdx = 1;
       let bgIdx = -1;
       let audioIdx = -1;
@@ -343,12 +351,12 @@ html, body, #root, #stage, [data-composition-id] { background: transparent !impo
         ffArgs.push(
           '-filter_complex',
           `[${bgIdx}:v]scale=${width}:${height}:force_original_aspect_ratio=increase,crop=${width}:${height},fps=${fps},setpts=PTS-STARTPTS[bg];` +
-          `[0:v]fps=${fps},setpts=PTS-STARTPTS[ov];` +
+          `[0:v]setpts=PTS-STARTPTS[ov];` +
           `[bg][ov]overlay=0:0:shortest=1${gradeFilter},format=yuv420p[vout]`
         );
         ffArgs.push('-map', '[vout]');
       } else {
-        ffArgs.push('-filter_complex', `[0:v]fps=${fps},format=yuv420p[vout]`, '-map', '[vout]');
+        ffArgs.push('-filter_complex', `[0:v]format=yuv420p[vout]`, '-map', '[vout]');
       }
 
       if (audioIdx !== -1) {
@@ -387,6 +395,7 @@ html, body, #root, #stage, [data-composition-id] { background: transparent !impo
         total_frames: totalFrames,
         captured_frames: capturedCount,
         reused_hold_frames: reusedCount,
+        non_rgba_frames: nonRgbaCount,
         dedup_ratio_pct: Number(((reusedCount / totalFrames) * 100).toFixed(1)),
         capture_s: Number(captureSec.toFixed(2)),
         composite_encode_s: Number(encodeSec.toFixed(2)),
