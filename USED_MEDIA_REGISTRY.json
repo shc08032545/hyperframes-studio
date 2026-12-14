@@ -1,8 +1,8 @@
 {
   "version": "2.0",
-  "total_indexed_files": 826,
-  "unique_sha256": 701,
-  "unique_phash": 672,
+  "total_indexed_files": 918,
+  "unique_sha256": 792,
+  "unique_phash": 749,
   "hashes": {
     "b8b077338d5b322e8d0dbaf5d7277a76d77036899d6eab867a8b6a45a6b04ad9": [
       "e_waste_china_thailand_9x16/assets/cutouts/battery_sticker.png",
@@ -1671,6 +1671,280 @@
     ],
     "f6306034eb778a270dd1d76cce07574477681f368734a78d584f8f617c0efa17": [
       "ep21_lamtakong_underground_power/assets/bg_chunks/bg_01.mp4"
+    ],
+    "17e84629f8befaf65a174956e3a9eb4ca5bb178b7bdce212473d86ba682ae0ed": [
+      "ep22_bangkok_nuclear_reactor/assets/_photos_contact_sheet_qa.jpg"
+    ],
+    "0e63c7716ca5d09356d2bc15dc4e54237003cf265a85faeadead2dd80ff11b01": [
+      "ep22_bangkok_nuclear_reactor/assets/ep22_bg_master.mp4"
+    ],
+    "fdedd4f0de3d5fbc26e4e2b753d4979ecca53415c34fedf1c16745d4f2d6fb19": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/trr1_reactor_real_14_Advanced_Test_Reactor.jpg"
+    ],
+    "88238952b1dfe68b26a4c58b8ef807c711ebd19b0f592c19f34916db192d2f50": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/nuclear_lab_safety_02_HD_6D_016_10729606615.jpg"
+    ],
+    "d5f88cccf0ff955ecc259607139eeb3ec567b04cb4ace4f754cd422be8bd2395": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/bangkok_chatuchak_05_Headquarter_of_Ministry_of_Energy_Building_0.jpg"
+    ],
+    "de8f1f7e1adf7576d287175557407b051930e35df84d8c74f019bec1129fa2d2": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/bangkok_chatuchak_04_View_of_Vibhavadi_Rangsit_Road_from_Baiyoke_.jpg"
+    ],
+    "5462139e8a4d9e8ffe17dbb4fbb70b6511d12632acc7b9e34c513f2fc4525797": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/thai_rice_gemstone_01_Semi-precious_gemstones.jpg"
+    ],
+    "096af37a212eb5219f9b4209c4a07a619d264946b8fd4949e24e175b22e3f977": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/nuclear_lab_safety_04_GOES_EXIS_Quadruplets_Together_in_a_Clean_Ro.jpg"
+    ],
+    "24a9c28c450bdee91d7f79832e471d4de7ed1a98b212a7f668b1632df86aeaf6": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/medical_isotope_10_Diagnostic_Imaging_and_Radiology_Facility_.jpg"
+    ],
+    "da58f89af9e3dc2d672bc2b9a3c1073cc3e4ac69d3d33c461e33408a0513a9f8": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/ongkharak_nakhon_nayok_21_Downstream_of_Khun_Dan_Prakarn_Chon_Dam.jpg"
+    ],
+    "cbba65eaef1ca250c5372c7ef3a6cb92e1749747d51579ce36fd0823acb1ad08": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/trr1_reactor_real_02_Nuclear_reactor.jpg"
+    ],
+    "ec850da6a7d405be61e4b1e2c7a46c1d9a2a6f172faffa7cd2abca500cb5442a": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/bangkok_chatuchak_02_Bangkok_skyline_at_sunset_BTS_Skytrain_Bangk.jpg"
+    ],
+    "6821c62fb52fd4248b007a0ae543f349595702079c1c10c8b6ebc6cd2e4e9aab": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/medical_isotope_11_A_view_beneath_the_skin_Langley_radiology_.jpg"
+    ],
+    "75c7c9852404c49556e3bcb6140e78c969524f93756b00f149223621a0df8bce": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/thai_rice_gemstone_15_2006_1002_nan_thailand_rice.jpg"
+    ],
+    "a410e9e66dc80578a4b063ef70ffb78b86b803f3339120fdf52652a341372dc4": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/thai_rice_gemstone_04_Colored_stones.jpg"
+    ],
+    "1cbda74c1d7d2e34999652cc54da075d8d675da4385130c70706e248e072af6c": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/ongkharak_nakhon_nayok_12_2017-Th-01B_2_2017-03-16_08_53_16.jpg"
+    ],
+    "94e81867249ef281312553688d4349f8cffdaffe744662e284a90446eb6c70df": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/trr1_reactor_real_01_00_TRR1_M1_Reactor_TINT_Real.jpg"
+    ],
+    "e204112c9b15197c6109ed1ff063fff6671255521b64a95410412a501818fbda": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/bangkok_chatuchak_01_Twilight_over_the_modern_city_skyline_in_Rat.jpg"
+    ],
+    "fc726d507d30845bb981f711a11a87b5bdb6bc1aa4f0e5cb70bb81925c529339": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/thai_rice_gemstone_02_Blue_topaz_8358129568.jpg"
+    ],
+    "805f600f452500de2168844db14a905066d95b89681f3a1b775c03215f913483": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/trr1_reactor_real_05_330-ps-7818-usn-709592_16485836286_o.jpg"
+    ],
+    "39790036998122ee6c737042c283c410ea839d1b9bcac8bb5f879fd6b5df1416": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/ongkharak_nakhon_nayok_04_Hin_Tung_Mueang_Nakhon_Nayok_District_Nakhon.jpg"
+    ],
+    "92a60ced4e9bd83f58d466eef83e77bc63edc8c4169bf83a809a89ff2adc4c86": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/nuclear_lab_safety_01_ChNPP_Unit1control.jpg"
+    ],
+    "4240a04aa722f7b4b6db569fcc3d94ef7783c190cc5ad941aef05b5cc6cf12ed": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/nuclear_lab_safety_13_Nuclear_Forensics_Workshop_02813716_107056.jpg"
+    ],
+    "fbc146f463272a060a6604fe3bf452c1643e03aa5d82d4183714a052aaeacc8c": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/bangkok_chatuchak_03_Wat_Arun_Temple_Of_Dawn_121412175.jpg"
+    ],
+    "27c258f1d5cd04b598ec338a61f3481f3dbb79e598b1423f60ee5e3e2abffcd7": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/medical_isotope_20_Gamma_camera.jpg"
+    ],
+    "04a8535ea5e77bdc7e05ae13d79c41664138134b1cf76c505697479ca77c6b19": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/trr1_reactor_real_03_N_cleo_del_reactor_nuclear_RA-3_Ciencia_ficc.jpg"
+    ],
+    "6a2714755ff52cd65431d07db1aba92628400c8ad54ed2015e25e5aca95935c9": [
+      "ep22_bangkok_nuclear_reactor/assets/map_v12/base_map.jpg"
+    ],
+    "20224ebd9380000ed0fbbdff54950d74be8cac340e61c4a33d46573956de332b": [
+      "ep22_bangkok_nuclear_reactor/assets/map_v12/_preview_map.png"
+    ],
+    "15033be479d23d1a9451b31e7f21c057b8968f114a6d87c5f889b153e2d41ab3": [
+      "ep22_bangkok_nuclear_reactor/assets/depth_mask/hero_bg.jpg"
+    ],
+    "8277ecfb422548a9d1929dafda211f694d82d25d9e5663fe97673b6d8adf5fcb": [
+      "ep22_bangkok_nuclear_reactor/assets/depth_mask/_preview_hero_qa.jpg"
+    ],
+    "a1a621c06d7d7111946a60c66fb8820db6550a0bceaef4f89bd55f36c6501d1e": [
+      "ep22_bangkok_nuclear_reactor/assets/depth_mask/hero_fg.png",
+      "ep22_bangkok_nuclear_reactor/assets/depth_mask/hero_fg_matte.png"
+    ],
+    "b90a66caaa2a6d0cfd7925f2e10cc44dafc4055c104260a82f63e6d10b4c2fe7": [
+      "ep22_bangkok_nuclear_reactor/assets/cover/cover_ep22_a.jpg"
+    ],
+    "fd9e89f270c9dd2e13935252a754e4338a09feb7a2e5f3716441591e5e10ef7e": [
+      "ep22_bangkok_nuclear_reactor/assets/parallax/p3d_02.mp4"
+    ],
+    "9d5264d3667250a4c91a5de2c4d9deb740616ace53fe19b92910de345fe2067e": [
+      "ep22_bangkok_nuclear_reactor/assets/parallax/p3d_01.mp4"
+    ],
+    "e8c7d33fa0b742b8ef6b446dd80fc8c46a5ca3d1603a68853a70ca9b7574092c": [
+      "ep22_bangkok_nuclear_reactor/assets/parallax/p3d_04.mp4"
+    ],
+    "a91704b3ec622792fba59e659c1d5c533ba3dc7aad506fb4efb5dd1998a37859": [
+      "ep22_bangkok_nuclear_reactor/assets/parallax/p3d_07.mp4"
+    ],
+    "9969ac38eac3b427c7c24c73038244be505664efd3d971bda3a5e930a312f0ef": [
+      "ep22_bangkok_nuclear_reactor/assets/parallax/p3d_05.mp4"
+    ],
+    "4056825d221e717de261b607bbe3525a06e8b8a17939f06688760d79403f8fd7": [
+      "ep22_bangkok_nuclear_reactor/assets/parallax/p3d_03.mp4"
+    ],
+    "7b2c6f64e61253f3e2d1bffdadafb54b881cd595f1c015482ef9939aa6360dd2": [
+      "ep22_bangkok_nuclear_reactor/assets/parallax/p3d_06.mp4"
+    ],
+    "315b950bbd97a3f1524997178094bc6918f8152a44f8e6ff27c9ecd8321e33da": [
+      "ep22_bangkok_nuclear_reactor/assets/parallax/p3d_08.mp4"
+    ],
+    "fa4c18ea75de89c808184f9ee7ff5069f9e83db9ffb8dfa104760e8dd003847d": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_10.mp4"
+    ],
+    "5955d66e59fd055939a8091de7b63b63796d8207f3af5a90b572e4d7d17ca8a7": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_06.mp4"
+    ],
+    "4624b4076e1f8195616682b04c02472bc8b03e6f63dd347bee8a0c76e150f523": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_32.mp4"
+    ],
+    "ada7b5e42def4bce44f5b132862de525c07cbf3f3e8a21aa20b5e4595bc55c03": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_22.mp4"
+    ],
+    "a41ba5bd306af9fbd46cee4292859c454de1a947071aa6a16a8e07efb77a8f41": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_00.mp4"
+    ],
+    "34b748214355e8cb17bb39771b8af105e6f29f10213e5c14c847fe14cda82e82": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_29.mp4"
+    ],
+    "7164058e3b61efb4d761f8e6aaf5792caeccb9f7bfa5c86848415e3a0e8da93e": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_07.mp4"
+    ],
+    "9b7357af1d297becedfc3efed372ba0d771177fdc6b8a2b4e1e5fa711e953280": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_19.mp4"
+    ],
+    "633a403af7c19f14cc4c8c009cab9e5f7548db000bd5d6e330b5345f1d256c29": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_11.mp4"
+    ],
+    "414365cca115e54eb209d8bbd9ea4f893a80602024974756ec2803039a39c77d": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_08.mp4"
+    ],
+    "0263794fa205d20ebe7b9d67df0fcec38816f5d9795c4c63f462fe0c5c08fd8a": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_25.mp4"
+    ],
+    "9bbb08288f66875345531335ed56116b1a86551204bb13c0ea9ea508d126a602": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_33.mp4"
+    ],
+    "aa3afa98d8668664bdf74f683d78a9b2bcd57ed47d285ec48b3bc29dd54a148c": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_18.mp4"
+    ],
+    "3fd754c62e4a0edc3bc6372fabe9651049772c001b6d92c67ef5681797e44cac": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_05.mp4"
+    ],
+    "83d47837f8fa34c94db97121dc57dbed7247d71521ce24cf556aea4db7e58b74": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_24.mp4"
+    ],
+    "ffbe99a525478052b9005e2ef1127dce99fa2d5b73909b6c1727713e762bba23": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_01.mp4"
+    ],
+    "3ecf501e863317a3d53cfc2074218fa208d5db5116ac4a8fc490454fab333906": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_23.mp4"
+    ],
+    "0f93a025fe7cb8b76aaa0d43fb9d21c9e0e1401b935744efc037626cbaf27b76": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_12.mp4"
+    ],
+    "f1dbf84ed34bdd492bdfccbdb23708ca16bbc87527dc77fb48eb9e84e7f73b93": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_17.mp4"
+    ],
+    "6fbdb828c08f7772b52decfca71a56c21eb29c35796589e5bde8326fc6f71d8d": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_31.mp4"
+    ],
+    "333e5c0be6a4e67524cc60523ffd391dcfcf36030695cec4e784b0a411a4c9da": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_15.mp4"
+    ],
+    "29dd95bc57c0cbfeaf31c2a4873720f705603bd392d9f9514da400a93d3ab9f0": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_14.mp4"
+    ],
+    "afd46910d72a7d7683a241d7e9b1e720109f7a7d1c615247ad0578af7f5fcb64": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_02.mp4"
+    ],
+    "8076260f0760c567d3af46fb38879e926edf149dd6fe6e7cfeb2c898e47cc67e": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_27.mp4"
+    ],
+    "db3af2f38b8ac9228e9821c7ad100ea43549d3f1d3914eb33f7777021bc4528e": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_03.mp4"
+    ],
+    "9111bcbff1b7398f155239e5a7cdc15bff18220d602a436187cf5c113f3f254a": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_13.mp4"
+    ],
+    "7a99c4e45c46902d88d0404c6dc6c19e2f288196f6dc3733113e0e8e49f6baa9": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_30.mp4"
+    ],
+    "b5c70f89bdce33654242c547ce97b67bdd80fcce69e3215894b18fbd802dd537": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_21.mp4"
+    ],
+    "8bddf546a81f9acd0540b3cf2737d1968147ec181847621802ce655080d0aee7": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_09.mp4"
+    ],
+    "9097b173acfdb6f1eb6a5f03ce6f3f4feef12f60e9989a3cf21d5ae1ac3ce07a": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_16.mp4"
+    ],
+    "d459d5a0a98c55475d2db557828ea9dfd9e0f9eff88c175c9c04f3799468e6d8": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_26.mp4"
+    ],
+    "b6ab954381a1d28c9615f744964fc18ca591ab7aa22e6ab0c926a3525410b28f": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_04.mp4"
+    ],
+    "c6d40f7a103605784d84255c01a1a5ed13e957876f9337e5eee228d650af7fa8": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_20.mp4"
+    ],
+    "b0027b093ee62da50736c2b49aaa543bbae0463edf7e5c6130b93f1e45085c7e": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_28.mp4"
+    ],
+    "1f28983d5cf24c6771dea5a82b6d730ef28ae3bd9bd7c048c6bdee490b1132b3": [
+      "ep22_bangkok_nuclear_reactor/assets/svg_cutaway/_preview_cutaway.png"
+    ],
+    "2fe5ae060aad52845d3ae55c7aff3b4bd21fca6376fec9fb3f481afb5898b7f7": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/thai_rice_rural_01_wikimedia_a_rice_field_in_kendrapara.mp4"
+    ],
+    "330186ed891a1fb515688f28a1ee278054aba221bae5abfef26a1366b181f950": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/bangkok_city_traffic_01_wikimedia_google_earth_timelapse-_ba.strip3.jpg"
+    ],
+    "ad3e22351b4f2ff40524af1b3f6faa6171f8acbf96bdf7cfc6fa600a0ebce351": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/_broll_all_strips_qc.jpg"
+    ],
+    "453d7986002c5978898ce21c83d2d20970cdb8aef8b5caecf8b2448c9e8545ee": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/bangkok_city_traffic_01_wikimedia_google_earth_timelapse-_ba.mp4"
+    ],
+    "19e61d96c57443186496c946a97eea16ad2d14dd6250ccd61397a602f44e8797": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/science_lab_beaker_01_wikimedia_microwave_generating_plasm.mp4"
+    ],
+    "eee16de7e5f67959c2f2081797ed3785818ba3e723b033f2b20195a80c2d251b": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/blue_water_pool_01_wikimedia_blue_eye_theth.strip3.jpg"
+    ],
+    "c72135a871fb8d38c6bf65477a0d6685c52aab7353fbe659738155c1534a2c3c": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/science_lab_beaker_01_wikimedia_microwave_generating_plasm.strip3.jpg"
+    ],
+    "7daea3d9ce27f50bda0fba12c6b0d82ddd02f8e05cbb545eb914b8c82665238c": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/bangkok_street_motion_01_wikimedia_bangkok_traffic_during_end.mp4"
+    ],
+    "5e4631cda8c63e717cfecf84cc5236dc89ceab98064e7b52d4a3e1151b624b85": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/bangkok_city_traffic_01_wikimedia_google_earth_timelapse-_ba.preview.jpg"
+    ],
+    "6aaefe5db43d5852d2cf7c9fd9b8bb69a80c61135c19fbc769173742208fea7f": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/blue_water_pool_01_wikimedia_blue_eye_theth.preview.jpg"
+    ],
+    "31db8869a4d77cbde317e959b73833ddff802e00f84bda5b2b066adfc6f7e3d3": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/bangkok_street_motion_01_wikimedia_bangkok_traffic_during_end.strip3.jpg"
+    ],
+    "dd4522beed58318c9feb53b56deeeef67feb21489f483d4b340c2243f7c2a78e": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/thai_rice_rural_01_wikimedia_a_rice_field_in_kendrapara.strip3.jpg"
+    ],
+    "88aaf6bb1a82e732c7d2a25180e212714b471bcd28e3cea9b22bfda959b200fb": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/blue_water_pool_01_wikimedia_blue_eye_theth.mp4"
+    ],
+    "118bca0017ab71c637ccf7e5a099186595d2e2cfb1d7e25c0333643e0cb120b0": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/bangkok_street_motion_01_wikimedia_bangkok_traffic_during_end.preview.jpg"
+    ],
+    "87d01dba7bf6bb1371806a110aeba4d6a8dd0210b55d1eaabfb489211225afc5": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/science_lab_beaker_01_wikimedia_microwave_generating_plasm.preview.jpg"
+    ],
+    "12a1e307c9fbe3bbf02ef51ff5c232d10ca33f8512f06537d4f05c7af8b07cca": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/thai_rice_rural_01_wikimedia_a_rice_field_in_kendrapara.preview.jpg"
     ],
     "1ebcbc51b08e94946af2805db29187dcbdbfcd6f0a68c859119aca44c3901d9b": [
       "ep2_kok_river_arsenic_9x16/assets/ep2_v3/border_cargo_real.jpg"
@@ -3843,6 +4117,252 @@
     ],
     "e21d0ee37815c379": [
       "ep21_lamtakong_underground_power/assets/bg_chunks/bg_01.mp4"
+    ],
+    "f116708f78e52578": [
+      "ep22_bangkok_nuclear_reactor/assets/_photos_contact_sheet_qa.jpg"
+    ],
+    "cd8a925dc0f1af46": [
+      "ep22_bangkok_nuclear_reactor/assets/ep22_bg_master.mp4",
+      "ep22_bangkok_nuclear_reactor/assets/parallax/p3d_08.mp4",
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_17.mp4"
+    ],
+    "8178439a6d74abce": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/trr1_reactor_real_14_Advanced_Test_Reactor.jpg"
+    ],
+    "d9661bec469330f2": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/nuclear_lab_safety_02_HD_6D_016_10729606615.jpg"
+    ],
+    "c6f0a189be0dbda1": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/bangkok_chatuchak_05_Headquarter_of_Ministry_of_Energy_Building_0.jpg"
+    ],
+    "ff0100bf603db21f": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/bangkok_chatuchak_04_View_of_Vibhavadi_Rangsit_Road_from_Baiyoke_.jpg"
+    ],
+    "fce0c69ac1c79319": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/thai_rice_gemstone_01_Semi-precious_gemstones.jpg"
+    ],
+    "d1d03f2f0c8c5f94": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/nuclear_lab_safety_04_GOES_EXIS_Quadruplets_Together_in_a_Clean_Ro.jpg"
+    ],
+    "ccbc574ac607f04e": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/medical_isotope_10_Diagnostic_Imaging_and_Radiology_Facility_.jpg"
+    ],
+    "c4b36e403fce912e": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/ongkharak_nakhon_nayok_21_Downstream_of_Khun_Dan_Prakarn_Chon_Dam.jpg"
+    ],
+    "e43dab0f83c56a91": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/trr1_reactor_real_02_Nuclear_reactor.jpg"
+    ],
+    "998b8446c6ebe176": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/bangkok_chatuchak_02_Bangkok_skyline_at_sunset_BTS_Skytrain_Bangk.jpg"
+    ],
+    "cace86d371b0cca3": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/medical_isotope_11_A_view_beneath_the_skin_Langley_radiology_.jpg"
+    ],
+    "d6920cef64d2932d": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/thai_rice_gemstone_15_2006_1002_nan_thailand_rice.jpg"
+    ],
+    "f49ac3e1c4c6993c": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/thai_rice_gemstone_04_Colored_stones.jpg"
+    ],
+    "cc0ef1628e67b067": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/ongkharak_nakhon_nayok_12_2017-Th-01B_2_2017-03-16_08_53_16.jpg"
+    ],
+    "e1ab97c578969581": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/trr1_reactor_real_01_00_TRR1_M1_Reactor_TINT_Real.jpg"
+    ],
+    "86822b797544df9a": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/bangkok_chatuchak_01_Twilight_over_the_modern_city_skyline_in_Rat.jpg"
+    ],
+    "e692996c332766d8": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/thai_rice_gemstone_02_Blue_topaz_8358129568.jpg"
+    ],
+    "c163d8c72c5f063b": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/trr1_reactor_real_05_330-ps-7818-usn-709592_16485836286_o.jpg"
+    ],
+    "d9d234e99a52d2d4": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/ongkharak_nakhon_nayok_04_Hin_Tung_Mueang_Nakhon_Nayok_District_Nakhon.jpg"
+    ],
+    "814cd7bac17eb1c8": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/nuclear_lab_safety_01_ChNPP_Unit1control.jpg"
+    ],
+    "d83c9773a550daa4": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/nuclear_lab_safety_13_Nuclear_Forensics_Workshop_02813716_107056.jpg"
+    ],
+    "818636496f96787d": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/bangkok_chatuchak_03_Wat_Arun_Temple_Of_Dawn_121412175.jpg"
+    ],
+    "c1f416dc396abc92": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/medical_isotope_20_Gamma_camera.jpg"
+    ],
+    "99426327b50f277c": [
+      "ep22_bangkok_nuclear_reactor/assets/photos/trr1_reactor_real_03_N_cleo_del_reactor_nuclear_RA-3_Ciencia_ficc.jpg"
+    ],
+    "f8814f38874c3b79": [
+      "ep22_bangkok_nuclear_reactor/assets/map_v12/base_map.jpg"
+    ],
+    "97c06d6dcd90b266": [
+      "ep22_bangkok_nuclear_reactor/assets/map_v12/_preview_map.png"
+    ],
+    "f6b00d1c135bf2ac": [
+      "ep22_bangkok_nuclear_reactor/assets/depth_mask/hero_bg.jpg"
+    ],
+    "eec604191333ffc4": [
+      "ep22_bangkok_nuclear_reactor/assets/depth_mask/_preview_hero_qa.jpg"
+    ],
+    "dc1b03f0e44dbe86": [
+      "ep22_bangkok_nuclear_reactor/assets/depth_mask/hero_fg.png",
+      "ep22_bangkok_nuclear_reactor/assets/depth_mask/hero_fg_matte.png"
+    ],
+    "f0940f2f5350faac": [
+      "ep22_bangkok_nuclear_reactor/assets/cover/cover_ep22_a.jpg"
+    ],
+    "94ad74618d716973": [
+      "ep22_bangkok_nuclear_reactor/assets/parallax/p3d_02.mp4"
+    ],
+    "fb9a80e95e16a992": [
+      "ep22_bangkok_nuclear_reactor/assets/parallax/p3d_01.mp4",
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_15.mp4"
+    ],
+    "f4b00d2e0353f3bc": [
+      "ep22_bangkok_nuclear_reactor/assets/parallax/p3d_04.mp4",
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_01.mp4"
+    ],
+    "b3cc32a9e162aed1": [
+      "ep22_bangkok_nuclear_reactor/assets/parallax/p3d_07.mp4"
+    ],
+    "91918e6ec6f3f160": [
+      "ep22_bangkok_nuclear_reactor/assets/parallax/p3d_05.mp4",
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_24.mp4",
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_30.mp4"
+    ],
+    "833e4095693ed3cd": [
+      "ep22_bangkok_nuclear_reactor/assets/parallax/p3d_03.mp4",
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_10.mp4",
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_33.mp4"
+    ],
+    "c6f4e9999c06b9e0": [
+      "ep22_bangkok_nuclear_reactor/assets/parallax/p3d_06.mp4",
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_03.mp4"
+    ],
+    "b34cb2a8e162bed1": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_06.mp4",
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_31.mp4"
+    ],
+    "85ba33057ab7057a": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_32.mp4"
+    ],
+    "894de282ddf8b19a": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_22.mp4"
+    ],
+    "96460b6fde46ce88": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_00.mp4"
+    ],
+    "c0a0f91eceed9b42": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_29.mp4"
+    ],
+    "d5629dc768850cbd": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_07.mp4"
+    ],
+    "f9c664e0c9de81b8": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_19.mp4"
+    ],
+    "eb3f960795e15980": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_11.mp4"
+    ],
+    "94ac54618d736d73": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_08.mp4",
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_16.mp4"
+    ],
+    "d7b425d1a5a9da84": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_25.mp4"
+    ],
+    "c5c6e6b6398a50ec": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_18.mp4"
+    ],
+    "ff7284e10cc3641f": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_05.mp4"
+    ],
+    "c5fcd9a508335cd2": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_23.mp4"
+    ],
+    "81bc3e4759d3c3c1": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_12.mp4"
+    ],
+    "ccd67161cf963161": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_14.mp4",
+      "ep22_bangkok_nuclear_reactor/assets/broll/science_lab_beaker_01_wikimedia_microwave_generating_plasm.mp4",
+      "ep22_bangkok_nuclear_reactor/assets/broll/science_lab_beaker_01_wikimedia_microwave_generating_plasm.preview.jpg"
+    ],
+    "fb9a81e95e168992": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_02.mp4"
+    ],
+    "cdcd1d1add702471": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_27.mp4"
+    ],
+    "c140bc3b6eb8bb43": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_13.mp4"
+    ],
+    "e3b59c48b1766e88": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_21.mp4"
+    ],
+    "e67098f4df0703c3": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_09.mp4"
+    ],
+    "c9a0ee5d20ef896a": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_26.mp4"
+    ],
+    "8cdbbe594b142b94": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_04.mp4"
+    ],
+    "e5a5525a4dada652": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_20.mp4"
+    ],
+    "f7a52bce1c4094ae": [
+      "ep22_bangkok_nuclear_reactor/assets/bg_segs/seg_28.mp4"
+    ],
+    "c5c63a79ce9638c8": [
+      "ep22_bangkok_nuclear_reactor/assets/svg_cutaway/_preview_cutaway.png"
+    ],
+    "b1ce39618e71c475": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/thai_rice_rural_01_wikimedia_a_rice_field_in_kendrapara.mp4"
+    ],
+    "dc235b2b306b276c": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/bangkok_city_traffic_01_wikimedia_google_earth_timelapse-_ba.strip3.jpg"
+    ],
+    "b44ac85fb5254bca": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/_broll_all_strips_qc.jpg"
+    ],
+    "c56cd9a508b35dd2": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/bangkok_city_traffic_01_wikimedia_google_earth_timelapse-_ba.mp4",
+      "ep22_bangkok_nuclear_reactor/assets/broll/bangkok_city_traffic_01_wikimedia_google_earth_timelapse-_ba.preview.jpg"
+    ],
+    "945b69690c7672da": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/blue_water_pool_01_wikimedia_blue_eye_theth.strip3.jpg"
+    ],
+    "a5e95e52a1292b76": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/science_lab_beaker_01_wikimedia_microwave_generating_plasm.strip3.jpg"
+    ],
+    "dc428616ce7ce0e7": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/bangkok_street_motion_01_wikimedia_bangkok_traffic_during_end.mp4"
+    ],
+    "e0509f1fc1e170fc": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/blue_water_pool_01_wikimedia_blue_eye_theth.preview.jpg"
+    ],
+    "c90439784c6b87f7": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/bangkok_street_motion_01_wikimedia_bangkok_traffic_during_end.strip3.jpg"
+    ],
+    "f1016b6049774e77": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/thai_rice_rural_01_wikimedia_a_rice_field_in_kendrapara.strip3.jpg"
+    ],
+    "f0581f0fc1e078fc": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/blue_water_pool_01_wikimedia_blue_eye_theth.mp4"
+    ],
+    "de468216ce6cf0e3": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/bangkok_street_motion_01_wikimedia_bangkok_traffic_during_end.preview.jpg"
+    ],
+    "f3ce31618e79c074": [
+      "ep22_bangkok_nuclear_reactor/assets/broll/thai_rice_rural_01_wikimedia_a_rice_field_in_kendrapara.preview.jpg"
     ],
     "99996265cccc65ab": [
       "ep2_kok_river_arsenic_9x16/assets/ep2_v3/border_cargo_real.jpg"
