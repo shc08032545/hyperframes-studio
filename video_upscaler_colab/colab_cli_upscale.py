@@ -154,6 +154,26 @@ def get_colab_balance() -> str:
         return "unknown"
 
 
+def provision_colab_gpu(session: str, gpu: str) -> None:
+    """Provisions a Colab GPU session; if blocked by an orphaned session, cleans up and retries once."""
+    cmd = ["colab", "new", "-s", session, "--gpu", gpu]
+    print(f"[CMD] {' '.join(cmd)}", file=sys.stderr, flush=True)
+    proc = subprocess.run(cmd, text=True, capture_output=True)
+    if proc.returncode == 0:
+        if proc.stdout:
+            print(proc.stdout, end="", file=sys.stderr, flush=True)
+        return
+    combined = (proc.stdout or "") + "\n" + (proc.stderr or "")
+    print(combined, file=sys.stderr, flush=True)
+    if any(k in combined.lower() for k in ("too many", "assignment", "limit", "already")):
+        print("[COLAB RECOVERY] Stopping stale/orphaned Colab sessions and retrying once...", file=sys.stderr, flush=True)
+        subprocess.run(["colab", "stop", "--all"], check=False)
+        time.sleep(3)
+        run_cmd(cmd)
+        return
+    raise subprocess.CalledProcessError(proc.returncode, cmd, proc.stdout, proc.stderr)
+
+
 def upscale_single(args: argparse.Namespace) -> dict:
     in_path = args.input_video.resolve()
     if not in_path.exists():
@@ -172,7 +192,7 @@ def upscale_single(args: argparse.Namespace) -> dict:
             args.bot, args.status_chat, args.status_msg,
             f"🚀 กำลังเปิด Colab {args.gpu} GPU + อัปสเกล `{in_path.name}` → {args.target}p (Batch FP16)...",
         )
-        run_cmd(["colab", "new", "-s", session, "--gpu", args.gpu])
+        provision_colab_gpu(session, args.gpu)
         run_cmd(["colab", "install", "-s", session, "spandrel", "opencv-python-headless"])
         run_cmd(["colab", "upload", "-s", session, str(WORKER_SCRIPT), remote_worker])
         run_cmd(["colab", "upload", "-s", session, str(in_path), remote_in])
@@ -321,7 +341,7 @@ def upscale_batch_folder(args: argparse.Namespace) -> dict:
                 args.bot, args.status_chat, args.status_msg,
                 f"🚀 เปิด **1 เซสชัน Colab {args.gpu} GPU** สำหรับฟุตเทจ **{total_clips} คลิป** (`{folder_label}`) + โมเดล `{args.model}` (Batch FP16)...",
             )
-            run_cmd(["colab", "new", "-s", session, "--gpu", args.gpu])
+            provision_colab_gpu(session, args.gpu)
             run_cmd(["colab", "install", "-s", session, "spandrel", "opencv-python-headless"])
             run_cmd(["colab", "upload", "-s", session, str(WORKER_SCRIPT), "/content/remote_upscale_worker.py"])
             run_cmd(["colab", "upload", "-s", session, str(tar_in), "/content/batch_in.tar"])
