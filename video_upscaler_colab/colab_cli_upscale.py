@@ -154,24 +154,39 @@ def get_colab_balance() -> str:
         return "unknown"
 
 
-def provision_colab_gpu(session: str, gpu: str) -> None:
-    """Provisions a Colab GPU session; if blocked by an orphaned session, cleans up and retries once."""
-    cmd = ["colab", "new", "-s", session, "--gpu", gpu]
-    print(f"[CMD] {' '.join(cmd)}", file=sys.stderr, flush=True)
-    proc = subprocess.run(cmd, text=True, capture_output=True)
-    if proc.returncode == 0:
-        if proc.stdout:
-            print(proc.stdout, end="", file=sys.stderr, flush=True)
-        return
-    combined = (proc.stdout or "") + "\n" + (proc.stderr or "")
-    print(combined, file=sys.stderr, flush=True)
-    if any(k in combined.lower() for k in ("too many", "assignment", "limit", "already")):
-        print("[COLAB RECOVERY] Stopping stale/orphaned Colab sessions and retrying once...", file=sys.stderr, flush=True)
-        subprocess.run(["colab", "stop", "--all"], check=False)
-        time.sleep(3)
-        run_cmd(cmd)
-        return
-    raise subprocess.CalledProcessError(proc.returncode, cmd, proc.stdout, proc.stderr)
+def provision_colab_gpu(session: str, gpu: str) -> str:
+    """Provisions a Colab GPU session with stale-session recovery and automatic fallback to T4 on HTTP 503."""
+    fallback_order = [gpu] + ([g for g in ("L4", "T4") if g != gpu] if gpu in ("A100", "H100", "G4") else (["T4"] if gpu != "T4" else []))
+    last_err: Exception | None = None
+    for cand in fallback_order:
+        cmd = ["colab", "new", "-s", session, "--gpu", cand]
+        print(f"[CMD] {' '.join(cmd)}", file=sys.stderr, flush=True)
+        proc = subprocess.run(cmd, text=True, capture_output=True)
+        if proc.returncode == 0:
+            if proc.stdout:
+                print(proc.stdout, end="", file=sys.stderr, flush=True)
+            return cand
+        combined = (proc.stdout or "") + "\n" + (proc.stderr or "")
+        print(combined, file=sys.stderr, flush=True)
+        if any(k in combined.lower() for k in ("too many", "assignment", "limit", "already")):
+            print("[COLAB RECOVERY] Stopping stale/orphaned Colab sessions and retrying once...", file=sys.stderr, flush=True)
+            subprocess.run(["colab", "stop", "--all"], check=False)
+            time.sleep(3)
+            retry = subprocess.run(cmd, text=True, capture_output=True)
+            if retry.returncode == 0:
+                if retry.stdout:
+                    print(retry.stdout, end="", file=sys.stderr, flush=True)
+                return cand
+            combined = (retry.stdout or "") + "\n" + (retry.stderr or "")
+            print(combined, file=sys.stderr, flush=True)
+        if "503" in combined or "unavailable" in combined.lower():
+            print(f"[COLAB FALLBACK] {cand} unavailable (HTTP 503), trying next GPU...", file=sys.stderr, flush=True)
+            last_err = subprocess.CalledProcessError(proc.returncode, cmd, proc.stdout, proc.stderr)
+            continue
+        raise subprocess.CalledProcessError(proc.returncode, cmd, proc.stdout, proc.stderr)
+    if last_err:
+        raise last_err
+    raise RuntimeError("Failed to provision any Colab GPU")
 
 
 def upscale_single(args: argparse.Namespace) -> dict:
