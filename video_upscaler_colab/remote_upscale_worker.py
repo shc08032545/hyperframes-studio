@@ -84,7 +84,8 @@ def upscale_frame_tiled(img_bgr: np.ndarray, model, device, tile: int = 512, pad
     scale = int(getattr(model, "scale", 4) or 4)
     out = np.zeros((h * scale, w * scale, 3), dtype=np.uint8)
 
-    with torch.inference_mode():
+    use_amp = device.type == "cuda"
+    with torch.inference_mode(), torch.amp.autocast("cuda", dtype=torch.float16, enabled=use_amp):
         for y in range(0, h, tile):
             for x in range(0, w, tile):
                 y0 = max(0, y - pad)
@@ -93,8 +94,6 @@ def upscale_frame_tiled(img_bgr: np.ndarray, model, device, tile: int = 512, pad
                 x1 = min(w, x + tile + pad)
                 patch = img_rgb[y0:y1, x0:x1]
                 t = torch.from_numpy(patch).permute(2, 0, 1).unsqueeze(0).float().div_(255.0).to(device)
-                if device.type == "cuda":
-                    t = t.half()
                 pred = model(t).float().clamp_(0.0, 1.0)
                 pred_np = pred.squeeze(0).permute(1, 2, 0).mul_(255.0).round().byte().cpu().numpy()
 
@@ -107,24 +106,23 @@ def upscale_frame_tiled(img_bgr: np.ndarray, model, device, tile: int = 512, pad
     return cv2.cvtColor(out, cv2.COLOR_RGB2BGR)
 
 
-def main() -> None:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--input", required=True)
-    ap.add_argument("--output", required=True)
-    ap.add_argument("--model", default="general", choices=["general", "hq", "anime", "ffmpeg"])
-    ap.add_argument("--target", type=int, default=1080)
-    args = ap.parse_args()
-
-    in_path = Path(args.input)
-    out_path = Path(args.output)
+def run_upscale(
+    input_path: str | Path,
+    output_path: str | Path,
+    model_name: str = "general",
+    target: int = 1080,
+) -> dict:
+    in_path = Path(input_path)
+    out_path = Path(output_path)
     meta = probe_video(in_path)
     w, h, fps = meta["width"], meta["height"], meta["fps"]
-    out_w, out_h = compute_target_dims(w, h, args.target)
+    out_w, out_h = compute_target_dims(w, h, target)
     gpu_name = torch.cuda.get_device_name(0) if torch.cuda.is_available() else "CPU"
     vram_gb = round(torch.cuda.get_device_properties(0).total_memory / (1024**3), 1) if torch.cuda.is_available() else 0.0
+    print(f"[START] {in_path.name} ({w}x{h} -> {out_w}x{out_h} @ {fps:.2f}fps, ~{meta['nb_frames']} frames) | model={model_name} | GPU={gpu_name} ({vram_gb} GB)", flush=True)
 
     t0 = time.time()
-    if args.model == "ffmpeg" or not torch.cuda.is_available():
+    if model_name == "ffmpeg" or not torch.cuda.is_available():
         vf = f"hqdn3d=1.5:1.5:4:4,scale={out_w}:{out_h}:flags=lanczos,cas=0.35,eq=contrast=1.03:saturation=1.04"
         subprocess.run(
             [
@@ -137,12 +135,13 @@ def main() -> None:
         frames = meta["nb_frames"]
         engine = "ffmpeg_cinema_restore"
     else:
-        w_path = ensure_weight(args.model)
+        w_path = ensure_weight(model_name)
+        print(f"[WEIGHT OK] {w_path.name} ({w_path.stat().st_size / (1024*1024):.1f} MB)", flush=True)
         device = torch.device("cuda")
-        model = ModelLoader().load_from_file(str(w_path)).eval().to(device).half()
+        model = ModelLoader().load_from_file(str(w_path)).eval().to(device)
         scale = int(getattr(model, "scale", 4) or 4)
         sr_w, sr_h = w * scale, h * scale
-        engine = f"spandrel_{args.model}_fp16 ({gpu_name})"
+        engine = f"spandrel_{model_name}_fp16 ({gpu_name})"
 
         ff_cmd = [
             "ffmpeg", "-y", "-v", "error",
@@ -166,7 +165,7 @@ def main() -> None:
                 up_frame = upscale_frame_tiled(frame, model, device, tile=512, pad=24)
                 proc.stdin.write(up_frame.tobytes())
                 idx += 1
-                if idx % 60 == 0 or idx == total_f:
+                if idx % 30 == 0 or idx == total_f:
                     spd = idx / max(0.1, time.time() - t0)
                     print(f"[PROGRESS] {idx}/{total_f} ({100.0*idx/total_f:.1f}%) | {spd:.1f} fps", flush=True)
         finally:
@@ -193,6 +192,17 @@ def main() -> None:
         "size_mb": size_mb,
     }
     print("UPSCALE_RESULT_JSON=" + json.dumps(summary, ensure_ascii=False), flush=True)
+    return summary
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--input", required=True)
+    ap.add_argument("--output", required=True)
+    ap.add_argument("--model", default="general", choices=["general", "hq", "anime", "ffmpeg"])
+    ap.add_argument("--target", type=int, default=1080)
+    args = ap.parse_args()
+    run_upscale(args.input, args.output, args.model, args.target)
 
 
 if __name__ == "__main__":

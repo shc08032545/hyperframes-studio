@@ -60,31 +60,55 @@ def main() -> None:
         run_cmd(["colab", "upload", "-s", session, str(WORKER_SCRIPT), remote_worker])
         run_cmd(["colab", "upload", "-s", session, str(in_path), remote_in])
 
-        # 4. Run GPU upscaler on Colab
-        py_launch = (
-            "import subprocess, sys; "
-            f"subprocess.run([sys.executable, {remote_worker!r}, "
-            f"'--input', {remote_in!r}, '--output', {remote_out!r}, "
-            f"'--model', {args.model!r}, '--target', {str(args.target)!r}], check=True)"
+        # 4. Run GPU upscaler directly in-kernel via -f launcher with --timeout 600 (live streaming progress!)
+        launcher_code = (
+            "import sys\n"
+            "sys.path.insert(0, '/content')\n"
+            "import remote_upscale_worker\n"
+            f"remote_upscale_worker.run_upscale({remote_in!r}, {remote_out!r}, {args.model!r}, {args.target})\n"
         )
-        proc = subprocess.run(
-            ["colab", "exec", "-s", session],
-            input=py_launch,
-            text=True,
-            capture_output=True,
-            check=True,
-        )
-        print(proc.stdout, file=sys.stderr, flush=True)
+        launcher_path = OUT_DIR / f".launch_{session}.py"
+        launcher_path.write_text(launcher_code, encoding="utf-8")
+        try:
+            proc = subprocess.run(
+                ["colab", "exec", "-s", session, "--timeout", "600", "-f", str(launcher_path)],
+                text=True,
+                capture_output=True,
+            )
+        finally:
+            launcher_path.unlink(missing_ok=True)
+
+        if proc.stdout:
+            print(proc.stdout, file=sys.stderr, flush=True)
+        if proc.stderr:
+            print(proc.stderr, file=sys.stderr, flush=True)
+        if proc.returncode != 0:
+            raise SystemExit(f"Remote upscale failed (exit {proc.returncode})")
 
         # 5. Download finished 1080p MP4 back to VM
         run_cmd(["colab", "download", "-s", session, remote_out, str(out_path)])
 
-        result = {"ok": True, "local_output_path": str(out_path)}
+        # 6. Local integrity & decode verification
+        probe = json.loads(
+            subprocess.check_output(
+                ["ffprobe", "-v", "error", "-select_streams", "v:0",
+                 "-show_entries", "stream=width,height,nb_frames,duration",
+                 "-show_entries", "format=duration,size", "-of", "json", str(out_path)],
+                text=True,
+            )
+        )
+        subprocess.run(["ffmpeg", "-v", "error", "-i", str(out_path), "-f", "null", "-"], check=True)
+
+        result = {"ok": True, "local_output_path": str(out_path), "verified_decode_errors": 0}
         for line in proc.stdout.splitlines():
             if line.startswith("UPSCALE_RESULT_JSON="):
                 parsed = json.loads(line.split("=", 1)[1])
                 result.update(parsed)
                 result["local_output_path"] = str(out_path)
+        st = probe["streams"][0]
+        result["verified_resolution"] = f"{st['width']}x{st['height']}"
+        result["verified_duration_sec"] = round(float(probe["format"]["duration"]), 2)
+        result["verified_size_mb"] = round(out_path.stat().st_size / (1024 * 1024), 2)
         print(json.dumps(result, ensure_ascii=False, indent=2))
     finally:
         # ALWAYS release Colab GPU VM so zero compute units are wasted!
