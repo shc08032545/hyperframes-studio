@@ -239,17 +239,22 @@ def run_remote_worker(session: str, worker_args: list[str], timeout: int = 1200)
             )
             assert proc.stdout is not None
             lines: list[str] = []
+            lost_conn = False
             for line in proc.stdout:
                 lines.append(line)
                 print(line, end="", file=sys.stderr, flush=True)
+                if "RuntimeError: Connection was lost" in line:
+                    lost_conn = True
+                    proc.kill()
+                    break
             rc = proc.wait()
-            if rc == 0:
+            if rc == 0 and not lost_conn:
                 return rc, lines
-            if attempt == 1 and "Connection was lost" in "".join(lines):
-                print("[COLAB RETRY] Transient websocket disconnect; retrying in 3s...", file=sys.stderr, flush=True)
+            if attempt == 1 and (lost_conn or "Connection was lost" in "".join(lines)):
+                print("[COLAB RETRY] Transient websocket disconnect; killed hung client & retrying in 3s...", file=sys.stderr, flush=True)
                 time.sleep(3)
                 continue
-            return rc, lines
+            return rc if rc != 0 else 1, lines
         return 1, []
     finally:
         tmp_path.unlink(missing_ok=True)
