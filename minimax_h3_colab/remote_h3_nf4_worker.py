@@ -146,7 +146,9 @@ def main() -> None:
 
         props = torch.cuda.get_device_properties(0)
         vram_gb = round(props.total_memory / (1024 ** 3), 2)
-        dtype = torch.bfloat16 if props.major >= 8 else torch.float16
+        if props.major < 8:
+            print("[WARN] GPU SM < 8.0 (e.g. T4) lacks native BF16 tensor cores; MiniMax-H3 overflows FP16 -> forcing BF16 emulation (slower) or use L4/A100!", flush=True)
+        dtype = torch.bfloat16
         state.update({"gpu": props.name, "vram_gb": vram_gb, "dtype": str(dtype), "bitsandbytes": bitsandbytes.__version__})
 
         if args.check_only:
@@ -173,7 +175,7 @@ def main() -> None:
 
         proc_dir = prepare_processor_dir()
 
-        # Use CPU offload when host RAM >= 40 GB (Colab L4 53GB / T4 High-RAM 51GB) for much faster streaming than disk!
+        # Use CPU offload when host RAM >= 45 GB (Colab L4 53GB / T4 High-RAM 51GB) for much faster streaming than disk!
         ram_gb = 0.0
         for line in Path("/proc/meminfo").read_text().splitlines():
             if line.startswith("MemTotal:"):
@@ -248,6 +250,13 @@ def main() -> None:
         video, audio = pipe(**call_kwargs)
         dt_gen = round(time.time() - t_gen, 1)
 
+        # Guard against NaN / all-black frames before writing
+        import numpy as np
+        mid_frame = np.asarray(video[len(video) // 2], dtype=np.float32)
+        mean_luma = float(mid_frame.mean())
+        if mean_luma < 1.0:
+            raise RuntimeError(f"Generated video frames are black (mean_luma={mean_luma:.3f}); ensure native BF16 GPU (L4/A100)!")
+
         args.output.parent.mkdir(parents=True, exist_ok=True)
         write_video_audio(
             video=video,
@@ -262,13 +271,14 @@ def main() -> None:
             "ok": True,
             "output": str(args.output),
             "bytes": out_bytes,
+            "mean_luma": round(mean_luma, 2),
             "resolution": f"{width}x{height}",
             "num_frames": num_frames,
             "fps": 24,
             "audio_sample_rate": 32000,
             "gen_elapsed_sec": dt_gen,
             "total_elapsed_sec": round(time.time() - state["started_at"], 1),
-            "msg": f"Done in {dt_gen}s ({out_bytes/1e6:.2f} MB)",
+            "msg": f"Done in {dt_gen}s ({out_bytes/1e6:.2f} MB, luma={mean_luma:.1f})",
         })
         write_progress(args.progress_file, state)
         print("H3_NF4_RESULT_JSON=" + json.dumps(state, ensure_ascii=False), flush=True)

@@ -84,7 +84,8 @@ def colab_exec_safe(session: str, code: str, timeout: int = 90) -> tuple[int, st
 
 
 def provision_gpu(session: str, gpu: str) -> str:
-    cascade = ["L4", "A100", "T4"]
+    # MiniMax-H3 requires native BF16 (SM >= 8.0: L4 / A100); FP16 on Turing T4 overflows to NaN.
+    cascade = ["L4", "A100"]
     order = [gpu] + [g for g in cascade if g != gpu]
     last_err: Exception | None = None
     for cand in order:
