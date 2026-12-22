@@ -273,7 +273,9 @@ def main() -> None:
 
             aspect = job.get("aspect") or args.aspect
             w, h = ASPECT_SIZES.get(aspect, (768, 1344))
-            if args.width > 0 and args.height > 0:
+            if job.get("width") and job.get("height"):
+                w, h = int(job["width"]), int(job["height"])
+            elif args.width > 0 and args.height > 0:
                 w, h = args.width, args.height
             seed = int(job.get("seed", args.seed + idx - 1))
             neg = job.get("negative", args.negative)
