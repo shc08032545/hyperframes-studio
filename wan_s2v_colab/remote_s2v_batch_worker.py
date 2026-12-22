@@ -224,7 +224,7 @@ def main() -> None:
 
         t_load = time.time()
         vram_gb = props.total_memory / (1024 ** 3)
-        vae_dtype = torch.bfloat16 if props.major >= 8 else torch.float32
+        vae_dtype = torch.bfloat16 if props.major >= 8 else torch.float16
         vae = AutoencoderKLWan.from_pretrained(args.base_model_id, subfolder="vae", dtype=vae_dtype)
         vae.enable_tiling()
         turbo_tx = WanTransformer3DModel.from_pretrained(args.turbo_model_id, subfolder="transformer", dtype=dtype)
@@ -287,6 +287,10 @@ def main() -> None:
                         guidance_scale=args.guidance,
                         generator=gen,
                     ).frames[0]
+                    import numpy as np
+                    mid_arr = np.asarray(frames[len(frames) // 2], dtype=np.float32)
+                    if np.isnan(mid_arr).any() or float(mid_arr.mean()) < 0.01:
+                        raise RuntimeError(f"NaN or black frames detected on SCENE {sc_num:02d} beat {b_idx+1} (mean={float(np.nanmean(mid_arr)):.4f})")
                     export_to_video(frames, str(beat_clip), fps=args.fps)
                     del frames, emb
                     torch.cuda.empty_cache()
