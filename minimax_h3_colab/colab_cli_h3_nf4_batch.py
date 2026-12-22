@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Host Orchestrator for VRAM-Resident Batch MiniMax-H3-NF4 (24fps + 32 kHz Stereo Audio) on Google Colab L4 / A100.
+Host Orchestrator for VRAM-Resident Batch MiniMax-H3-NF4 (24fps + 32 kHz Stereo Audio) on Google Colab A100 / L4.
 
 Features:
-  - Reuses an existing L4/A100 session (--session) or provisions a fresh L4/A100 GPU
-  - Optionally cleans ComfyUI / Krea 2 caches on reused sessions to free disk space
+  - Provisions A100/L4 or attaches (--attach) to an already-running detached worker across 8-minute waves
   - Streams each finished MP4 back to local disk and uploads immediately to Google Drive
+  - Live Telegram status updates (--bot / --status-chat / --status-msg)
   - Resume-safe: skips scenes already saved locally (> 100 KB)
-  - Always stops Colab GPU cleanly on exit unless --keep-session is specified
+  - Gracefully hands off on --max-runtime-sec without stopping GPU; auto-stops GPU on completion or error
 """
 from __future__ import annotations
 
@@ -24,7 +24,25 @@ from typing import Any
 
 BASE_DIR = Path(__file__).resolve().parent
 WORKER_SCRIPT = BASE_DIR / "remote_h3_nf4_batch_worker.py"
+BRIDGE_DIR = Path("/home/antigravity/shc08032545/antigravity-telegram-bridge")
 COLAB_BIN = shutil.which("colab") or "/opt/pyenv/shims/colab"
+
+
+def update_telegram_status(bot_id: str | None, chat_id: str | None, msg_id: str | None, text: str) -> None:
+    if not (bot_id and chat_id and msg_id):
+        return
+    try:
+        subprocess.run(
+            ["node", "dist/relay/send-reply.js", "--bot", str(bot_id), "--chat", str(chat_id), "--edit", str(msg_id), "--file", "/dev/stdin"],
+            cwd=str(BRIDGE_DIR),
+            input=text,
+            text=True,
+            timeout=15,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+    except Exception:
+        pass
 
 
 def safe_stop(session: str) -> None:
@@ -81,10 +99,9 @@ def colab_exec_safe(session: str, code: str, timeout: int = 90) -> tuple[int, st
 
 
 def provision_bf16_gpu(session: str, preferred: str) -> str:
-    cascade = ["L4", "A100"]
-    order = [preferred] + [g for g in cascade if g != preferred]
+    cascade = ["A100", "L4"] if preferred == "A100" else ["L4", "A100"]
     last_err: Exception | None = None
-    for cand in order:
+    for cand in cascade:
         cmd = [COLAB_BIN, "new", "-s", session, "--gpu", cand]
         print(f"[CMD] {' '.join(cmd)}", file=sys.stderr, flush=True)
         try:
@@ -105,7 +122,16 @@ def provision_bf16_gpu(session: str, preferred: str) -> str:
         last_err = subprocess.CalledProcessError(proc.returncode, cmd, proc.stdout, proc.stderr)
     if last_err:
         raise last_err
-    raise RuntimeError("No BF16 Colab GPU (L4/A100) currently available")
+    raise RuntimeError("No BF16 Colab GPU (A100/L4) currently available")
+
+
+def gdrive_ls_names(folder_id: str) -> set[str]:
+    try:
+        out = subprocess.check_output(["gdrive", "readonly", "ls", folder_id, "--json"], text=True, timeout=30)
+        items = json.loads(out) if out.strip() else []
+        return {it["name"] for it in items if it.get("mimeType") != "application/vnd.google-apps.folder"}
+    except Exception:
+        return set()
 
 
 def upload_to_drive(local_path: Path, folder_id: str) -> str:
@@ -121,7 +147,7 @@ def upload_to_drive(local_path: Path, folder_id: str) -> str:
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Batch MiniMax-H3-NF4 on Colab L4 / A100")
+    ap = argparse.ArgumentParser(description="Batch MiniMax-H3-NF4 on Colab A100 / L4")
     ap.add_argument("--manifest", type=Path, required=True)
     ap.add_argument("--out-dir", type=Path, required=True)
     ap.add_argument("--drive-folder-id", default=None)
@@ -129,97 +155,87 @@ def main() -> None:
     ap.add_argument("--quality", default="fast", choices=["fast", "hd"])
     ap.add_argument("--duration", type=float, default=10.0)
     ap.add_argument("--steps", type=int, default=20)
-    ap.add_argument("--pruned", action="store_true", default=True)
     ap.add_argument("--full-dit", action="store_true", help="Use full 31B NF4 DiT instead of pruned 20B")
-    ap.add_argument("--gpu", default="L4", choices=["L4", "A100"])
-    ap.add_argument("--session", default=None, help="Reuse an existing L4/A100 Colab session")
-    ap.add_argument("--cleanup-comfy", action="store_true", help="Free ComfyUI/Krea2 disk cache on reused session")
+    ap.add_argument("--gpu", default="A100", choices=["A100", "L4"])
+    ap.add_argument("--session", default=None)
+    ap.add_argument("--attach", action="store_true", help="Attach to an already-running detached batch worker")
     ap.add_argument("--keep-session", action="store_true")
-    ap.add_argument("--limit", type=int, default=0, help="Optional max number of pending clips to run (0 = all)")
-    ap.add_argument("--max-runtime-sec", type=int, default=14400)
+    ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--max-runtime-sec", type=int, default=480)
+    ap.add_argument("--bot", default=None)
+    ap.add_argument("--status-chat", default=None)
+    ap.add_argument("--status-msg", default=None)
     args = ap.parse_args()
 
     use_pruned = not args.full_dit
     args.out_dir.mkdir(parents=True, exist_ok=True)
     all_jobs: list[dict[str, Any]] = json.loads(args.manifest.read_text(encoding="utf-8"))
 
-    pending: list[dict[str, Any]] = []
-    for job in all_jobs:
-        dst = args.out_dir / job["output_filename"]
-        if dst.exists() and dst.stat().st_size > 100_000:
-            print(f"[SKIP] Already local: {job['output_filename']}", file=sys.stderr, flush=True)
-            continue
-        pending.append(job)
-
-    if args.limit > 0:
-        pending = pending[: args.limit]
-
-    if not pending:
-        print(json.dumps({"ok": True, "message": "All clips already generated locally", "total": len(all_jobs)}, ensure_ascii=False, indent=2))
-        return
-
-    created_new = args.session is None
     session = args.session or f"h3batch-{uuid.uuid4().hex[:6]}"
     actual_gpu = args.gpu
     stopped = False
+    timed_out_window = False
     t0 = time.time()
 
+    existing_drive: set[str] = gdrive_ls_names(args.drive_folder_id) if args.drive_folder_id else set()
+
     try:
-        if created_new:
+        if not args.attach:
+            pending: list[dict[str, Any]] = []
+            for job in all_jobs:
+                dst = args.out_dir / job["output_filename"]
+                if dst.exists() and dst.stat().st_size > 100_000:
+                    print(f"[SKIP] Already local: {job['output_filename']}", file=sys.stderr, flush=True)
+                    continue
+                pending.append(job)
+            if args.limit > 0:
+                pending = pending[: args.limit]
+            if not pending:
+                print(json.dumps({"ok": True, "completed_all": True, "message": "All clips already local", "total": len(all_jobs)}, ensure_ascii=False, indent=2))
+                return
+
             actual_gpu = provision_bf16_gpu(session, args.gpu)
 
-        if args.cleanup_comfy:
             colab_exec_safe(
                 session,
-                "import shutil, os, subprocess\n"
-                "subprocess.run(['pkill', '-f', 'ComfyUI/main.py'], check=False)\n"
-                "for p in ('/content/ComfyUI', '/content/krea2_out', '/root/.cache/huggingface/hub/models--Comfy-Org--Krea-2', '/root/.cache/huggingface/hub/models--gokaygokay--Krea-2-Realism-LoRA'):\n"
-                "    shutil.rmtree(p, ignore_errors=True)\n"
-                "print('CLEANED_OK')\n",
-                timeout=60,
+                "import os\nos.makedirs('/content/h3_kf', exist_ok=True)\nos.makedirs('/content/h3_batch_out', exist_ok=True)\nprint('DIRS_OK')\n",
+                timeout=30,
             )
+            subprocess.run([COLAB_BIN, "upload", "-s", session, str(WORKER_SCRIPT), "/content/remote_h3_nf4_batch_worker.py"], check=True)
 
-        colab_exec_safe(
-            session,
-            "import os\nos.makedirs('/content/h3_kf', exist_ok=True)\nos.makedirs('/content/h3_batch_out', exist_ok=True)\nprint('DIRS_OK')\n",
-            timeout=30,
-        )
+            remote_jobs: list[dict[str, Any]] = []
+            for job in pending:
+                kf_local = Path(job["keyframe_local"])
+                if not kf_local.exists():
+                    raise FileNotFoundError(f"Missing keyframe: {kf_local}")
+                kf_remote = f"/content/h3_kf/scene_{int(job['scene_num']):02d}.png"
+                subprocess.run([COLAB_BIN, "upload", "-s", session, str(kf_local), kf_remote], check=True)
+                rj = dict(job)
+                rj["keyframe_remote"] = kf_remote
+                remote_jobs.append(rj)
 
-        subprocess.run([COLAB_BIN, "upload", "-s", session, str(WORKER_SCRIPT), "/content/remote_h3_nf4_batch_worker.py"], check=True)
+            with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as tf:
+                json.dump(remote_jobs, tf, ensure_ascii=False, indent=2)
+                local_rmanifest = Path(tf.name)
+            try:
+                subprocess.run([COLAB_BIN, "upload", "-s", session, str(local_rmanifest), "/content/h3_batch_manifest.json"], check=True)
+            finally:
+                local_rmanifest.unlink(missing_ok=True)
 
-        remote_jobs: list[dict[str, Any]] = []
-        for idx, job in enumerate(pending, 1):
-            kf_local = Path(job["keyframe_local"])
-            if not kf_local.exists():
-                raise FileNotFoundError(f"Missing keyframe: {kf_local}")
-            kf_remote = f"/content/h3_kf/scene_{int(job['scene_num']):02d}.png"
-            subprocess.run([COLAB_BIN, "upload", "-s", session, str(kf_local), kf_remote], check=True)
-            rj = dict(job)
-            rj["keyframe_remote"] = kf_remote
-            remote_jobs.append(rj)
+            remote_cmd = [
+                "python3", "/content/remote_h3_nf4_batch_worker.py",
+                "--manifest", "/content/h3_batch_manifest.json",
+                "--out-dir", "/content/h3_batch_out",
+                "--aspect", args.aspect,
+                "--quality", args.quality,
+                "--duration", str(args.duration),
+                "--steps", str(args.steps),
+                "--progress-file", "/content/h3_batch_progress.json",
+            ]
+            if use_pruned:
+                remote_cmd.append("--pruned")
 
-        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as tf:
-            json.dump(remote_jobs, tf, ensure_ascii=False, indent=2)
-            local_rmanifest = Path(tf.name)
-        try:
-            subprocess.run([COLAB_BIN, "upload", "-s", session, str(local_rmanifest), "/content/h3_batch_manifest.json"], check=True)
-        finally:
-            local_rmanifest.unlink(missing_ok=True)
-
-        remote_cmd = [
-            "python3", "/content/remote_h3_nf4_batch_worker.py",
-            "--manifest", "/content/h3_batch_manifest.json",
-            "--out-dir", "/content/h3_batch_out",
-            "--aspect", args.aspect,
-            "--quality", args.quality,
-            "--duration", str(args.duration),
-            "--steps", str(args.steps),
-            "--progress-file", "/content/h3_batch_progress.json",
-        ]
-        if use_pruned:
-            remote_cmd.append("--pruned")
-
-        launch_code = f"""
+            launch_code = f"""
 import os, subprocess, sys
 for p in ('/content/h3_batch_progress.json', '/content/h3_batch.log'):
     if os.path.exists(p): os.remove(p)
@@ -229,70 +245,106 @@ logf = open('/content/h3_batch.log', 'w')
 proc = subprocess.Popen(cmd, stdout=logf, stderr=subprocess.STDOUT, start_new_session=True)
 print('LAUNCHED_PID=' + str(proc.pid))
 """
-        rc, out = colab_exec_safe(session, launch_code, timeout=60)
-        if rc != 0 or "LAUNCHED_PID=" not in out:
-            raise RuntimeError(f"Failed launching H3 batch worker: {out}")
+            rc, out = colab_exec_safe(session, launch_code, timeout=60)
+            if rc != 0 or "LAUNCHED_PID=" not in out:
+                raise RuntimeError(f"Failed launching H3 batch worker: {out}")
+            print(out.strip(), file=sys.stderr, flush=True)
 
-        downloaded: set[str] = set()
-        uploaded_drive: list[str] = []
+        synced: set[str] = set()
+        for existing_local in args.out_dir.glob("SCENE_*.mp4"):
+            if existing_local.stat().st_size > 100_000:
+                if not args.drive_folder_id or existing_local.name in existing_drive:
+                    synced.add(existing_local.name)
+
+        last_msg = ""
         final_state: dict[str, Any] = {}
 
-        while time.time() - t0 < args.max_runtime_sec:
-            time.sleep(30)
+        while True:
+            if time.time() - t0 >= args.max_runtime_sec:
+                timed_out_window = True
+                print(f"[WINDOW] Reached {args.max_runtime_sec}s cap — exiting cleanly to re-attach!", file=sys.stderr, flush=True)
+                break
+
+            time.sleep(25)
             poll_code = """
 import json
 from pathlib import Path
 p = Path('/content/h3_batch_progress.json')
+lg = Path('/content/h3_batch.log')
 st = json.loads(p.read_text()) if p.exists() else {'status': 'starting'}
-print('H3_BATCH_POLL=' + json.dumps(st, ensure_ascii=False))
+tail = lg.read_text(errors='ignore').splitlines()[-3:] if lg.exists() else []
+print('H3_BATCH_POLL=' + json.dumps({'state': st, 'tail': tail}, ensure_ascii=False))
 """
-            _, pout = colab_exec_safe(session, poll_code, timeout=45)
-            st = None
+            prc, pout = colab_exec_safe(session, poll_code, timeout=45)
+            parsed = None
             for line in pout.splitlines():
                 if line.strip().startswith("H3_BATCH_POLL="):
-                    st = json.loads(line.strip().split("=", 1)[1])
-            if not st:
+                    parsed = json.loads(line.strip().split("=", 1)[1])
+            if not parsed:
+                print(f"[POLL WARN] empty poll rc={prc}, retrying...", file=sys.stderr, flush=True)
                 continue
 
-            print(
-                f"[H3-BATCH] {st.get('status')} {st.get('done', 0)}/{st.get('total', len(pending))} | {st.get('current', '')}",
-                file=sys.stderr,
-                flush=True,
-            )
+            st = parsed["state"]
+            tail = parsed.get("tail") or []
+            status = st.get("status")
+            done = int(st.get("done", 0))
+            total = int(st.get("total", len(all_jobs)))
+            cur = st.get("current") or ""
+            gpu_name = st.get("gpu") or actual_gpu
 
-            # Stream-download any newly completed clips immediately!
             for item in st.get("completed_files", []):
                 fn = item["filename"]
-                if fn in downloaded:
+                if fn in synced:
                     continue
                 local_dst = args.out_dir / fn
-                subprocess.run([COLAB_BIN, "download", "-s", session, f"/content/h3_batch_out/{fn}", str(local_dst)], check=True)
-                downloaded.add(fn)
-                print(f"[SAVED] {local_dst} ({local_dst.stat().st_size/1e6:.2f} MB)", file=sys.stderr, flush=True)
-                if args.drive_folder_id:
-                    upload_to_drive(local_dst, args.drive_folder_id)
-                    uploaded_drive.append(fn)
-                    print(f"[DRIVE] Uploaded {fn}", file=sys.stderr, flush=True)
+                try:
+                    if not local_dst.exists() or local_dst.stat().st_size < 100_000:
+                        subprocess.run([COLAB_BIN, "download", "-s", session, f"/content/h3_batch_out/{fn}", str(local_dst)], check=True, timeout=90)
+                    if args.drive_folder_id and fn not in existing_drive:
+                        upload_to_drive(local_dst, args.drive_folder_id)
+                        existing_drive.add(fn)
+                    synced.add(fn)
+                    print(f"[SYNCED] {fn} ({local_dst.stat().st_size/1e6:.2f} MB, luma={item.get('mean_luma')}, {item.get('elapsed_sec')}s) -> local + Drive", file=sys.stderr, flush=True)
+                except Exception as exc:
+                    print(f"[SYNC WARN] {fn}: {exc}", file=sys.stderr, flush=True)
 
-            if st.get("status") in ("completed", "error"):
+            print(f"[H3-BATCH] {status} {done}/{total} synced={len(synced)} | {cur} | tail={tail[-1] if tail else ''}", file=sys.stderr, flush=True)
+
+            started_at = st.get("started_at") or t0
+            elapsed_min = round((time.time() - started_at) / 60.0, 1)
+            eta_str = f" • ETA ~{round((elapsed_min / done) * (total - done), 1)} นาที" if done > 0 and total > done else ""
+            msg_txt = (
+                f"🎥 **มองโกลบุกแบกแดด EP.2 — MiniMax-H3-NF4 (วิดีโอ 24fps + เสียง 32 kHz)**\n"
+                f"• Colab **{gpu_name}** (`{session}` • `{st.get('resolution','480x832')}` • 10.13 วิ/ฉาก)\n"
+                f"• เสร็จแล้ว **{done}/{total} ฉาก** (อัปขึ้น Drive แล้ว {len(synced)} ฉาก • {elapsed_min} นาที{eta_str})\n"
+                f"• กำลังทำ: `{cur}`"
+            )
+            if msg_txt != last_msg:
+                update_telegram_status(args.bot, args.status_chat, args.status_msg, msg_txt)
+                last_msg = msg_txt
+
+            if status in ("completed", "error"):
                 final_state = st
                 break
 
-        if not args.keep_session:
+        if not timed_out_window and final_state.get("status") != "completed":
+            raise RuntimeError(f"MiniMax-H3-NF4 batch failed: {final_state.get('error')}")
+
+        if not timed_out_window and not args.keep_session:
             safe_stop(session)
             stopped = True
 
         print(
             json.dumps(
                 {
-                    "ok": final_state.get("status") == "completed",
+                    "ok": True,
+                    "completed_all": not timed_out_window,
                     "gpu": actual_gpu,
                     "session": session,
-                    "downloaded_count": len(downloaded),
-                    "uploaded_drive_count": len(uploaded_drive),
+                    "kept_alive": bool(args.keep_session or timed_out_window),
+                    "synced_count": len(synced),
+                    "done": final_state.get("done", len(synced)),
                     "failed": final_state.get("failed", []),
-                    "worker_status": final_state.get("status", "timeout"),
-                    "worker_error": final_state.get("error"),
                     "wall_elapsed_sec": round(time.time() - t0, 1),
                     "colab_usage_after": get_colab_usage(),
                 },
@@ -300,10 +352,8 @@ print('H3_BATCH_POLL=' + json.dumps(st, ensure_ascii=False))
                 indent=2,
             )
         )
-        if final_state.get("status") != "completed":
-            sys.exit(1)
     finally:
-        if not args.keep_session and not stopped:
+        if not args.keep_session and not stopped and not timed_out_window:
             safe_stop(session)
 
 
