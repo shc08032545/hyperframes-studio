@@ -223,7 +223,9 @@ def main() -> None:
         write_progress(args.progress_file, state)
 
         t_load = time.time()
-        vae = AutoencoderKLWan.from_pretrained(args.base_model_id, subfolder="vae", dtype=torch.bfloat16)
+        vram_gb = props.total_memory / (1024 ** 3)
+        vae_dtype = torch.bfloat16 if props.major >= 8 else torch.float32
+        vae = AutoencoderKLWan.from_pretrained(args.base_model_id, subfolder="vae", dtype=vae_dtype)
         vae.enable_tiling()
         turbo_tx = WanTransformer3DModel.from_pretrained(args.turbo_model_id, subfolder="transformer", dtype=dtype)
         pipe = WanImageToVideoPipeline.from_pretrained(
@@ -233,10 +235,13 @@ def main() -> None:
             text_encoder=None,
             dtype=dtype,
         )
-        pipe.to("cuda")
+        if vram_gb >= 18.0:
+            pipe.to("cuda")
+        else:
+            pipe.enable_model_cpu_offload()
         print(
-            f"[PHASE 2] Loaded Turbo Transformer + VAE resident on GPU in {time.time()-t_load:.1f}s "
-            f"| VRAM alloc={torch.cuda.memory_allocated()/1e9:.2f}GB",
+            f"[PHASE 2] Loaded Turbo Transformer + VAE on {props.name} ({vram_gb:.1f}GB VRAM) in {time.time()-t_load:.1f}s "
+            f"| vae_dtype={vae_dtype} resident={vram_gb >= 18.0} alloc={torch.cuda.memory_allocated()/1e9:.2f}GB",
             flush=True,
         )
 
