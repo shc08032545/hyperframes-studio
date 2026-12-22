@@ -113,7 +113,7 @@ def gdrive_upload_or_update(local_path: Path, parent_id: str, existing: dict[str
         subprocess.check_output(["gdrive", "mutate", "update", fid, str(local_path)], text=True)
         return fid
     out = subprocess.check_output(["gdrive", "mutate", "upload", str(local_path), "--parent", parent_id, "--json"], text=True)
-    fid = json.loads(out)["id"]
+    fid = json.loads(out)["id"] if out.strip().startswith("{") else local_path.name
     existing[local_path.name] = fid
     return fid
 
@@ -268,9 +268,10 @@ print('POLL_JSON=' + json.dumps({'state': state, 'tail': tail}, ensure_ascii=Fal
             else:
                 eta_str = ""
 
+            gpu_name = st.get("gpu") or "Colab GPU"
             msg_txt = (
-                f"🎬 **มองโกลบุกแบกแดด EP.2 — Step 4: S2V (`Wan2.2-TI2V-5B`)**\n"
-                f"• Colab **NVIDIA L4** (`{session}` • `{args.width}×{args.height}` • 24fps × 10 วิ)\n"
+                f"🎬 **มองโกลบุกแบกแดด EP.2 (Krea 2) — Step 3: S2V (`Wan2.2-TI2V-5B`)**\n"
+                f"• Colab **{gpu_name}** (`{session}` • `{args.width}×{args.height}` • 24fps × 10 วิ)\n"
                 f"• เสร็จแล้ว **{done}/{total} ฉาก** (อัปขึ้น Drive แล้ว {len(synced_files)} ฉาก • {elapsed_min} นาที{eta_str})\n"
                 f"• กำลังเรนเดอร์: `{cur}`"
             )
