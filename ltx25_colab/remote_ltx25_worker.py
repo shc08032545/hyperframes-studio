@@ -747,7 +747,18 @@ def main() -> None:
                 seed=seed,
                 filename_prefix=prefix,
             )
-            raw_mp4 = execute_comfy_prompt(wf, prefix=prefix)
+            try:
+                raw_mp4 = execute_comfy_prompt(wf, prefix=prefix)
+            except Exception as comfy_exc:
+                # Auto-recover once if ComfyUI died (e.g. RAM spike) without losing 43GB cached weights!
+                if "Connection refused" in str(comfy_exc) or "URLError" in type(comfy_exc).__name__:
+                    print(f"[RECOVER] ComfyUI dropped ({comfy_exc}); restarting ComfyUI and retrying {job_id}...", flush=True)
+                    stop_comfy(comfy_proc)
+                    time.sleep(3)
+                    comfy_proc = start_comfy(lowvram=(vram_gb < lowvram_thresh))
+                    raw_mp4 = execute_comfy_prompt(wf, prefix=prefix)
+                else:
+                    raise
             gen_sec = round(time.time() - t_job, 1)
 
             # Save pristine untouched raw last frame BEFORE any 1080p scaling/re-encode for Part B chaining!
@@ -756,6 +767,12 @@ def main() -> None:
                 "ffmpeg", "-y", "-v", "error", "-sseof", "-0.06",
                 "-i", str(raw_mp4), "-update", "1", "-frames:v", "1", str(out_path.with_suffix(".raw_lastframe.png")),
             ])
+
+            # Flush ComfyUI RAM/VRAM cache after every job so 51GB system RAM never triggers Linux OOM-killer!
+            try:
+                http_json("http://127.0.0.1:8188/api/free", {"unload_models": True, "free_memory": True}, timeout=15)
+            except Exception:
+                pass
 
             if use_native_1080:
                 finalize_native_1080p(raw_mp4, out_path, target_w, target_h)
@@ -767,10 +784,6 @@ def main() -> None:
                     "msg": f"[{idx}/{len(jobs)}] Real-ESRGAN GPU -> exact {target_w}x{target_h} for {job_id}...",
                 })
                 write_progress(args.progress_file, state)
-                try:
-                    http_json("http://127.0.0.1:8188/api/free", {"unload_models": False, "free_memory": True}, timeout=10)
-                except Exception:
-                    pass
                 upscale_batch_realesrgan_1080p([(raw_mp4, out_path, target_w, target_h)])
             else:
                 finalize_optical_1080p(raw_mp4, out_path, target_w, target_h)
