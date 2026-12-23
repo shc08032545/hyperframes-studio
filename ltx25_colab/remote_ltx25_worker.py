@@ -378,7 +378,29 @@ def finalize_native_1080p(raw_mp4: Path, out_mp4: Path, target_w: int, target_h:
     subprocess.check_call([
         "ffmpeg", "-y", "-v", "error", "-i", str(raw_mp4),
         "-vf", vf,
-        "-c:v", "libx264", "-crf", "17", "-preset", "medium", "-pix_fmt", "yuv420p",
+        "-c:v", "libx264", "-crf", "15", "-preset", "medium", "-pix_fmt", "yuv420p",
+        "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
+        str(out_mp4),
+    ])
+
+
+def finalize_optical_1080p(raw_mp4: Path, out_mp4: Path, target_w: int, target_h: int) -> None:
+    """
+    Clean optical 1080p scaling for sharp LTX-2.5 704x1280 cinema footage (1.5x Lanczos + gentle unsharp
+    + subtle organic 35mm film grain @ CRF 15). Preserves 100% of skin/armor/stone micro-texture with
+    ZERO waxy/oil-painting/cartoon halos caused by Real-ESRGAN x4v3 denoising.
+    """
+    out_mp4.parent.mkdir(parents=True, exist_ok=True)
+    vf = (
+        f"scale={target_w}:{target_h}:force_original_aspect_ratio=increase:flags=lanczos,"
+        f"crop={target_w}:{target_h},"
+        f"unsharp=3:3:0.35:3:3:0.0,"
+        f"noise=alls=2:allf=t"
+    )
+    subprocess.check_call([
+        "ffmpeg", "-y", "-v", "error", "-i", str(raw_mp4),
+        "-vf", vf,
+        "-c:v", "libx264", "-crf", "15", "-preset", "medium", "-pix_fmt", "yuv420p",
         "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
         str(out_mp4),
     ])
@@ -620,18 +642,19 @@ def main() -> None:
             min_vram_native = 38.0 if max_frames > 160 else 22.0
             use_native_1080 = vram_gb >= min_vram_native
 
-        pipeline_label = "native_1080p" if use_native_1080 else "esrgan_1080p"
+        pipeline_label = "native_1080p" if use_native_1080 else ("esrgan_1080p" if args.render_mode == "t4_esrgan1080" else "optical_1080p")
+        use_esrgan = (args.render_mode == "t4_esrgan1080")
         state.update({"gpu": props.name, "vram_gb": vram_gb, "max_frames": max_frames, "pipeline": pipeline_label})
         write_progress(args.progress_file, state)
 
         state.update({"total_jobs": len(jobs), "msg": f"Installing dependencies ({pipeline_label})..."})
         write_progress(args.progress_file, state)
-        ensure_comfy_and_deps(need_upscaler=(not use_native_1080))
+        ensure_comfy_and_deps(need_upscaler=use_esrgan)
 
         state.update({"status": "downloading", "msg": "Downloading ungated unsloth/LTX-2.5-GGUF (43 GB)..."})
         write_progress(args.progress_file, state)
         download_ltx25_weights()
-        if not use_native_1080:
+        if use_esrgan:
             ensure_realesrgan_weight()
 
         state.update({"status": "starting_comfy", "msg": f"Starting headless ComfyUI on {props.name} ({vram_gb} GB VRAM)..."})
@@ -680,13 +703,17 @@ def main() -> None:
             img_name: str | None = None
             if job.get("chain_from_video"):
                 prev_vid = Path(job["chain_from_video"])
-                if not prev_vid.exists():
-                    raise FileNotFoundError(f"Chain source video not found: {prev_vid}")
+                raw_lf = prev_vid.with_suffix(".raw_lastframe.png")
                 chained_png = in_dir / f"{idx:03d}_chained_lastframe.png"
-                subprocess.check_call([
-                    "ffmpeg", "-y", "-v", "error", "-sseof", "-0.06",
-                    "-i", str(prev_vid), "-update", "1", "-frames:v", "1", str(chained_png),
-                ])
+                if raw_lf.exists() and raw_lf.stat().st_size > 10_000:
+                    shutil.copy2(raw_lf, chained_png)
+                else:
+                    if not prev_vid.exists():
+                        raise FileNotFoundError(f"Chain source video not found: {prev_vid}")
+                    subprocess.check_call([
+                        "ffmpeg", "-y", "-v", "error", "-sseof", "-0.06",
+                        "-i", str(prev_vid), "-update", "1", "-frames:v", "1", str(chained_png),
+                    ])
                 if not chained_png.exists() or chained_png.stat().st_size < 10_000:
                     raise RuntimeError(f"Failed to extract last frame from {prev_vid}")
                 img_name = chained_png.name
@@ -723,9 +750,16 @@ def main() -> None:
             raw_mp4 = execute_comfy_prompt(wf, prefix=prefix)
             gen_sec = round(time.time() - t_job, 1)
 
+            # Save pristine untouched raw last frame BEFORE any 1080p scaling/re-encode for Part B chaining!
+            out_path.parent.mkdir(parents=True, exist_ok=True)
+            subprocess.check_call([
+                "ffmpeg", "-y", "-v", "error", "-sseof", "-0.06",
+                "-i", str(raw_mp4), "-update", "1", "-frames:v", "1", str(out_path.with_suffix(".raw_lastframe.png")),
+            ])
+
             if use_native_1080:
                 finalize_native_1080p(raw_mp4, out_path, target_w, target_h)
-            else:
+            elif use_esrgan:
                 state.update({
                     "status": "upscaling_1080p",
                     "current_job": idx,
@@ -738,6 +772,8 @@ def main() -> None:
                 except Exception:
                     pass
                 upscale_batch_realesrgan_1080p([(raw_mp4, out_path, target_w, target_h)])
+            else:
+                finalize_optical_1080p(raw_mp4, out_path, target_w, target_h)
 
             qc = verify_1080p_output(out_path, target_w, target_h)
             state["completed_jobs"].append({
