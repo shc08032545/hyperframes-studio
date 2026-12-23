@@ -678,7 +678,19 @@ def main() -> None:
                     out_path.unlink(missing_ok=True)
 
             img_name: str | None = None
-            if job.get("image"):
+            if job.get("chain_from_video"):
+                prev_vid = Path(job["chain_from_video"])
+                if not prev_vid.exists():
+                    raise FileNotFoundError(f"Chain source video not found: {prev_vid}")
+                chained_png = in_dir / f"{idx:03d}_chained_lastframe.png"
+                subprocess.check_call([
+                    "ffmpeg", "-y", "-v", "error", "-sseof", "-0.06",
+                    "-i", str(prev_vid), "-update", "1", "-frames:v", "1", str(chained_png),
+                ])
+                if not chained_png.exists() or chained_png.stat().st_size < 10_000:
+                    raise RuntimeError(f"Failed to extract last frame from {prev_vid}")
+                img_name = chained_png.name
+            elif job.get("image"):
                 src_img = Path(job["image"])
                 if not src_img.exists():
                     raise FileNotFoundError(f"Input image not found: {src_img}")
