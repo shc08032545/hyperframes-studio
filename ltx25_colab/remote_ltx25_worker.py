@@ -585,19 +585,7 @@ def main() -> None:
         props = torch.cuda.get_device_properties(0)
         vram_gb = round(props.total_memory / (1024 ** 3), 2)
 
-        # Decide 1080p execution path based on GPU VRAM
-        if args.render_mode == "native1080":
-            use_native_1080 = True
-        elif args.render_mode == "t4_esrgan1080":
-            use_native_1080 = False
-        else:
-            use_native_1080 = vram_gb >= 22.0  # L4 (22.5GB) & A100 (40/80GB) -> true native 1080p!
-
-        pipeline_label = "native_1080p" if use_native_1080 else "t4_704x1280_plus_realesrgan_1080p"
-        state.update({"gpu": props.name, "vram_gb": vram_gb, "pipeline": pipeline_label})
-        write_progress(args.progress_file, state)
-
-        # Build job list
+        # Build job list first so we know max clip duration/frames before picking VRAM-safe 1080p path
         jobs: list[dict[str, Any]] = []
         if args.manifest:
             jobs = json.loads(args.manifest.read_text(encoding="utf-8"))
@@ -616,6 +604,26 @@ def main() -> None:
                 "out": str(args.out),
             }]
 
+        max_frames = max(
+            int(j.get("length") or duration_to_frames(float(j.get("duration", 5.0)), int(j.get("fps", 24))))
+            for j in jobs
+        )
+
+        # Decide 1080p execution path based on GPU VRAM & clip frame length (zero-OOM!)
+        if args.render_mode == "native1080":
+            use_native_1080 = True
+        elif args.render_mode == "t4_esrgan1080":
+            use_native_1080 = False
+        else:
+            # 5s (~121f): L4 (22.5GB) & A100 (40/80GB) run native 1080p cleanly.
+            # 10s (~241f): A100 (>=38GB) runs native 1080p; L4 (22.5GB) uses 704x1280 + Real-ESRGAN GPU -> 1080p (zero OOM!).
+            min_vram_native = 38.0 if max_frames > 160 else 22.0
+            use_native_1080 = vram_gb >= min_vram_native
+
+        pipeline_label = "native_1080p" if use_native_1080 else "esrgan_1080p"
+        state.update({"gpu": props.name, "vram_gb": vram_gb, "max_frames": max_frames, "pipeline": pipeline_label})
+        write_progress(args.progress_file, state)
+
         state.update({"total_jobs": len(jobs), "msg": f"Installing dependencies ({pipeline_label})..."})
         write_progress(args.progress_file, state)
         ensure_comfy_and_deps(need_upscaler=(not use_native_1080))
@@ -628,7 +636,8 @@ def main() -> None:
 
         state.update({"status": "starting_comfy", "msg": f"Starting headless ComfyUI on {props.name} ({vram_gb} GB VRAM)..."})
         write_progress(args.progress_file, state)
-        comfy_proc = start_comfy(lowvram=(vram_gb < 20.0))
+        lowvram_thresh = 38.0 if max_frames > 160 else 20.0
+        comfy_proc = start_comfy(lowvram=(vram_gb < lowvram_thresh))
         info = http_json("http://127.0.0.1:8188/object_info", timeout=60)
 
         in_dir = COMFY_DIR / "input"
