@@ -386,9 +386,29 @@ def finalize_native_1080p(raw_mp4: Path, out_mp4: Path, target_w: int, target_h:
 
 def ensure_realesrgan_weight() -> Path:
     REALESRGAN_WEIGHT.parent.mkdir(parents=True, exist_ok=True)
-    if not REALESRGAN_WEIGHT.exists() or REALESRGAN_WEIGHT.stat().st_size < 1_000_000:
-        urllib.request.urlretrieve(REALESRGAN_URL, REALESRGAN_WEIGHT)
-    return REALESRGAN_WEIGHT
+    if REALESRGAN_WEIGHT.exists() and REALESRGAN_WEIGHT.stat().st_size > 1_000_000:
+        return REALESRGAN_WEIGHT
+    urls = [
+        REALESRGAN_URL,
+        "https://huggingface.co/lllyasviel/Annotators/resolve/main/realesr-general-x4v3.pth",
+        "https://huggingface.co/xinntao/Real-ESRGAN/resolve/main/realesr-general-x4v3.pth",
+    ]
+    last_err: Exception | None = None
+    for attempt in range(1, 6):
+        for url in urls:
+            try:
+                tmp = REALESRGAN_WEIGHT.with_suffix(".tmp")
+                req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+                with urllib.request.urlopen(req, timeout=60) as resp, open(tmp, "wb") as f:
+                    shutil.copyfileobj(resp, f)
+                if tmp.stat().st_size > 1_000_000:
+                    os.replace(tmp, REALESRGAN_WEIGHT)
+                    return REALESRGAN_WEIGHT
+                tmp.unlink(missing_ok=True)
+            except Exception as exc:
+                last_err = exc
+        time.sleep(min(15, attempt * 3))
+    raise RuntimeError(f"Failed to download realesr-general-x4v3.pth after 5 retries: {last_err}")
 
 
 def upscale_batch_realesrgan_1080p(items: list[tuple[Path, Path, int, int]]) -> None:
@@ -603,6 +623,8 @@ def main() -> None:
         state.update({"status": "downloading", "msg": "Downloading ungated unsloth/LTX-2.5-GGUF (43 GB)..."})
         write_progress(args.progress_file, state)
         download_ltx25_weights()
+        if not use_native_1080:
+            ensure_realesrgan_weight()
 
         state.update({"status": "starting_comfy", "msg": f"Starting headless ComfyUI on {props.name} ({vram_gb} GB VRAM)..."})
         write_progress(args.progress_file, state)
@@ -691,7 +713,7 @@ def main() -> None:
                 })
                 write_progress(args.progress_file, state)
                 try:
-                    http_json("http://127.0.0.1:8188/free", {"unload_models": False, "free_memory": True}, timeout=10)
+                    http_json("http://127.0.0.1:8188/api/free", {"unload_models": False, "free_memory": True}, timeout=10)
                 except Exception:
                     pass
                 upscale_batch_realesrgan_1080p([(raw_mp4, out_path, target_w, target_h)])
