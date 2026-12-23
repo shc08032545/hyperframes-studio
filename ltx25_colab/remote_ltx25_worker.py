@@ -612,9 +612,8 @@ def main() -> None:
         in_dir = COMFY_DIR / "input"
         in_dir.mkdir(parents=True, exist_ok=True)
 
-        raw_outputs: list[tuple[dict[str, Any], Path, Path, int, int, float]] = []
-
         # Phase 1: Render ALL scenes while LTX-2.5 stays loaded in ComfyUI!
+        # Each scene is finalized to exact 1080p & verified IMMEDIATELY so host can download/backup incrementally!
         for idx, job in enumerate(jobs, 1):
             aspect = job.get("aspect", "9:16")
             if aspect not in ASPECT_SPECS:
@@ -631,6 +630,21 @@ def main() -> None:
             negative = str(job.get("negative") or DEFAULT_NEGATIVE)
             out_path = Path(job["out"])
             job_id = str(job.get("id") or f"job_{idx:02d}")
+
+            if out_path.exists() and out_path.stat().st_size > 100_000:
+                try:
+                    qc = verify_1080p_output(out_path, target_w, target_h)
+                    state["completed_jobs"].append({
+                        "id": job_id,
+                        "out": str(out_path),
+                        "gen_sec": 0.0,
+                        "pipeline": f"{pipeline_label}_cached",
+                        "qc": qc,
+                    })
+                    write_progress(args.progress_file, state)
+                    continue
+                except Exception:
+                    out_path.unlink(missing_ok=True)
 
             img_name: str | None = None
             if job.get("image"):
@@ -667,41 +681,30 @@ def main() -> None:
             gen_sec = round(time.time() - t_job, 1)
 
             if use_native_1080:
-                # Immediately center-crop lossless 4px to exact 1080p & verify
                 finalize_native_1080p(raw_mp4, out_path, target_w, target_h)
-                qc = verify_1080p_output(out_path, target_w, target_h)
-                state["completed_jobs"].append({
-                    "id": job_id,
-                    "out": str(out_path),
-                    "gen_sec": gen_sec,
-                    "pipeline": "native_1080p",
-                    "qc": qc,
+            else:
+                state.update({
+                    "status": "upscaling_1080p",
+                    "current_job": idx,
+                    "current_id": job_id,
+                    "msg": f"[{idx}/{len(jobs)}] Real-ESRGAN GPU -> exact {target_w}x{target_h} for {job_id}...",
                 })
                 write_progress(args.progress_file, state)
-            else:
-                raw_outputs.append((job, raw_mp4, out_path, target_w, target_h, gen_sec))
+                try:
+                    http_json("http://127.0.0.1:8188/free", {"unload_models": False, "free_memory": True}, timeout=10)
+                except Exception:
+                    pass
+                upscale_batch_realesrgan_1080p([(raw_mp4, out_path, target_w, target_h)])
 
-        # Phase 2 (T4 fallback): Unload ComfyUI to free all 15GB VRAM, then batch Real-ESRGAN -> exact 1080p!
-        if raw_outputs:
-            state.update({
-                "status": "upscaling_1080p",
-                "msg": f"Unloading ComfyUI & running Real-ESRGAN GPU -> exact 1080p for {len(raw_outputs)} clip(s)...",
+            qc = verify_1080p_output(out_path, target_w, target_h)
+            state["completed_jobs"].append({
+                "id": job_id,
+                "out": str(out_path),
+                "gen_sec": gen_sec,
+                "pipeline": pipeline_label,
+                "qc": qc,
             })
             write_progress(args.progress_file, state)
-            stop_comfy(comfy_proc)
-            comfy_proc = None
-
-            upscale_batch_realesrgan_1080p([(r, o, tw, th) for (_, r, o, tw, th, _) in raw_outputs])
-
-            for job, _, out_path, target_w, target_h, gen_sec in raw_outputs:
-                qc = verify_1080p_output(out_path, target_w, target_h)
-                state["completed_jobs"].append({
-                    "id": str(job.get("id") or out_path.stem),
-                    "out": str(out_path),
-                    "gen_sec": gen_sec,
-                    "pipeline": "t4_704x1280_plus_realesrgan_1080p",
-                    "qc": qc,
-                })
 
         total_sec = round(time.time() - state["started_at"], 1)
         state.update({

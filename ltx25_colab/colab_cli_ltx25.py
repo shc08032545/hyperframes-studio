@@ -157,7 +157,7 @@ def upload_to_drive(local_file: Path, folder_id: str) -> str | None:
     if not Path(GDRIVE_BIN).exists():
         return None
     proc = subprocess.run(
-        [GDRIVE_BIN, "files", "upload", "--parent", folder_id, str(local_file)],
+        [GDRIVE_BIN, "mutate", "upload", "--parent", folder_id, str(local_file)],
         text=True, capture_output=True, check=False, timeout=180,
     )
     return (proc.stdout or proc.stderr or "").strip() if proc.returncode == 0 else None
